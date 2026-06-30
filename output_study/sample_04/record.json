@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_04",
+  "roster": "study",
+  "question": "A 39-year-old woman is brought to the emergency department because of fevers, chills, and left lower quadrant pain. Her temperature is 39.1°C (102.3°F), pulse is 126/min, respirations are 28/min, and blood pressure is 80/50 mm Hg. There is blood oozing around the site of a peripheral intravenous line. Pelvic examination shows mucopurulent discharge from the cervical os and left adnexal tenderness. Laboratory studies show:\nPlatelet count 14,200/mm3\nFibrinogen 83 mg/mL (N = 200–430 mg/dL)\nD-dimer 965 ng/mL (N < 500 ng/mL)\nWhen phenol is applied to a sample of the patient's blood at 90°C, a phosphorylated N-acetylglucosamine dimer with 6 fatty acids attached to a polysaccharide side chain is identified. A blood culture is most likely to show which of the following?",
+  "options": {
+    "A": "Coagulase-positive, gram-positive cocci forming mauve-colored colonies on methicillin-containing agar",
+    "B": "Encapsulated, gram-negative coccobacilli forming grey-colored colonies on charcoal blood agar",
+    "C": "Spore-forming, gram-positive bacilli forming yellow colonies on casein agar",
+    "D": "Lactose-fermenting, gram-negative rods forming pink colonies on MacConkey agar"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.7939224897081801,
+        "seq_confidence": 0.599266403558925,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.9471644541949698,
+        "seq_confidence": 0.6229100917574445,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.5818067479598259,
+        "seq_confidence": 0.5966038393627096,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.35783727805601573,
+        "seq_confidence": 0.5740269446437561,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.8980514747972641,
+        "seq_confidence": 0.5413116247660792,
+        "verbalized_confidence": null,
+        "correct": false
+      }
+    ],
+    "C0_mean_confidence": 0.7157564889432513,
+    "C0_mean_correct": 0.6,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.7157564889432513
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.4836800202639186,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.48277215870924817,
+              "seq_confidence": 0.6584917512337125,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the leading answer. The phenol‑heat extraction that yields a phosphorylated N‑acetylglucosamine dimer with six fatty acids is the classic lipid‑A core of lipopolysaccharide found in Enterobacteriaceae such as *E. coli*. *E. coli* is a frequent sou"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.5722702844464198,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "B",
+              "reason": "I **agree** with the current consensus that the isolate is best described by option D (lactose‑fermenting, gram‑negative rods on MacConkey). The phenol‑heat extraction yielding a phosphorylated N‑acetylglucosamine dimer with six fatty acids is the classic lipi"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.6384993729799593,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer (D). The phenol‑heat extraction yielding a phosphorylated N‑acetylglucosamine dimer with six fatty acids is the classic lipid‑A core of lipopolysaccharide found in Enterobacteriaceae such as *E. coli*. This organism is a fre"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.6067315622844769,
+              "seq_confidence": 0.5804901064163278,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the consensus answer of **D**. The described lipid‑A structure (phosphorylated N‑acetylglucosamine dimer with six fatty acids) is the classic core component of lipopolysaccharide in Enterobacteriaceae, not in *Neisseria*. A septic patient with PID"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.4059079232186637,
+              "seq_confidence": 0.6085781404806221,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "B",
+              "reason": "I **disagree** with the prior commitment to option B. The description of a phosphorylated N‑acetylglucosamine dimer with six fatty acids is the classic lipid‑A core of lipopolysaccharide (LPS) found in Enterobacteriaceae, not in Neisseria species. Enterobacter"
+            }
+          ],
+          "round_confidence": 3.4951392817295264,
+          "mean_confidence": 0.6990278563459053,
+          "var_confidence": 0.06444179608316333,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\nAll five specialists agree that the patient’s septic shock and DIC are secondary to a pelvic inflammatory source and that the bloodstream isolate must be a gram‑negative organism producing endotoxin (the phenol‑heat extraction described).  \nThey disagree on the exact species.\n\n*Agree:*  \n- PID → septicemia with gram‑negative bacteremia.  \n- Phenol‑heat extraction yields lipid‑A core (phosphorylated N‑acetylglucosamine dimer with six fatty acids).  \n- The organism must grow on MacConkey or similar media.\n\n*Disagree:*  \n- **GP, EM, Neurology, and EBM** favor *Escherichia coli* (option D).  \n- **Cardiology and EBM** favor *Neisseria gonorrhoeae* (option B), citing mucopurulent discharge and the “lipooligosaccharide” description.\n\n*Strongest support for D:*  \n- The described lipid‑A structure (six fatty acids) matches the typical *E. coli* LPS core.  \n- *E. coli* is a frequent cause of bacteremia in PID, especially when the infection is polymicrobial or involves the urinary tract.  \n- MacConkey agar yields pink lactose‑fermenting colonies, exactly as in option D.\n\n*Strongest argument against D:*  \n- The mucopurulent cervical discharge suggests *N. gonorrhoeae*.  \n- However, option B incorrectly labels gonococci as encapsulated coccobacilli and describes grey colonies on charcoal blood agar, which is not characteristic of *N. gonorrhoeae*.  \n- Moreover, gonococcal bacteremia is uncommon and would not typically be isolated in routine blood cultures.\n\n**Conclusion**\n\nGiven the biochemical description and the microbiologic characteristics of the options, the most probable blood culture isolate is *Escherichia coli*.\n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6990278563459053,
+        "correct": true
+      }
+    }
+  }
+}

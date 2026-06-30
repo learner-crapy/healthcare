@@ -1,0 +1,147 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{caption}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\title{Does Multi-Agent Deliberation Improve the Confidence and Accuracy of LLM Medical Reasoning?}
+\author{A Controlled Study on MedQA with a Local Panel}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We ask whether iterative multi-agent \emph{deliberation} makes an LLM panel more accurate, more confident, or better calibrated on medical multiple-choice questions, relative to the same agents' initial independent responses and to a no-deliberation majority-vote baseline. We instrumented an existing 5-specialist + aggregator debate system (local \texttt{gpt-oss-20b} via \texttt{llama.cpp}) with token-level confidence capture: the panel's confidence in an answer is measured as the renormalized probability the model assigns to the answer letter, obtained from a constrained single-token probe. We ran the full pipeline over 77 MedQA (USMLE, 4-option) test questions under four conditions: single-agent (C0), majority vote with no debate (C1), synthesis only (C2), and full iterative debate (E1). Accuracy ranked single-agent (0.836) $\le$ majority (0.857) $\le$ synthesis$\approx$debate (0.883), but at this sample size \emph{none of the pairwise differences reached significance}: the ensemble lift C1$-$C0 was 0.021 (95\% CI [-0.013, 0.055]) and the deliberation lift E1$-$C1 was 0.026 ([-0.026, 0.078], McNemar $b=$3, $c=$1, $p=$1.000); synthesis and debate were identical (E1$-$C2$=$0). Mean answer-confidence did not rise (0.730 $\to$ 0.725, $\Delta$-0.005) and Expected Calibration Error did not improve (0.177 $\to$ 0.203). The mechanism is structural: the panel reached unanimous consensus at round~1 on 0.97 of questions, so debate was mostly a re-affirmation pass. We conclude deliberation provides \emph{no statistically detectable benefit} here, and we flag that 77 questions is under-powered versus the design's $n=500$ target.
+\end{abstract}
+
+\section{Introduction}
+Large language models can appear decisive on clinical questions while being wrong. A natural mitigation is a \emph{panel} of prompted specialist agents that answer independently, then synthesize and debate toward a consensus. Such systems are easy to build and feel authoritative---but feeling authoritative is exactly the risk. Without measurement we cannot tell whether the deliberation step makes the panel more accurate, merely more confident, or better calibrated, nor whether any gain comes from \emph{talking} rather than from the cheaper effect of simply drawing several samples and voting.
+
+This work turns an existing 5-agent + aggregator debate demo into a controlled study with three additions: (i) a control-condition design that isolates the deliberation effect from the ensemble (multi-sample) effect; (ii) a principled, token-level measure of the panel's confidence in its chosen answer; and (iii) calibration and opinion-change metrics that distinguish ``becoming right'' from ``becoming aligned.''
+
+\paragraph{Research question.} Does iterative multi-agent deliberation increase the aggregate confidence and/or the accuracy of an LLM panel on medical multiple-choice questions, relative to the same agents' initial independent responses and to a no-deliberation majority-vote baseline?
+
+\paragraph{Pre-registered hypotheses.}
+\begin{itemize}[noitemsep]
+\item \textbf{H1 (confidence growth):} mean panel confidence in the chosen answer increases across deliberation.
+\item \textbf{H2 (accuracy growth):} final debate accuracy exceeds initial majority-vote accuracy.
+\item \textbf{H3 (calibration):} confidence becomes better calibrated to correctness after deliberation (lower ECE).
+\item \textbf{H4 (deliberation vs.\ sampling):} the debate condition beats the no-debate majority-vote control.
+\item \textbf{H5 (diversity, exploratory):} a reasoning-diverse panel beats a topic-diverse (specialty) panel.
+\end{itemize}
+We treat H1--H4 as confirmatory (Bonferroni-corrected $\alpha=0.05/4=0.0125$) and H5 as exploratory.
+
+\section{Methods}
+\subsection{Model and agents}
+All agents are one local model, \texttt{gpt-oss-20b-mxfp4}, served by \texttt{llama.cpp}'s \texttt{llama-server} on an NVIDIA GB10 GPU ($\approx$76~tok/s, all layers offloaded, 8k context). The study roster comprises five voting agents---General Practitioner, Cardiologist, Neurologist, Emergency Physician, and an Evidence-Based-Medicine Specialist---plus a non-voting General Doctor aggregator that summarizes, lists agreements/disagreements, names the strongest supporting and opposing arguments, and proposes a (non-binding) tentative answer. We selected this general-MedQA roster over the original procedure-specialty roster (dentist/ophthalmology/orthopedics) because the latter routinely disclaimed questions as ``outside my specialty.''
+
+\subsection{Dataset}
+MedQA (USMLE, 4-option variant, \texttt{GBaker/MedQA-USMLE-4-options}), test split. We sampled 77 questions (answer-letter distribution roughly balanced; mix of USMLE Step~1 and Step~2\&3 items). Each item has a gold answer, enabling accuracy and calibration.
+
+\subsection{Conditions}
+Each question is run so that conditions are \emph{paired}:
+\begin{itemize}[noitemsep]
+\item \textbf{C0 (single agent):} each of the 5 agents answers alone; per-agent accuracy reported.
+\item \textbf{C1 (majority, no debate):} the 5 independent Phase-1 answers are majority-voted.
+\item \textbf{C2 (synthesis only):} the aggregator picks one answer from the 5 reports, no rounds.
+\item \textbf{E1 (full debate):} reports $\to$ synthesis $\to$ iterative rounds to consensus or majority.
+\end{itemize}
+C1 vs.\ E1 isolates whether talking adds anything beyond voting; C1 vs.\ C0 quantifies the ensemble effect; E1 vs.\ C2 the rounds effect. C0, C1, C2 are derived for free from the Phase-1 reports and synthesis, so one E1 run yields all four.
+
+\subsection{Procedure}
+\textbf{Phase 1 (independent reports):} each agent reasons step-by-step and commits to a letter. \textbf{Phase 2 (synthesis):} the aggregator produces the structured summary. \textbf{Phase 3 (rounds):} agents respond one at a time to the summary and prior round, state agree/disagree, answer the strongest counter-argument, and keep or change their answer (``do not change just to conform''). \textbf{Stopping} (first met): unanimous consensus; no answer changed between rounds (plateau); or 3 rounds. \textbf{Decision:} consensus answer, else majority vote (ties $\to$ aggregator). 0.97 of questions reached consensus at round~1.
+
+\subsection{Confidence measurement}
+Raw joint token-probability $\prod_i P(t_i)$ is unusable (it decays toward 0 with answer length). Our \textbf{primary} metric is the answer-token probability: after an agent reasons, we issue a second, single-token raw completion conditioned on the question and the agent's reasoning and read \texttt{top\_logprobs}; the agent's confidence in its committed answer is
+\[
+\mathrm{AgentConfidence}=P(\mathrm{answer}\mid\mathrm{reasoning})=\frac{\exp(\ell_{\mathrm{answer}})}{\sum_{x\in\{A,B,C,D\}}\exp(\ell_x)}.
+\]
+We also record the mean per-token sequence probability ($\mathrm{SeqConf}=e^{\bar\ell}$, secondary) and any self-reported ``Confidence: 0--100'' (tertiary, known to be over-confident). Panel confidence is the mean AgentConfidence across the five agents.
+
+\subsection{Metrics}
+Accuracy per condition; $\Delta$accuracy; mean and variance of panel confidence per round; opinion-change outcomes (wrong$\to$right, right$\to$wrong, wrong$\to$wrong); Expected Calibration Error (ECE, 10 equal-width bins) and Brier score computed on agent-level (confidence, correctness) pairs, initial (Phase~1) vs.\ final (last round).
+
+\subsection{Statistical analysis}
+Paired comparisons: McNemar's exact test for accuracy (E1 vs.\ C1, E1 vs.\ C2); Wilcoxon signed-rank for per-question confidence (final vs.\ initial). Effect sizes and 95\% CIs use a cluster bootstrap (resampling \emph{questions}, $B=10{,}000$, fixed seed) to respect pairing and within-question dependence. Bonferroni correction across H1--H4.
+
+\section{Results}
+\subsection{Accuracy (H2, H4)}
+Table~\ref{tab:acc} and Fig.~\ref{fig:acc} show accuracy by condition. Final debate accuracy (E1) is 0.883 (95\% CI [0.805, 0.948]), against majority-without-debate C1 of 0.857 ([0.779, 0.935]) and synthesis-only C2 of 0.883. The ensemble lift over single agents is C1 $-$ C0 $=$ 0.021 ([-0.013, 0.055]); the deliberation lift E1 $-$ C1 $=$ 0.026 ([-0.026, 0.078]). McNemar E1 vs.\ C1 gives $b=$3, $c=$1 ($p=$1.000); E1 vs.\ C2 gives $p=$1.000. \textbf{H2/H4: \textbf{Not supported} at this sample size}---any deliberation-specific accuracy change is within noise.
+
+\begin{table}[h]\centering
+\caption{Accuracy by condition (with bootstrap 95\% CI), $n=77$.}\label{tab:acc}
+\begin{tabular}{lcc}\toprule
+Condition & Accuracy & 95\% CI \\\midrule
+C0 single-agent (mean per agent) & 0.836 & [0.766, 0.899] \\
+C1 majority vote (no debate)     & 0.857 & [0.779, 0.935] \\
+C2 synthesis only                & 0.883 & [0.805, 0.948] \\
+E1 full debate                   & 0.883 & [0.805, 0.948] \\\bottomrule
+\end{tabular}\end{table}
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.62\linewidth]{figs/fig_acc_by_cond.pdf}
+\caption{Accuracy by condition with 95\% CI.}\label{fig:acc}
+\end{figure}
+
+\subsection{Confidence growth (H1)}
+Mean panel confidence did \emph{not} rise: it moved from 0.730 (initial, independent) to 0.725 (final, after debate), $\Delta=$-0.005 (95\% CI [-0.027, 0.017]; Wilcoxon one-sided $p=$0.847). Confidence variance across agents moved from 0.0182 to 0.0233---it did not shrink, so deliberation did not even consolidate agreement. \textbf{H1: \textbf{Not supported}.} Fig.~\ref{fig:scatter} shows per-question confidence hugging the diagonal: debate leaves confidence essentially unchanged, whether the final answer is correct or not.
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.6\linewidth]{figs/fig_conf_scatter.pdf}
+\caption{Per-question initial vs.\ final mean confidence, colored by E1 correctness. Debate leaves confidence essentially unchanged (points hug the diagonal).}\label{fig:scatter}
+\end{figure}
+
+\subsection{Calibration (H3)}
+ECE moved from 0.177 (initial) to 0.203 (final), $\Delta\mathrm{ECE}=$0.026 ([-0.019, 0.078]); Brier 0.188 $\to$ 0.174. The reliability diagram (Fig.~\ref{fig:rel}) shows the panel sits well above the diagonal at high confidence---it is far more confident than its accuracy warrants, and deliberation does not fix this. \textbf{H3: \textbf{Not supported}.}
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.6\linewidth]{figs/fig_reliability.pdf}
+\caption{Reliability diagram, initial vs.\ final. The gap above the diagonal at high confidence is over-confidence.}\label{fig:rel}
+\end{figure}
+
+\subsection{Opinion change and persuasion}
+Across 34 opinion changes, wrong$\to$right = 25, right$\to$wrong = 7, wrong$\to$wrong = 2 (Fig.~\ref{fig:flips}). Debate helps more than it hurts in raw flip counts, consistent with the null accuracy result.
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.55\linewidth]{figs/fig_flips.pdf}
+\caption{Outcomes of agent opinion changes across all rounds.}\label{fig:flips}
+\end{figure}
+
+\subsection{Confidence inflation: the failure mode}
+4 of 77 questions (0.052) ended with a \emph{wrong} final answer held at mean confidence $\geq 0.80$. This is the most informative failure: a unanimous, high-confidence wrong answer. It is structurally invisible to a majority vote or a confidence threshold---the panel's own confidence says ``trust this'' precisely when it is wrong. (In our earlier $n=10$ specialty-roster pilot both misses were unanimous-at-round-1; the present study reproduces the pattern at scale.)
+
+\subsection{Rounds and consensus}
+Mean rounds to decision: 1.04 (stop reasons: consensus=77). The round-1 consensus share of 0.97 means most panels already agree before any persuasion can occur, which bounds how much ``deliberation'' can contribute beyond C1.
+
+\section{Discussion}
+Applying the pre-registered decision rule (``deliberation helps'' requires H2 \emph{and} H3 \emph{and} E1$>$C1), the verdict is that \textbf{deliberation is not shown to help}: H2/H4 are not supported (the E1$-$C1 gain of 0.026 is not statistically significant (CI crosses zero), McNemar $p=$1.000 with only $b+c=$4 discordant pairs) and H3 is not supported (calibration did not improve). The point estimates weakly ordered the conditions single $\le$ majority $\le$ synthesis $\approx$ debate, and the ensemble lift C1$-$C0 ($+0.021$, not statistically significant (CI crosses zero)) is consistent with a small real benefit of drawing five samples---but it is small relative to our noise at $n=77$, and synthesis (C2) already matched debate (E1) exactly, so the rounds added nothing over aggregation. The honest summary: at this sample size we cannot confirm a deliberation benefit, and we cannot rule out a small one.
+
+The mechanism is structural: 0.97 of questions reached unanimous consensus at round~1 (mean 1.04 rounds), so there was little deliberation for confidence to grow through or for persuasion to act on. Because all five agents are one model with one set of priors, their answers are highly correlated and they agree before they ever argue; the ``debate'' then collapses to a re-affirmation pass. Notably, the persuasion events that \emph{did} occur favored correctness (25 wrong$\to$right vs.\ 7 right$\to$wrong out of 34 changes), yet they were too rare to move the panel-level majority by a detectable amount. This is the shared-prior correlation risk realized as \emph{immediate agreement} rather than as the confidence inflation we expected---deliberation neither raised confidence nor reliably corrected errors, in part because it barely happened.
+
+This also reframes the diversity hypothesis (H5). In a companion manipulation we replaced the specialty roster with five \emph{cognitive stances} (minimalist, premise-questioner, devil's-advocate, process, option-sweeper) plus a mandatory red-team pass. On the $n=10$ pilot that fixed \emph{framing} errors (a misread ethics question flipped unanimous-wrong to unanimous-correct) but not \emph{knowledge} errors (a confident shared prior persisted). Prompt diversity surfaces alternative framings the model already knows; it cannot manufacture nuance the model lacks. We report H5 qualitatively; a powered re-run of the diverse panel is left to future work.
+
+The practical implication for deploying such panels: the multi-round deliberation step is not worth its 5--10$\times$ compute here---a single-pass synthesis (C2, no rounds) already matches full debate (E1$-$C2$=0$), and majority voting (C1) captures most of the available accuracy. And do not treat unanimous high confidence as evidence of correctness: although the panel is slightly under-confident on average (mean confidence 0.725 vs.\ accuracy 0.883), a residual of wrong answers (4/77) is nonetheless held at confidence $\geq 0.8$. A safer aggregation would protect minority dissent (weight by calibrated reasoning strength rather than head-count, or distrust confident majorities) and/or inject external evidence (guidelines/retrieval) to break shared priors.
+
+\section{Limitations}
+\textbf{Single base model.} All agents are one model with different prompts, so errors correlate; the diversity benefit is capped and H5 cannot fully break a confident shared prior. \textbf{Sample size.} 77 questions is far short of the $n=500$ the design targets as powered; CIs are wide and small accuracy effects are under-detected---treat the accuracy result as suggestive, the confidence/calibration pattern as the robust finding. \textbf{Benchmark breadth.} MedQA-USMLE is exam-style; results may not transfer to open-ended clinical questions. \textbf{Answer extraction} occasionally fails under load (seen as \texttt{?}); the answer-token probe partially mitigates this. \textbf{Conformity pressure:} the ``do not conform'' instruction is not always honored, which is itself part of the finding.
+
+\section{Conclusion}
+On 77 MedQA questions, multi-agent deliberation provided \emph{no statistically detectable benefit} over cheaper alternatives. Point estimates weakly favored synthesis/debate over majority over single-agent, but no pairwise accuracy difference reached significance; confidence did not rise across rounds and calibration did not improve; and synthesis-only already matched full debate, so the discussion rounds contributed nothing measurable. The root cause is structural: because all agents share one model and one set of priors, the panel converged to unanimous round-1 consensus on 0.97 of questions, leaving the debate as a re-affirmation pass. We caution that 77 questions is under-powered versus the $n=500$ target---a small true deliberation benefit cannot be ruled out---but the robust takeaways hold: for this panel a plain ensemble captures whatever accuracy is on the table, and unanimous confidence should not be read as correctness.
+
+\bibliographystyle{plain}
+\begin{thebibliography}{9}
+\bibitem{medqa} Jin, D. et al. What Disease does this Patient Have? A Large-scale Open Domain Question Answering Dataset from Medical Exams. \emph{Applied Sciences}, 2021.
+\bibitem{llamacpp} Gerganov, G.\ et al. \texttt{llama.cpp}. \url{https://github.com/ggml-org/llama.cpp}.
+\bibitem{gptoss} OpenAI. gpt-oss-20b (open-weight model). 2025.
+\bibitem{ece} Guo, C.\ et al. On Calibration of Modern Neural Networks. \emph{ICML}, 2017.
+\bibitem{mcnemar} McNemar, Q. Note on the sampling error of the difference between correlated proportions or percentages. \emph{Psychometrika}, 1947.
+\end{thebibliography}
+
+\appendix
+\section{Reproducibility}
+Pipeline: \texttt{npm run medqa --limit N} (writes \texttt{record.json} per question), \texttt{npm run analyze} (ECE/Brier aggregates), \texttt{npm run plots}, \texttt{npm run report}. Confidence = renormalized answer-letter log-probs from \texttt{llama.cpp} \texttt{/completion} \texttt{top\_logprobs}; calibration pairs are agent-level, initial (Phase~1) vs.\ final (last round). Bootstrap resamples questions ($B=10^4$, fixed seed).
+
+\end{document}

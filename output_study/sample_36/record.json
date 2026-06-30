@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_36",
+  "roster": "study",
+  "question": "A 67-year-old man who was diagnosed with arthritis 16 years ago presents with right knee swelling and pain. His left knee was swollen a few weeks ago, but now with both joints affected, he has difficulty walking and feels frustrated. He also has back pain which makes it extremely difficult to move around and be active during the day. He says his pain significantly improves with rest. He also suffers from dandruff for which he uses special shampoos. Physical examination is notable for pitting of his nails. Which of the following is the most likely diagnosis?",
+  "options": {
+    "A": "Psoriatic arthritis",
+    "B": "Arthritis mutilans",
+    "C": "Rheumatoid arthritis",
+    "D": "Mixed connective tissue disease"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.7751511171344231,
+        "seq_confidence": 0.5467481402035745,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.9016871936161689,
+        "seq_confidence": 0.6196833280142123,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.9998638187585687,
+        "seq_confidence": 0.5642437467400506,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.7066307679201396,
+        "seq_confidence": 0.5826948468134685,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.9753569713741274,
+        "seq_confidence": 0.5887777359020331,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8717379737606855,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.8717379737606855
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.6990267001135568,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.9998638187585687,
+              "seq_confidence": 0.5799996698073173,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely diagnosis is **psoriatic arthritis (A)**. Key clinical points: - **Peripheral joints**: Both knees are involved, which is common in PsA; RA usually starts in small hand/foot joints and is symmetric. - **Axial pain**: The back p"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.6321985175587806,
+              "seq_confidence": 0.5344903208680752,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely diagnosis is **psoriatic arthritis (A)**. The patient’s bilateral knee swelling, axial back pain that improves with rest, and the hallmark nail pitting strongly point toward a psoriatic process. Scalp involvement—suggested by c"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.558411543326361,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s choice of **psoriatic arthritis (A)**. The lesion is localized to the peripheral joints—bilateral knees—and the axial spine (back pain), which is typical of a spondyloarthropathy. The process is a seronegative spondyloarthropathy d"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.7993311789425959,
+              "seq_confidence": 0.5765065706042753,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely diagnosis is **psoriatic arthritis (A)**. The patient’s bilateral knee involvement, axial back pain that improves with rest, and especially the nail pitting are classic for a seronegative spondyloarthropathy driven by psoriasis"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.9851753454704512,
+              "seq_confidence": 0.6249020937941852,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the most likely diagnosis is **psoriatic arthritis (A)**. **Rationale**: 1. **Peripheral involvement** – Bilateral knee swelling is common in PsA, whereas RA usually starts in the small joints of the hands/feet and "
+            }
+          ],
+          "round_confidence": 4.416432679488965,
+          "mean_confidence": 0.883286535897793,
+          "var_confidence": 0.02153111003788457,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis**  \nAll five specialists independently concluded that the most likely diagnosis is **psoriatic arthritis (A)**. The panel’s reasoning converged on the following key clinical features:  \n\n| Feature | Relevance to Psoriatic Arthritis | Relevance to Alternative Diagnoses |\n|--------|----------------------------------|-------------------------------------|\n| Bilateral knee swelling | Common peripheral involvement in PsA | Less typical; rheumatoid arthritis (RA) favors small‑joint disease |\n| Axial back pain improving with rest | Classic of spondyloarthropathy component of PsA | RA rarely causes axial pain; mixed connective tissue disease (MCTD) usually has systemic features |\n| Nail pitting | Hallmark dermatologic sign of psoriasis/psoriatic arthritis | Uncommon in RA, arthritis mutilans, or MCTD |\n| Dandruff / scalp involvement | Scalp psoriasis often co‑exists; dandruff may mask psoriasis | Not a feature of RA or MCTD; arthritis mutilans is a late destructive form, not described |\n\n**Agreement**  \n- All specialists agreed that the constellation of joint symptoms, nail changes, and scalp involvement is most characteristic of psoriatic arthritis.  \n- Consensus that arthritis mutilans is a severe, destructive variant of PsA but not supported by the current presentation.  \n- Consensus that RA is less likely due to lack of symmetric small‑joint involvement and absence of morning stiffness.  \n- Consensus that MCTD lacks the specific cutaneous and nail findings present here.\n\n**Disagreement**  \n- None. Every panel member selected answer **A**.\n\n**Strongest Supporting Argument**  \nThe presence of nail pitting coupled with scalp involvement (dandruff managed with special shampoos) provides the most specific dermatologic evidence for psoriasis, which directly links to psoriatic arthritis.  \n\n**Strongest Opposing Argument**  \nThe most significant counterpoint would be that rheumatoid arthritis can occasionally present with joint pain that improves with rest and can involve larger joints; however, the lack of symmetric small‑joint disease and the presence of nail pitting strongly diminish this possibility.  \n\n**Tentative Group Answer**  \nGiven the unanimity and the weight of the dermatologic evidence, the panel’s tentative consensus is that the patient’s condition is psoriatic arthritis.\n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.883286535897793,
+        "correct": true
+      }
+    }
+  }
+}

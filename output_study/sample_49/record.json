@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_49",
+  "roster": "study",
+  "question": "A 29-year-old primigravid woman at 35 weeks' gestation is admitted to the hospital in labor. She has no history of serious medical illness. She has had an uncomplicated pregnancy. Her last ultrasound at 22 weeks' gestation was normal. On admission, fetal heartbeats cannot be detected by fetal doppler monitor. Ultrasound shows decreased amniotic fluid levels and no evidence of fetal movement, respiration, or heart activity. The patient gives birth to a 2296 g (5 lb 1 oz) male infant. Physical examination shows no signs of life. There are no visible malformations. The placenta is unremarkable. Which of the following is the most appropriate next step in management?",
+  "options": {
+    "A": "Perform karyotyping of amniotic fluid",
+    "B": "Recommend autopsy of the infant",
+    "C": "Obtain photographs, x-ray imaging, and MRI",
+    "D": "Obtain consent for parental genetic testing"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.9481417970717306,
+        "seq_confidence": 0.5514172667516152,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.9855049605127074,
+        "seq_confidence": 0.538506699424635,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.978774031409386,
+        "seq_confidence": 0.47666112843639113,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.9012890924765148,
+        "seq_confidence": 0.563540982305414,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.9180639043255172,
+        "seq_confidence": 0.5171259163867479,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.9463547571591711,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.9463547571591711
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.9651918707230742,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.9388033403457221,
+              "seq_confidence": 0.5373388136967974,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the proposed answer. A complete autopsy of a stillborn infant with no external anomalies and an unremarkable placenta is the standard first step to determine the cause of death and to guide any further investigations (e.g., genetic, infectious"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.9754112559975747,
+              "seq_confidence": 0.4861226731311492,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the proposed answer. A post‑mortem examination of a stillborn infant who shows no external anomalies and has an unremarkable placenta is the first‑line, definitive approach to determine the cause of death. An autopsy can reveal subtle structur"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9386844589798531,
+              "seq_confidence": 0.5676197413078,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the proposed answer of **B**. In a stillborn infant with no external anomalies and an unremarkable placenta, the first definitive step is a post‑mortem examination. Autopsy provides a systematic assessment of all organ systems, including the n"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.8118966342307434,
+              "seq_confidence": 0.5742159905857079,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current leading answer of **B. Recommend autopsy of the infant**. In a stillborn infant with no external malformations and an unremarkable placenta, a complete post‑mortem examination is the first definitive step to determine the cause of deat"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.9509007598701921,
+              "seq_confidence": 0.5189984545601277,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current leading answer (B). A post‑mortem examination of a stillborn infant with no external anomalies and an unremarkable placenta is the standard first‑line diagnostic step; it systematically evaluates all organ systems and can uncover subtl"
+            }
+          ],
+          "round_confidence": 4.615696449424085,
+          "mean_confidence": 0.9231392898848171,
+          "var_confidence": 0.003273000170609601,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "**Synthesis:**  \nAll five specialists – General Practitioner, Cardiologist, Neurologist, Emergency Physician, and Evidence‑Based‑Medicine Specialist – unanimously recommend **B. Recommend autopsy of the infant** as the most appropriate next step. They consistently emphasize that a complete post‑mortem examination is the standard of care for a stillborn infant with no obvious malformations and an unremarkable placenta. An autopsy provides definitive information on structural, infectious, or metabolic causes of demise and supplies tissue for subsequent genetic studies if needed. All other options (karyotyping of amniotic fluid, imaging studies, parental genetic testing) are considered only after an autopsy identifies a potential anomaly or chromosomal abnormality.  \n- **Agree:** All agree on the primacy of autopsy and its role in guiding further investigations.  \n- **Disagree:** None.  \n- **Strongest supporting argument:** An autopsy is the only definitive method to determine the cause of death in a stillborn infant without gross abnormalities.  \n- **Strongest opposing argument:** None – there is no significant counterargument presented by any specialist.  \n\n**Tentative group answer:** B\n\nFinal Answer: B"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9231392898848171,
+        "correct": true
+      }
+    }
+  }
+}

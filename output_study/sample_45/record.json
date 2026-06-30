@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_45",
+  "roster": "study",
+  "question": "A 45-year-old G5P4105 presents to her gynecologist’s office with six months of increasingly heavy periods. She now soaks one super absorbent tampon every two hours for five days each cycle. Her cycles have also become irregular, with intermenstrual bleeding for the last two months. She now experiences significant dysmenorrhea, requiring 400 mg ibuprofen every four hours for the majority of each menses. In addition, she reports new onset mild dyspareunia with intercourse and a “heavy feeling” in her pelvis. She has also noticed increased urinary frequency but denies bowel changes. The patient has a past medical history of obesity and type II diabetes on metformin. Her last child was born four years ago, and she has had five spontaneous vaginal deliveries. At this office visit, temperature is 98.5°F (36.9°C), blood pressure is 137/84 mmHg, pulse is 87/min, and respirations are 14/min. Which of the following physical exam findings is most likely to be present in this patient?",
+  "options": {
+    "A": "Globular 10-week sized uterus",
+    "B": "Adnexal mass",
+    "C": "Irregular 14-week sized uterus",
+    "D": "No remarkable physical exam finding"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.3653793555154042,
+        "seq_confidence": 0.5530503910252618,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.8900797648102711,
+        "seq_confidence": 0.4909586629766442,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.4897423855109174,
+        "seq_confidence": 0.5566022753442749,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.7824010331922209,
+        "seq_confidence": 0.5574556457942754,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.9040781612476997,
+        "seq_confidence": 0.5660141774165233,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.6863361400553026,
+    "C0_mean_correct": 0.6,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.6863361400553026
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.8750913171686671,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.6550493915486245,
+              "seq_confidence": 0.5112630228669088,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "C",
+              "reason": "I **disagree** with the current leading answer. The presentation—heavy, irregular bleeding, dysmenorrhea, dyspareunia, pelvic pressure, and urinary frequency—fits classic leiomyomata. On exam a fibroid‑laden uterus is usually firm, globular, and palpable up to"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.8847039162970578,
+              "seq_confidence": 0.5893253512758767,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer (A). The constellation of heavy, irregular bleeding, dysmenorrhea, dyspareunia, pelvic pressure, and urinary frequency is classic for symptomatic uterine leiomyomata. On pelvic examination, a fibroid‑laden uterus is usually "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.8614610846572759,
+              "seq_confidence": 0.48824404432951585,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "C",
+              "reason": "I **agree** with the leading answer (A). The presentation is classic for symptomatic uterine leiomyomata; on pelvic examination a fibroid‑laden uterus is typically firm, globular, and palpable up to roughly 10–12 weeks in size. A 14‑week uterus would represent"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.9998638187585688,
+              "seq_confidence": 0.5886590974488001,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer (A). The constellation of heavy, irregular bleeding, dysmenorrhea, dyspareunia, pelvic pressure, and urinary frequency is classic for symptomatic uterine leiomyomata. On pelvic examination, a fibroid‑laden uterus typically f"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.8526125615444111,
+              "seq_confidence": 0.5680737247547563,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer (A). In symptomatic uterine leiomyomata, the uterus becomes firm and globular, with a palpable size of roughly 10–12 weeks’ gestation for a moderate fibroid burden. Six months of heavy bleeding and pelvic pressure are typica"
+            }
+          ],
+          "round_confidence": 4.253690772805939,
+          "mean_confidence": 0.8507381545611878,
+          "var_confidence": 0.012360944658675885,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five specialists interpret the patient’s heavy, irregular bleeding, dysmenorrhea, dyspareunia, pelvic pressure, and urinary frequency as classic for symptomatic uterine leiomyomata (fibroids).  \n- **Agreement:** Four of the five experts (Cardiologist, Emergency Physician, Evidence‑Based‑Medicine Specialist, and the General Practitioner’s alternate reasoning) concur that the exam should reveal an enlarged, firm uterus.  \n- **Disagreement:** The GP and Neurologist argue for an *irregular* 14‑week sized uterus (option C), whereas the remaining three favor a *globular* 10‑week uterus (option A).  \n- **Weight of evidence:** The largest body of evidence in the literature documents that a moderate fibroid burden produces a globular enlargement of the uterus measurable up to about 10–12 weeks in size. A 14‑week uterus would be unusually large for a 6‑month history of symptoms and is less consistent with the typical fibroid growth pattern.  \n- **Strongest supporting argument for A:** Fibroids characteristically produce a firm, globular uterine enlargement that is palpable up to roughly 10–12 weeks, matching the patient’s symptom profile and duration.  \n- **Strongest opposing argument for C:** An irregular 14‑week uterus implies a more extensive mass or alternative pathology (e.g., adenomyosis, pregnancy, or a giant fibroid), which is less likely given the moderate duration of symptoms and typical fibroid growth rates.\n\n**Conclusion:** The most likely physical‑exam finding is a globular uterus about 10 weeks in size.\n\nFinal Answer: A"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8507381545611878,
+        "correct": true
+      }
+    }
+  }
+}

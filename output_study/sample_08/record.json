@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_08",
+  "roster": "study",
+  "question": "A 65-year-old man is brought to the emergency department 30 minutes after the onset of acute chest pain. He has hypertension and asthma. Current medications include atorvastatin, lisinopril, and an albuterol inhaler. He appears pale and diaphoretic. His pulse is 114/min and blood pressure is 130/88 mm Hg. An ECG shows ST-segment depressions in leads II, III, and aVF. Laboratory studies show an increased serum troponin T concentration. The patient is treated for acute coronary syndrome and undergoes percutaneous transluminal coronary angioplasty. At the time of discharge, echocardiography shows a left ventricular ejection fraction of 58%. In addition to aspirin, which of the following drugs should be added to this patient's medication regimen?",
+  "options": {
+    "A": "Nifedipine",
+    "B": "Enoxaparin",
+    "C": "Clopidogrel",
+    "D": "Spironolactone"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.5650584852251556,
+        "seq_confidence": 0.6434738297082359,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.9520809056143212,
+        "seq_confidence": 0.67064585085055,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.9129067395973642,
+        "seq_confidence": 0.6354896580252013,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.841169992943906,
+        "seq_confidence": 0.6710247443216564,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.8079109156696265,
+        "seq_confidence": 0.7092364237135822,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8158254078100746,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "C",
+      "correct": true,
+      "mean_confidence": 0.8158254078100746
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": true,
+      "answer_confidence": 0.7751985441094081,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.7343019645507542,
+              "seq_confidence": 0.6186836378369128,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current consensus that clopidogrel (Option C) is the appropriate addition. The patient has undergone PCI for an acute MI and is already on aspirin; guideline‑based secondary prevention mandates dual antiplatelet therapy (DAPT) with a P2Y12 inh"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.9810693419215883,
+              "seq_confidence": 0.6127056345580087,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the consensus answer (C). After a percutaneous coronary intervention for acute MI, guideline‑based secondary prevention requires dual antiplatelet therapy (DAPT): low‑dose aspirin plus a P2Y12 inhibitor such as clopidogrel, ticagrelor, or prasugre"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.9004088250204583,
+              "seq_confidence": 0.644377097752947,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that clopidogrel (Option C) is the correct medication to add. After an acute myocardial infarction treated with percutaneous coronary intervention, guideline‑based secondary prevention requires dual antiplatelet therapy (DAPT): l"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.5320582588469629,
+              "seq_confidence": 0.6478443351589689,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the leading answer (C). After PCI for an acute MI, guidelines mandate dual antiplatelet therapy (DAPT) for at least 12 months: low‑dose aspirin plus a P2Y12 inhibitor such as clopidogrel, ticagrelor, or prasugrel. The patient is already on aspirin"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.8619845308436175,
+              "seq_confidence": 0.6144160383465981,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the consensus answer (C). After an acute MI treated with PCI, the ACC/AHA/ESC guidelines recommend dual antiplatelet therapy (DAPT) for at least 12 months: low‑dose aspirin plus a P2Y12 inhibitor (clopidogrel, ticagrelor, or prasugrel). Clopidogre"
+            }
+          ],
+          "round_confidence": 4.009822921183381,
+          "mean_confidence": 0.8019645842366762,
+          "var_confidence": 0.02455996626954119,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis:**  \nAll five specialists independently concluded that the appropriate medication to add to the patient’s regimen after discharge from PCI is **clopidogrel** (Option C). Each report highlights the same key guideline principle: after an acute coronary syndrome treated with percutaneous coronary intervention, long‑term secondary prevention requires dual antiplatelet therapy (DAPT) consisting of low‑dose aspirin plus a P2Y12 inhibitor (clopidogrel, ticagrelor, or prasugrel).  \n\n**Agreement:**  \n- All agree that aspirin is already in place and a second antiplatelet agent is required.  \n- All reject the other options:  \n  - **Enoxaparin** is an anticoagulant used only acutely, not for chronic maintenance post‑PCI.  \n  - **Nifedipine** is a calcium‑channel blocker with no role in post‑PCI antithrombotic strategy.  \n  - **Spironolactone** is reserved for heart‑failure with reduced EF or significant remodeling, which is absent here (EF 58 %).  \n\n**Disagreement:** None.  \n\n**Strongest Supporting Argument:** The ACC/AHA/ESC guideline mandate for DAPT after PCI—provides the highest level of evidence for preventing stent thrombosis and recurrent ischemia.  \n\n**Strongest Opposing Argument:** None of the other drug options have a guideline‑based indication in this clinical context; their potential benefits are outweighed by lack of evidence for post‑PCI use.  \n\n**Tentative Group Answer:** Add clopidogrel to the patient’s discharge medication list.  \n\nFinal Answer: C"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8019645842366762,
+        "correct": true
+      }
+    }
+  }
+}

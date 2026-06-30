@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_69",
+  "roster": "study",
+  "question": "A 57-year-old female with a past medical history of alcoholism presents to the emergency room vomiting bright red blood. She is accompanied by her partner, who reports that she had been complaining of black and tarry stools for the past several days. Vital signs are temperature 37 degrees celsius, heart rate 141 beats per minute, blood pressure 90/60, respiratory rate 20, and oxygen saturation 99% on room air. On physical examination, she has splenomegaly and a positive fluid wave. The remainder of her examination is within normal limits. The patient is stabilized with intravenous fluids, and her blood pressure improves. Subsequent emergent upper endoscopy reveals bleeding from the submucosal veins in the lower 1/3 of the esophagus, but no gastric bleed. In the endoscopy suite she also receives IV octreotide. After intervention and resolution of her acute bleed, which of the following pharmacologic agents is indicated?",
+  "options": {
+    "A": "Phentolamine",
+    "B": "Prazosin",
+    "C": "Nifedipine",
+    "D": "Nadalol"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.508337039852776,
+        "seq_confidence": 0.6711310805147408,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.6400682060840375,
+        "seq_confidence": 0.6507419213417522,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.3838294728232327,
+        "seq_confidence": 0.5971212257233467,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.25016544363527116,
+        "seq_confidence": 0.7237300278541997,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.4460912757391888,
+        "seq_confidence": 0.6407675264958346,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.4456982876269012,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.4456982876269012
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.36592183863671596,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.6232345246572326,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the group’s conclusion that the appropriate agent after acute variceal control is a non‑selective β‑blocker. The patient has alcoholic cirrhosis with esophageal variceal bleeding; guideline‑based secondary prophylaxis calls for either endoscop"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.6517274070794109,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the consensus that the appropriate post‑bleeding pharmacologic agent is **nadolol (option D)**. Non‑selective β‑blockers (propranolol, nadolol, carvedilol) are the guideline‑recommended first‑line drugs for secondary prophylaxis of esophageal "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.597767290921185,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the consensus that nadolol (option D) is the appropriate drug for secondary prophylaxis after variceal hemorrhage. The patient has alcoholic cirrhosis with portal hypertension‑related esophageal varices; guidelines (AASLD, Baveno) recommend a "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.39886246403580705,
+              "seq_confidence": 0.5786374805322437,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the consensus answer of D. The patient has acute bleeding from esophageal varices secondary to portal hypertension; after hemostasis, guideline‑directed secondary prophylaxis requires a non‑selective β‑blocker to lower portal pressure and redu"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.6950326527022658,
+              "seq_confidence": 0.6787097856201769,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the consensus that the post‑bleed medication should be a non‑selective β‑blocker. The AASLD and Baveno guidelines state that secondary prophylaxis of esophageal variceal hemorrhage is best achieved with either endoscopic band ligation or a non"
+            }
+          ],
+          "round_confidence": 4.093486573013779,
+          "mean_confidence": 0.8186973146027559,
+          "var_confidence": 0.0580036314075299,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\nAll five specialists independently concluded that the appropriate post‑bleeding pharmacologic agent is **nadolol (option D)**. Their reasoning converges on the following points:\n\n| Aspect | Consensus |\n|--------|-----------|\n| **Clinical problem** | Acute esophageal variceal hemorrhage secondary to portal hypertension from alcoholic cirrhosis. |\n| **Acute management** | IV octreotide and endoscopic variceal ligation/therapy to control bleeding. |\n| **Goal after stabilization** | Prevent re‑bleeding (secondary prophylaxis). |\n| **Evidence‑based therapy** | Non‑selective β‑blockers (propranolol, nadolol, carvedilol) are first‑line for reducing portal venous pressure and preventing variceal recurrence. |\n| **Choice among options** | Only *nadolol* is a non‑selective β‑blocker; the other agents (phentolamine, prazosin, nifedipine) target α‑adrenergic or calcium‑channel pathways and lack guideline support for this indication. |\n| **Conclusion** | Nadolol is indicated. |\n\n**Agreement/Disagreement**\n\nAll specialists agree; none present a conflicting viewpoint. The collective evidence from major guidelines (AASLD, Baveno) and clinical trials supports the use of non‑selective β‑blockers for secondary prophylaxis of esophageal variceal bleeding.\n\n**Strongest Supporting Argument**\n\nThe highest‑quality evidence—randomized trials and guideline consensus—demonstrates that non‑selective β‑blockers effectively lower portal pressure, reduce variceal wall tension, and decrease re‑bleeding rates. Nadolol, being a long‑acting, non‑selective β‑blocker, offers these benefits without the side‑effect profile of newer agents.\n\n**Strongest Opposing Argument**\n\nNo credible opposing argument is presented among the reports. While nifedipine can lower portal pressure, its evidence is weaker and it is not recommended as first‑line for secondary prophylaxis; thus it does not challenge the choice of nadolol.\n\n**Tentative Group Answer (non‑binding)**\n\nConsidering the unanimous agreement and guideline endorsement, the most appropriate pharmacologic agent after acute variceal bleed control is **nadolol (option D)**.\n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8186973146027559,
+        "correct": true
+      }
+    }
+  }
+}

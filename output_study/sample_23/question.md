@@ -1,0 +1,12 @@
+# sample_23
+
+Question:
+A 30-year-old African American woman comes to the physician for the evaluation of a dry cough and chest discomfort for the past 3 days. During this period, the patient has had headaches, muscle aches, joint pain, fever, and chills. Ten days ago, she was hiking with her family in Mississippi. The patient has asthma that is treated with an albuterol inhaler. Her mother has a lung disease treated with methotrexate. The patient has smoked one pack of cigarettes daily for the past 10 years. Her temperature is 38°C (100.4°F). Physical examination shows slight wheezes throughout both lung fields. Laboratory studies and urinalysis are positive for polysaccharide antigen. Bronchoalveolar lavage using silver/PAS-staining shows macrophages filled with a dimorphic fungus with septate hyphae. Which of the following is the most likely cause of this patient's symptoms?
+
+Options:
+A. Legionella pneumophila infection
+B. Pneumocystis pneumonia
+C. Histoplasma capsulatum infection
+D. Blastomyces dermatitidis infection
+
+*Gold answer: C — Histoplasma capsulatum infection*

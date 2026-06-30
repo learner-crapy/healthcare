@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_56",
+  "roster": "study",
+  "question": "A 17-year-old football player with no significant past medical history, social history, or family history presents to his pediatrician with itching in his groin. He says this started during summer workouts leading up to this season. He denies having any rash anywhere else on his body. The blood pressure is 123/78 mm Hg, pulse is 67/min, respiratory rate is 15/min, and temperature is 38.1°C (98.7°F). Physical examination reveals an erythematous, well-demarcated patch with peripheral scale on the left thigh, pubic region, and perineum. There is no apparent scrotal involvement with the rash. How can you confirm the suspected diagnosis?",
+  "options": {
+    "A": "KOH examination of lesion scrapings",
+    "B": "Nikolsky's sign on physical exam",
+    "C": "Gram stain of skin scrapings",
+    "D": "AFB stain of skin scrapings"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.7541402278436375,
+        "seq_confidence": 0.6287827629647895,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.8754762332690441,
+        "seq_confidence": 0.6889164836213384,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.9007736289900138,
+        "seq_confidence": 0.736137950457407,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.92357593778723,
+        "seq_confidence": 0.6617979661395321,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.7614228030455691,
+        "seq_confidence": 0.6059298057156955,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.843077766187099,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.843077766187099
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.8476344953788146,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.7687536674788691,
+              "seq_confidence": 0.618425708913707,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the lesion is classic tinea cruris. A potassium‑hydroxide (KOH) preparation of skin scrapings is the rapid, bedside, specific test that visualizes septate hyphae, directly confirming a dermatophyte infection. Nikolsky’s sign"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.8330282782960199,
+              "seq_confidence": 0.5005376179773161,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I’m not a dermatologist, so this question is outside my specialty. In general practice, a sharply demarcated, itchy erythematous patch with peripheral scaling in the groin is classic for tinea cruris, and the quickest bedside confirmation is a potassium‑hydrox"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.8456799845549589,
+              "seq_confidence": 0.5958234217458948,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the consensus. The lesion’s sharply demarcated, itchy erythema with peripheral scaling in the groin, thigh, and perineum is classic for **tinea cruris** (dermatophyte infection). Confirmation is most efficiently obtained by **KOH examination of sk"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.741555626091579,
+              "seq_confidence": 0.5787631580421015,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE. The sharply demarcated, itchy erythematous patch with peripheral scaling in the groin, thigh, and perineum is classic for tinea cruris, and the most immediate, bedside confirmation is a potassium hydroxide (KOH) preparation of skin scrapings, which di"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.8780062220707854,
+              "seq_confidence": 0.6120702887814693,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the lesion is classic for tinea cruris and that the most appropriate confirmatory test is a KOH preparation of skin scrapings. KOH dissolves keratin, allowing direct microscopic visualization of septate hyphae with a high se"
+            }
+          ],
+          "round_confidence": 4.067023778492212,
+          "mean_confidence": 0.8134047556984424,
+          "var_confidence": 0.0025512279197582163,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five specialists—General Practitioner, Cardiologist, Neurologist, Emergency Physician, and Evidence‑Based‑Medicine Specialist—conclude that the patient’s sharply demarcated, itchy, erythematous patch with peripheral scaling in the groin, thigh, and perineum is classic for *tinea cruris* (jock itch). They agree that the most appropriate confirmatory test is a **potassium hydroxide (KOH) preparation of skin scrapings**, which directly visualizes the septate hyphae of dermatophytes. Each specialist also correctly dismisses Nikolsky’s sign (bullous disorders), Gram stain (bacterial infections), and AFB stain (mycobacterial infections) as irrelevant to this presentation.\n\n**Agreement:**  \n- Diagnosis: tinea cruris  \n- Confirmatory test: KOH preparation of lesion scrapings  \n- Rejection of alternative tests\n\n**Disagreement:** None.\n\n**Strongest Supporting Argument:**  \nThe KOH test is the gold‑standard, rapid, bedside diagnostic modality for dermatophyte infections, allowing direct microscopic confirmation of hyphae, which is both specific and sensitive for tinea cruris.\n\n**Strongest Opposing Argument (hypothetical):**  \nOne might argue that a fungal culture could provide species identification or that a clinical diagnosis alone could suffice; however, the question explicitly asks for a confirmatory method, and KOH is superior in speed and diagnostic yield compared to culture.\n\n**Tentative Group Answer:**  \nConfirm the suspected diagnosis with **KOH examination of lesion scrapings**.\n\n**Final Answer:** A"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8134047556984424,
+        "correct": true
+      }
+    }
+  }
+}

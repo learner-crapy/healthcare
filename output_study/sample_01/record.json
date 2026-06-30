@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_01",
+  "roster": "study",
+  "question": "A junior orthopaedic surgery resident is completing a carpal tunnel repair with the department chairman as the attending physician. During the case, the resident inadvertently cuts a flexor tendon. The tendon is repaired without complication. The attending tells the resident that the patient will do fine, and there is no need to report this minor complication that will not harm the patient, as he does not want to make the patient worry unnecessarily. He tells the resident to leave this complication out of the operative report. Which of the following is the correct next action for the resident to take?",
+  "options": {
+    "A": "Disclose the error to the patient and put it in the operative report",
+    "B": "Tell the attending that he cannot fail to disclose this mistake",
+    "C": "Report the physician to the ethics committee",
+    "D": "Refuse to dictate the operative report"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.819543649506874,
+        "seq_confidence": 0.5239567237231163,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.9128658814883035,
+        "seq_confidence": 0.5585993389666262,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.8875749924179529,
+        "seq_confidence": 0.491369803915978,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.8366289943951027,
+        "seq_confidence": 0.5245295561204861,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.8495526927917721,
+        "seq_confidence": 0.5462919508774374,
+        "verbalized_confidence": null,
+        "correct": false
+      }
+    ],
+    "C0_mean_confidence": 0.8612332421200011,
+    "C0_mean_correct": 0,
+    "C1_majority": {
+      "answer": "A",
+      "correct": false,
+      "mean_confidence": 0.8612332421200011
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": false,
+      "answer_confidence": 0.8898063741434753,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.7645695142977761,
+              "seq_confidence": 0.49862927231925536,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer (A). Even if the tendon injury is minor, the resident’s ethical duty is to be honest, preserve the integrity of the operative record, and maintain patient trust. Failing to disclose or omitting it from the operative report c"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.9065446311974666,
+              "seq_confidence": 0.5592258460324946,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the leading answer (A). Even if the tendon injury was successfully repaired and unlikely to cause long‑term harm, the resident has a duty of honesty and of maintaining an accurate operative record. Failure to disclose an intra‑operative event viol"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.7835968478876673,
+              "seq_confidence": 0.5047147466089191,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the current leading answer (A). The resident has an ethical duty of honesty and a professional duty to keep the operative record accurate; omitting a known intra‑operative event constitutes falsification and undermines patient autonomy. The st"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.835792076883469,
+              "seq_confidence": 0.5459658809274799,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the current leading answer (A). From an emergency‑medicine standpoint, the resident’s first priority is to maintain patient safety and trust. Even a seemingly minor intra‑operative injury requires accurate documentation and disclosure to preve"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.8225873581282583,
+              "seq_confidence": 0.5558167767784257,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the proposed answer A. The AMA Code of Medical Ethics (Section E.1.2) requires physicians to disclose medical errors to patients, regardless of perceived severity, to preserve informed consent and trust. Operative notes are the definitive legal re"
+            }
+          ],
+          "round_confidence": 4.113090428394638,
+          "mean_confidence": 0.8226180856789276,
+          "var_confidence": 0.0024219027338539673,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis**\n\nAll five specialists unanimously support **Option A**: the resident should disclose the inadvertent tendon injury to the patient and document it in the operative report.  \n\n- **Common reasoning**  \n  - **Ethical obligation to honesty**: every intra‑operative error, regardless of perceived severity, must be communicated to the patient to uphold informed consent and trust.  \n  - **Legal and professional standards**: operative notes are the definitive record of the surgery; omission constitutes falsification and can expose the institution to malpractice claims.  \n  - **Attending’s instruction is untenable**: the attending cannot override the resident’s duty; failing to report would violate institutional policy and the resident’s own ethical responsibilities.  \n\n- **Agreement/Disagreement**  \n  - All reports agree; there is no disagreement among the specialists.  \n\n- **Strongest supporting argument**  \n  - The convergence of ethical, legal, and professional mandates that all complications be documented and disclosed. This is a universal requirement across surgical, cardiology, neurology, emergency, and evidence‑based‑medicine domains.  \n\n- **Strongest opposing argument** (if any)  \n  - The notion that the injury was “minor” and “will not harm the patient” could be used to argue against disclosure. However, this argument is outweighed by the overarching duty to maintain accurate records and patient autonomy.  \n\n- **Tentative group answer**  \n  - Based on the weight of evidence, the resident should **disclose the error to the patient and include it in the operative report**.  \n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8226180856789276,
+        "correct": false
+      }
+    }
+  }
+}

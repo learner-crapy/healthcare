@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_59",
+  "roster": "study",
+  "question": "A 2-year-old boy is brought to the physician for evaluation of pallor and increasing lethargy for 2 days. One week ago, he experienced abdominal pain, vomiting, and bloody diarrhea that have since subsided. The patient's father states that they returned early from a 6-week roadtrip in Mexico because of these symptoms. His parents have been giving him oral rehydration solution. His immunizations are up-to-date. He appears pale. His temperature is 38.4°C (101.1°F), pulse is 130/min, respirations are 35/min, and blood pressure is 95/50 mm Hg. Examination shows scleral icterus. The abdomen is soft and nontender; there is no rebound or guarding. Bowel sounds are hyperactive. The remainder of the examination shows no abnormalities. Laboratory studies show:\nHemoglobin 8.5 g/dL\nMean corpuscular volume 94 μm3\nLeukocyte count 18,000/mm3\nPlatelet count 45,000/mm3\nProthrombin time 12 sec\nPartial thromboplastin time 34 sec\nSerum\nUrea nitrogen 28 mg/dL\nCreatinine 1.6 mg/dL\nBilirubin\nTotal 2.5 mg/dL\nDirect 0.1 mg/dL\nLactate dehydrogenase 1658 U/L\nA blood smear shows schistocytes. Which of the following is the most likely diagnosis?",
+  "options": {
+    "A": "Henoch-Schönlein Purpura",
+    "B": "Thrombotic thrombocytopenic purpura",
+    "C": "Hemolytic uremic syndrome",
+    "D": "Immune thrombocytopenic purpura"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.2663689538904817,
+        "seq_confidence": 0.6741854071693173,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.7887558863414982,
+        "seq_confidence": 0.6797148760213879,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.5580855967091692,
+        "seq_confidence": 0.6641994432523357,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.38733541004664934,
+        "seq_confidence": 0.6410643591612063,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.5085296504270411,
+        "seq_confidence": 0.6471300664870603,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.5018150994829679,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "C",
+      "correct": true,
+      "mean_confidence": 0.5018150994829679
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": true,
+      "answer_confidence": 0.16563433888443382,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.16229689595581306,
+              "seq_confidence": 0.5854231842375177,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the most likely diagnosis is **C. Hemolytic uremic syndrome (HUS)**. The child’s presentation—recent bloody diarrhea after travel (classic Shiga‑toxin trigger), microangiopathic hemolytic anemia (schistocytes, ↑LDH,"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.3167216506843958,
+              "seq_confidence": 0.6486390343867885,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s conclusion that the most likely diagnosis is **C. Hemolytic uremic syndrome (HUS)**. The child’s recent bloody diarrhea, schistocytes, markedly elevated LDH, thrombocytopenia, and acute renal failure are classic for Shiga‑toxin–mediate"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.427546145665579,
+              "seq_confidence": 0.6992579186284327,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely diagnosis is **C. Hemolytic uremic syndrome**. The child’s recent bloody diarrhea after travel is classic for Shiga‑toxin–producing *E. coli*, a well‑known trigger of typical HUS. The laboratory profile—microangiopathic hemolyt"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.5051599028622175,
+              "seq_confidence": 0.7381681364760426,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel that the most likely diagnosis is **C. Hemolytic uremic syndrome**. **Why:** The child’s recent bloody diarrhea after travel is the classic trigger for Shiga‑toxin–mediated HUS. His laboratory profile shows microangiopathic hemolytic"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.4945960785067933,
+              "seq_confidence": 0.6295746506201789,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the most likely diagnosis is **C. Hemolytic uremic syndrome (HUS)**. **Reasoning** - **Microangiopathic hemolytic anemia**: schistocytes, LDH 1658 U/L, indirect hyperbilirubinemia. - **Thrombocytopenia**: 45 000 /µL"
+            }
+          ],
+          "round_confidence": 1.9063206736747986,
+          "mean_confidence": 0.38126413473495974,
+          "var_confidence": 0.01648973985614167,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis**\n\nAll five specialists (General Practitioner, Cardiologist, Neurologist, Emergency Physician, Evidence‑Based‑Medicine Specialist) converged on the same conclusion: the child’s presentation is most consistent with **hemolytic uremic syndrome (HUS)**.\n\n- **Consensus on key findings**  \n  - Recent bloody diarrhea after travel (classic Shiga‑toxin trigger).  \n  - Microangiopathic hemolytic anemia: anemia (Hb 8.5 g/dL), schistocytes, markedly elevated LDH (1658 U/L), indirect hyperbilirubinemia.  \n  - Thrombocytopenia (45 000/µL).  \n  - Acute kidney injury: BUN 28 mg/dL, Cr 1.6 mg/dL.  \n  - Normal coagulation studies (PT 12 s, aPTT 34 s), ruling out DIC.  \n  - Absence of neurologic deficits or purpuric rash.\n\n- **Differential considerations**  \n  - **Thrombotic thrombocytopenic purpura (TTP)**: would have normal renal function and prominent neurologic signs; platelet count usually >50 k/µL.  \n  - **Henoch‑Schönlein purpura (HSP)**: requires palpable purpura, arthralgia, and does not produce MAHA or severe renal failure.  \n  - **Immune thrombocytopenic purpura (ITP)**: isolated thrombocytopenia without hemolysis or renal involvement.  \n\n- **Disagreements** – None. All reports agreed on the same diagnosis and reasoning.\n\n**Strongest Supporting Argument**  \nThe classic triad of hemolytic uremic syndrome—microangiopathic hemolytic anemia with schistocytes and elevated LDH, thrombocytopenia, and acute renal failure—following a Shiga‑toxin‑producing *E. coli* diarrheal illness.\n\n**Strongest Opposing Argument**  \nThe most plausible alternative is TTP, but its typical features (normal renal function, neurologic manifestations, higher platelet counts) are not present here, weakening its candidacy.\n\n**Tentative Group Answer**  \nGiven the unanimity of the panel and the weight of the supporting evidence, the most likely diagnosis is **Hemolytic Uremic Syndrome**.\n\n**Final Answer:** C"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.38126413473495974,
+        "correct": true
+      }
+    }
+  }
+}

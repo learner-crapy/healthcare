@@ -1,0 +1,276 @@
+{
+  "sample_id": "sample_43",
+  "roster": "study",
+  "question": "A one-day-old male is evaluated in the hospital nursery for bilious vomiting. The patient has urinated multiple times since birth but has not yet passed meconium. He was born at 38 weeks gestation to a 36-year-old gravida 3 via vaginal delivery. The pregnancy was complicated by gestational diabetes. The patient’s mother received routine prenatal care and declined first trimester screening. She subsequently underwent a quadruple screen at 15 weeks gestation that demonstrated decreased maternal serum alpha-fetoprotein (AFP), increased beta-hCG, decreased unconjugated estriol, and increased inhibin A. Her last ultrasound prior to onset of labor demonstrated an amniotic fluid index (AFI) of 28 cm. The patient’s two older siblings are both healthy. The patient’s temperature is 97.8°F (36.6°C), blood pressure is 58/37 mmHg, pulse is 166/min, and respirations are 38/min. On physical exam, the patient is in moderate distress. His abdomen is firm and distended with hypoactive bowel sounds.\n\nWhich of the following is the most likely etiology of this fetus’s presentation?",
+  "options": {
+    "A": "Duodenal atresia",
+    "B": "Meconium ileus",
+    "C": "Necrotizing enterocolitis",
+    "D": "Pyloric stenosis"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.9998638187585689,
+        "seq_confidence": 0.551464445297183,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.8594632995529752,
+        "seq_confidence": 0.6571146416886767,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.9469117333962089,
+        "seq_confidence": 0.6034882479673734,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.6862425058807761,
+        "seq_confidence": 0.6267214505814931,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.9153810904692169,
+        "seq_confidence": 0.5647078389224163,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8815724896115491,
+    "C0_mean_correct": 0.6,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.8815724896115491
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.7010430951312594,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.9038274428583999,
+              "seq_confidence": 0.5424074879750505,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I DISAGREE with the current leading answer. Duodenal atresia normally presents with **nonbilious** vomiting because the obstruction is proximal to the ampulla of Vater; bilious vomiting, abdominal distension, and failure to pass meconium within 48 h are classi"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.9438177323447527,
+              "seq_confidence": 0.6047538151978649,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely etiology is duodenal atresia. The classic picture of bilious vomiting, abdominal distension, and failure to pass meconium in the first 24 h points to an intestinal obstruction proximal to the ileocecal valve. While most duodena"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.8819524913521882,
+              "seq_confidence": 0.5254619325347198,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I DISAGREE with the current leading answer. Duodenal atresia produces a proximal obstruction **before** the ampulla of Vater; bile is not mixed with gastric contents, so the emesis is typically nonbilious. The infant’s bilious vomiting, abdominal distension, a"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.8634760111192763,
+              "seq_confidence": 0.5978391934496367,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "A",
+              "reason": "I DISAGREE with the current leading answer. Duodenal atresia is proximal to the ampulla of Vater; it produces **non‑bilious** vomiting because bile has not yet entered the duodenum. The infant’s bilious emesis, abdominal distension, and failure to pass meconiu"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.9494761736931633,
+              "seq_confidence": 0.5663713354889194,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree that duodenal atresia is the most likely diagnosis. The quadruple‑screen pattern (↓AFP, ↑β‑hCG, ↓estriol, ↑inhibin‑A) is highly specific for trisomy 21, and Down syndrome is associated with duodenal atresia in ~1–2 % of cases. Duodenal atresia typicall"
+            }
+          ],
+          "round_confidence": 4.542549851367781,
+          "mean_confidence": 0.9085099702735562,
+          "var_confidence": 0.0011360302223709594,
+          "answer_distribution": {
+            "A": 2,
+            "B": 3,
+            "C": 0,
+            "D": 0
+          }
+        },
+        {
+          "round": 2,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.9583857222650444,
+              "seq_confidence": 0.6170378453840092,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I DISAGREE with the current leading answer. Duodenal atresia produces **non‑bilious** vomiting because the obstruction is proximal to the ampulla of Vater; bile is not mixed with gastric contents. In this infant the vomiting is bilious and the abdomen is firm "
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.7788224757017406,
+              "seq_confidence": 0.5784869477211931,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the current leading answer—duodenal atresia. The quadruple‑screen pattern (↓AFP, ↑β‑hCG, ↓estriol, ↑inhibin‑A) is highly specific for trisomy 21, and Down syndrome is associated with duodenal atresia (≈1–2 %)—often due to annular pancreas. In Down"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9208502768683744,
+              "seq_confidence": 0.5647099124472603,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I DISAGREE with the current leading answer (A: duodenal atresia). Duodenal atresia causes **non‑bilious** vomiting because the obstruction is proximal to the ampulla of Vater, where bile enters the gut. This infant, however, vomits biliously, has abdominal dis"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.8877028398349941,
+              "seq_confidence": 0.5895901547306206,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I DISAGREE with the current leading answer (A: duodenal atresia). Duodenal atresia occurs proximal to the ampulla of Vater, so it produces **non‑bilious** vomiting; the infant here has bilious emesis, firm distension, and no meconium in 24 h—classic for a dist"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.9242249500693153,
+              "seq_confidence": 0.6000600360180474,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "A",
+              "reason": "I **DISAGREE** with the current leading answer (duodenal atresia). Duodenal atresia is proximal to the ampulla of Vater and therefore produces **non‑bilious** vomiting; the classic “double‑bubble” sign is seen without distal bowel gas. In contrast, this infant"
+            }
+          ],
+          "round_confidence": 4.469986264739468,
+          "mean_confidence": 0.8939972529478937,
+          "var_confidence": 0.003817104499616159,
+          "answer_distribution": {
+            "A": 1,
+            "B": 4,
+            "C": 0,
+            "D": 0
+          }
+        },
+        {
+          "round": 3,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.9471700442527073,
+              "seq_confidence": 0.5943740657700052,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **DISAGREE** with the current leading answer (A). Duodenal atresia produces **non‑bilious** vomiting because the obstruction is proximal to the ampulla of Vater where bile enters the gut. This infant demonstrates bilious vomiting, firm distension, and no mec"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585688,
+              "seq_confidence": 0.5934513600080501,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "A",
+              "reason": "I am not a cardiologist—this is a pediatric surgical question, so I’ll address the clinical reasoning from a general medical standpoint. **I DISAGREE** with the current leading answer (A). Duodenal atresia causes *non‑bilious* vomiting because the obstruction "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9321116813613467,
+              "seq_confidence": 0.6256947228930774,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I DISAGREE with the current leading answer (A). The quadruple‑screen pattern indicates trisomy 21, but that association is most strongly with duodenal atresia, which produces **non‑bilious** vomiting because the obstruction is proximal to the ampulla of Vater."
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585688,
+              "seq_confidence": 0.5867144547934493,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I DISAGREE with the current leading answer of duodenal atresia. Duodenal atresia is an obstruction proximal to the ampulla of Vater, so the vomitus is typically non‑bilious; bile enters the intestine only after the duodenal entry. The infant’s bilious emesis, "
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.8687254628196971,
+              "seq_confidence": 0.6495935075870138,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I DISAGREE with the current leading answer of duodenal atresia. Duodenal atresia is a proximal obstruction, so vomitus is usually **non‑bilious**; bile is not mixed with gastric contents until the ampulla of Vater. This infant presents with **bilious** vomitin"
+            }
+          ],
+          "round_confidence": 4.7477348259508885,
+          "mean_confidence": 0.9495469651901777,
+          "var_confidence": 0.0023810651253604606,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll specialists agree that the infant’s bilious vomiting, abdominal distension, and failure to pass meconium within the first day point to a proximal intestinal obstruction.  NEC is unlikely because the infant is term and lacks sepsis; pyloric stenosis is excluded by the age and the bilious nature of the emesis.  \n\nThe disagreement centers on whether the obstruction is duodenal atresia (proximal) or meconium ileus (distal).  \n- **Agreement**: every panelist notes the classic “no meconium, bilious vomiting, abdominal distension” picture and rules out NEC and pyloric stenosis.  \n- **Disagreement**: the GP and neurologist favor meconium ileus, while the cardiologist, emergency physician, and EBM specialist favor duodenal atresia.  \n\n**Weighing the arguments**  \n- The strongest support for duodenal atresia is the quadruple‑screen profile (↓AFP, ↑β‑hCG, ↓estriol, ↑inhibin‑A) which is characteristic of trisomy 21, a condition with a well‑documented association (≈1–2 % of Down‑syndrome infants) with duodenal atresia.  \n- The strongest counter‑argument for meconium ileus is the clinical picture of bilious vomiting and no meconium, which is classic for CF.  However, there is no family history of CF, no other suggestive findings, and the prenatal screen strongly indicates Down syndrome rather than CF.  \n\nGiven the preponderance of evidence and the high specificity of the quadruple‑screen pattern for Down syndrome, duodenal atresia is the most likely etiology.  \n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 3,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9495469651901777,
+        "correct": false
+      }
+    }
+  }
+}

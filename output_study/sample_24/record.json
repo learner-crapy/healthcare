@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_24",
+  "roster": "study",
+  "question": "A 62-year-old patient has been hospitalized for a week due to a stroke. One week into the hospitalization, he develops a fever and purulent cough. His vitals include: heart rate 88/min, respiratory rate 20/min, temperature 38.4°C (101.1°F), and blood pressure 110/85 mm Hg. On physical examination, he has basal crackles on the right side of the chest. Chest radiography shows a new consolidation on the same side. Complete blood count is as follows:\nHemoglobin 16 mg/dL\nHematocrit 50%\nLeukocyte count 8,900/mm3\nNeutrophils 72%\nBands 4%\nEosinophils 2%\nBasophils 0%\nLymphocytes 17%\nMonocytes 5%\nPlatelet count 280,000/mm3\nWhat is the most likely causal microorganism?",
+  "options": {
+    "A": "Streptococcus pneumoniae",
+    "B": "Mycobacterium tuberculosis",
+    "C": "Haemophilus influenzae",
+    "D": "Staphylococcus aureus"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.4141192790556869,
+        "seq_confidence": 0.5339391920289727,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.39444594334190114,
+        "seq_confidence": 0.5670103974280436,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.741650830666705,
+        "seq_confidence": 0.5656490197486103,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.37342147346370963,
+        "seq_confidence": 0.5889887798127741,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.689974217226577,
+        "seq_confidence": 0.6141136961114954,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.5227223487509159,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.5227223487509159
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.2873943983548291,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.5018064285729675,
+              "seq_confidence": 0.5981045182875547,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely organism is *Staphylococcus aureus* (option D). The patient developed fever, purulent sputum, and a new right‑sided consolidation more than 48 h after admission—classic hospital‑acquired pneumonia (HAP). Among the listed organi"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.5710894587886156,
+              "seq_confidence": 0.6383649771382751,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely organism is **Staphylococcus aureus (option D)**. The patient developed fever, purulent cough, and a new focal consolidation more than 48 hours after admission—classical criteria for hospital‑acquired pneumonia (HAP). In HAP, t"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.886011322966281,
+              "seq_confidence": 0.5554839573033448,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s choice of *Staphylococcus aureus* (option D). **Rationale** – The infection manifested more than 48 h after admission, classifying it as hospital‑acquired pneumonia (HAP). The patient’s stroke has left him immobile and with impaire"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.4523309169474354,
+              "seq_confidence": 0.5539941708904893,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s selection of Staphylococcus aureus. The key point is the timing: the infection manifested >48 h after admission, which classifies it as hospital‑acquired pneumonia (HAP). In HAP, the most frequent isolates are Staphylococcus aureus"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.6092631416213081,
+              "seq_confidence": 0.5742947855984228,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s selection of Staphylococcus aureus (option D). Hospital‑acquired pneumonia (HAP) is defined as a new pulmonary infiltrate developing ≥48 h after admission, and this patient meets that criterion. Among the organisms listed, S. aureu"
+            }
+          ],
+          "round_confidence": 3.0205012688966075,
+          "mean_confidence": 0.6041002537793215,
+          "var_confidence": 0.022817635440932127,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\nAll five specialists—General Practitioner, Cardiologist, Neurologist, Emergency Physician, and Evidence‑Based‑Medicine (EBM) Specialist—converged on **Staphylococcus aureus** (option D) as the most likely pathogen. Their reasoning rests on the same clinical pillars:\n\n1. **Timing of infection** – The patient developed fever and a new pulmonary infiltrate **>48 h after admission**, which classifies the episode as hospital‑acquired pneumonia (HAP) rather than community‑acquired pneumonia (CAP).\n2. **Risk factors** – A 62‑year‑old stroke patient is immobile, has impaired airway protection, and is exposed to the hospital environment; these factors predispose to colonization and infection by nosocomial organisms.\n3. **Microbial epidemiology** – In HAP, the most frequent isolates are *Staphylococcus aureus* (including MRSA) and gram‑negative rods. Among the given choices, *S. aureus* is the only pathogen that aligns with the nosocomial setting. *Streptococcus pneumoniae* and *Haemophilus influenzae* are classic CAP organisms, while *Mycobacterium tuberculosis* presents with a chronic, subacute course.\n4. **Clinical presentation** – Fever, purulent sputum, and a focal consolidation on CXR are typical of bacterial pneumonia, and the mild neutrophilic leukocytosis supports a bacterial etiology.\n\n**Agreement / Disagreement**\n\n- **Agree**: All specialists agree that the infection is hospital‑acquired and that *S. aureus* is the most plausible organism among the options.\n- **Disagree**: None. No dissenting viewpoints were provided.\n\n**Strongest Supporting Argument**\n\nThe most compelling point is the **timing (>48 h post‑admission) combined with the hospital environment**, which epidemiologically points to *Staphylococcus aureus* as the leading cause of HAP in a stroke patient.\n\n**Strongest Opposing Argument**\n\nThe only plausible counter‑argument would be that *Streptococcus pneumoniae* remains a common pathogen in all types of pneumonia, including some hospital settings. However, this argument is weakened by the clear HAP definition and the absence of risk factors (e.g., prior antibiotic exposure, mechanical ventilation) that would favor *S. pneumoniae*.\n\n**Tentative Group Answer**\n\nGiven the unanimity of the panel and the epidemiologic fit, the most likely causal microorganism is **Staphylococcus aureus**.\n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6041002537793215,
+        "correct": true
+      }
+    }
+  }
+}

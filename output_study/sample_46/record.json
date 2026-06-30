@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_46",
+  "roster": "study",
+  "question": "A man is brought into the emergency department by the police department. The officer state that the man has been arrested multiple times for public alcohol intoxication, but recently became homeless. On exam, the man is behaving erratically. His vitals are all within normal limits. He appears confused and has a slurred speech. On gait exam, the patient is ataxic and cannot stand without support for more than a few seconds. Labs return with the following values: Na 140, K 4, Cl 106, BUN 8, Cr 2. His ABG has pH 7.3, PaCO2 13mm, PaO2 130mm, HCO3 7. His urinalysis is shown in Figure 1. Blood salicylate levels return as normal. While you await other diagnostic tests, which of the following should be administered next to treat this patient?",
+  "options": {
+    "A": "Ethanol",
+    "B": "Naltrexone",
+    "C": "Naloxone",
+    "D": "Fomepizole"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.999863818758569,
+        "seq_confidence": 0.6137167196848992,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.6855241993256794,
+        "seq_confidence": 0.6273766503008507,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.7722849363000699,
+        "seq_confidence": 0.6052948646634684,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.8112550191199546,
+        "seq_confidence": 0.6190781397014524,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.6805318351421653,
+        "seq_confidence": 0.5737241175379738,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.7898919617292877,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.7898919617292877
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.5571386388826289,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.5207114357354029,
+              "seq_confidence": 0.6049917792039164,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that this is ethylene glycol intoxication, evidenced by the high‑anion‑gap metabolic acidosis (pH 7.3, HCO₃⁻ ≈ 7 mmol/L), renal dysfunction (Cr 2 mg/dL), and calcium‑oxalate crystals on urinalysis. The antidote is an alcohol‑dehy"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.8494952076355214,
+              "seq_confidence": 0.6508369968263923,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the consensus answer. The laboratory picture – high‑anion‑gap metabolic acidosis (pH 7.3, HCO₃⁻ ≈ 7 mmol/L), marked hyperventilation (PaCO₂ 13 mmHg), acute kidney injury (Cr 2 mg/dL), and calcium‑oxalate crystals on urinalysis – is classic for eth"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.39864950860931864,
+              "seq_confidence": 0.6837362823789866,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the consensus answer of D. The laboratory profile shows a classic high‑anion‑gap metabolic acidosis (pH 7.3, HCO₃⁻ ≈ 7 mmol/L), severe respiratory alkalosis (PaCO₂ 13 mmHg) from compensatory hyperventilation, and acute renal failure (Cr 2 mg/dL). "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.5198600163141845,
+              "seq_confidence": 0.6257510863758264,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the consensus answer of **D**. The picture of a high‑anion‑gap metabolic acidosis (pH 7.3, HCO₃⁻ ≈ 7 mmol/L), severe respiratory alkalosis (PaCO₂ 13 mmHg), acute renal failure (Cr 2 mg/dL), and calcium‑oxalate crystals on urinalysis is classic for"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.46444188929967956,
+              "seq_confidence": 0.6076351355463264,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus answer of D. The laboratory profile shows a classic high‑anion‑gap metabolic acidosis (pH 7.3, HCO₃⁻ ≈ 7 mmol/L) with severe respiratory alkalosis (PaCO₂ 13 mmHg) and acute renal failure (Cr 2 mg/dL), and the urinalysis reveals c"
+            }
+          ],
+          "round_confidence": 2.7531580575941073,
+          "mean_confidence": 0.5506316115188215,
+          "var_confidence": 0.02433775697903244,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\nAll five specialists converge on the same clinical picture: a high‑anion‑gap metabolic acidosis (pH 7.3, HCO₃⁻ ≈ 7 mmol/L, AG ≈ 30) with marked hyperventilation (PaCO₂ 13 mmHg), acute kidney injury (Cr 2 mg/dL), and a urinalysis that (Figure 1) displays calcium‑oxalate crystals. These findings are classic for **ethylene glycol (EG) ingestion**.  \n\n- **Agreement**  \n  - Identification of EG poisoning as the most likely cause.  \n  - Recognition that the antidote is an alcohol‑dehydrogenase inhibitor.  \n  - Consensus that **fomepizole** is the first‑line agent because it specifically blocks ADH, has a better safety profile, and requires no monitoring of intoxication levels.  \n  - All specialists dismiss naloxone, naltrexone, and ethanol as inappropriate for this presentation.\n\n- **No significant disagreement**; the only minor variation is the acknowledgment that ethanol can be used if fomepizole is unavailable, but it is not preferred.\n\n**Strongest Supporting Argument**  \nThe combination of a high‑anion‑gap metabolic acidosis, acute renal failure, and calcium‑oxalate crystals on urinalysis provides unequivocal evidence of ethylene glycol poisoning, for which fomepizole is the established antidote.\n\n**Strongest Opposing Argument**  \nNone of the specialists present a compelling alternative diagnosis or antidote that would outweigh the evidence for EG poisoning and fomepizole therapy.\n\n**Tentative Group Answer**  \nAdministration of **fomepizole** is the most appropriate next step.\n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.5506316115188215,
+        "correct": true
+      }
+    }
+  }
+}

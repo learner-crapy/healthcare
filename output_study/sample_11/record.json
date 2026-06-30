@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_11",
+  "roster": "study",
+  "question": "A 24-year-old G2P1 woman at 39 weeks’ gestation presents to the emergency department complaining of painful contractions occurring every 10 minutes for the past 2 hours, consistent with latent labor. She says she has not experienced vaginal discharge, bleeding, or fluid leakage, and is currently taking no medications. On physical examination, her blood pressure is 110/70 mm Hg, heart rate is 86/min, and temperature is 37.6°C (99.7°F). She has had little prenatal care and uses condoms inconsistently. Her sexually transmitted infections status is unknown. As part of the patient’s workup, she undergoes a series of rapid screening tests that result in the administration of zidovudine during delivery. The infant is also given zidovudine to reduce the risk of transmission. A confirmatory test is then performed in the mother to confirm the diagnosis of HIV. Which of the following is most true about the confirmatory test?",
+  "options": {
+    "A": "It is a Southwestern blot, identifying the presence of DNA-binding proteins",
+    "B": "It is a Northern blot, identifying the presence of RNA",
+    "C": "It is a Northern blot, identifying the presence of DNA",
+    "D": "It is an HIV-1/HIV2 antibody differentiation immunoassay"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.34625790654953875,
+        "seq_confidence": 0.6377112920139301,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.7163624259907296,
+        "seq_confidence": 0.5585351393315652,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.7196516530279045,
+        "seq_confidence": 0.5927936989001088,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.4000669727485586,
+        "seq_confidence": 0.5850022225891696,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.582661763257875,
+        "seq_confidence": 0.6006566950901525,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.5530001443149213,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.5530001443149213
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.38378158002773005,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.5708076675701423,
+              "seq_confidence": 0.5960357097719857,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s conclusion that the confirmatory test is an HIV‑1/HIV‑2 antibody differentiation immunoassay (Western blot). The initial rapid screening is an ELISA that detects HIV antibodies but cannot distinguish between HIV‑1 and HIV‑2 or conf"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.7148741835111284,
+              "seq_confidence": 0.6228678051542968,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the group’s conclusion. The confirmatory assay for an initial rapid HIV antibody screen is a Western blot that detects specific antibodies against multiple HIV proteins and differentiates HIV‑1 from HIV‑2. The other blot options refer to nucleic‑a"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.8669303753356203,
+              "seq_confidence": 0.524880416383685,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the group’s conclusion that the confirmatory test is an HIV‑1/HIV‑2 antibody differentiation immunoassay (Western blot). The initial rapid screen detects HIV antibodies nonspecifically, so a highly specific, protein‑based assay that identifies mul"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.4573513882973218,
+              "seq_confidence": 0.5932722471132799,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current leading answer (D). The confirmatory assay for a positive rapid HIV antibody screen is a highly specific protein‑based test that detects multiple HIV‑1 and HIV‑2 antibodies and distinguishes between the two viruses – essentially a West"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.5144171778533758,
+              "seq_confidence": 0.6079136409274242,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the current consensus that the confirmatory test is **Option D** – an HIV‑1/HIV‑2 antibody differentiation immunoassay (Western blot). The rapid screening test detects HIV antibodies nonspecifically; a highly specific protein‑based assay that iden"
+            }
+          ],
+          "round_confidence": 3.124380792567589,
+          "mean_confidence": 0.6248761585135177,
+          "var_confidence": 0.02197580502843855,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\nAll five specialists consistently identify the confirmatory test as an **HIV‑1/HIV‑2 antibody differentiation immunoassay** (i.e., a Western blot). They all agree that:\n\n1. **Initial screening** is a rapid antibody test (ELISA‑based).  \n2. A **positive screen** must be confirmed with a highly specific assay that detects antibodies against multiple HIV proteins and distinguishes between HIV‑1 and HIV‑2.  \n3. The only option that matches this description is **Option D**.  \n4. Options A, B, and C refer to blot techniques used for DNA‑binding proteins or RNA/DNA detection, which are irrelevant for HIV antibody confirmation.\n\nThere is no disagreement among the reports; every argument converges on the same conclusion.\n\n**Strongest supporting argument** – The confirmatory assay must detect specific HIV antibodies and differentiate between HIV‑1 and HIV‑2; a Western blot (an HIV‑1/HIV‑2 antibody differentiation immunoassay) fulfills this requirement and is the established gold standard.\n\n**Strongest opposing argument** – None; all reports unanimously reject the other options as unsuitable.\n\n**Tentative group answer:** The confirmatory test is an HIV‑1/HIV‑2 antibody differentiation immunoassay.\n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6248761585135177,
+        "correct": true
+      }
+    }
+  }
+}

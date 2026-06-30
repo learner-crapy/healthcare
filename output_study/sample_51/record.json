@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_51",
+  "roster": "study",
+  "question": "A 65-year-old male is treated for anal carcinoma with therapy including external beam radiation. How does radiation affect cancer cells?",
+  "options": {
+    "A": "Induces the formation of thymidine dimers",
+    "B": "Induces the formation of disulfide bonds",
+    "C": "Induces deamination of cytosine",
+    "D": "Induces breaks in double-stranded DNA"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.5405037179857378,
+        "seq_confidence": 0.592335010799091,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.4912040698980124,
+        "seq_confidence": 0.6400743120983355,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.7596426096608203,
+        "seq_confidence": 0.6271984187581529,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.7378798625056632,
+        "seq_confidence": 0.645400426581827,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.6130674592290305,
+        "seq_confidence": 0.6465144543916528,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.6284595438558529,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.6284595438558529
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.6775484859290289,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.8655467126150251,
+              "seq_confidence": 0.6329584464442837,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the correct answer is D. External‑beam radiation uses ionizing photons (X‑rays/γ‑rays) that directly break the phosphodiester backbone of DNA and, via water radiolysis, produce free radicals that cleave DNA strands. Double‑strand breaks (DSBs)"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.45839237578652625,
+              "seq_confidence": 0.548024447891919,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I’m a cardiologist, and this question concerns the cellular effects of external‑beam radiation on anal carcinoma cells, which is outside my specialty. I recommend consulting an oncologist or radiation‑oncology specialist for a definitive answer."
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.6278044480821319,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the correct answer is D. External‑beam radiation (X‑ray/γ‑ray) is ionizing; it directly ionizes DNA or generates reactive hydroxyl radicals via water radiolysis, leading to phosphodiester backbone cleavage. The most lethal lesion in rapidly di"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.6523733087205176,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that external‑beam radiation causes **double‑strand DNA breaks (option D)**. Ionizing photons (X‑ray/γ‑ray) directly ionize DNA or generate hydroxyl radicals through water radiolysis, cleaving the phosphodiester backbone and prod"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.6125056538943071,
+              "seq_confidence": 0.6027962319942297,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the current consensus that the correct answer is **D**. Ionizing external‑beam radiation (X‑ray/γ‑ray) directly damages DNA and generates hydroxyl radicals via water radiolysis, leading to cleavage of the phosphodiester backbone. The most leth"
+            }
+          ],
+          "round_confidence": 3.9361723798129966,
+          "mean_confidence": 0.7872344759625993,
+          "var_confidence": 0.04704451387095617,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\nAll five specialists—General Practitioner, Cardiologist, Neurologist, Emergency Physician, and Evidence‑Based‑Medicine Specialist—concluded that the most accurate description of the effect of external‑beam radiation on anal carcinoma cells is **induction of double‑strand DNA breaks (option D)**.\n\n- **Agreement**: Each report correctly identifies ionizing radiation (X‑ray/γ‑ray) as the modality used, explains that it produces reactive radicals or directly ionizes DNA, and states that double‑strand breaks are the most lethal lesions leading to cell cycle arrest and apoptosis. They all correctly dismiss the other options: thymidine dimers arise from UV light, disulfide bond formation is a protein oxidation event, and cytosine deamination is not a primary radiation effect.\n\n- **Disagreement**: None. All reports present the same mechanistic rationale and reach the same conclusion.\n\n- **Strongest Supporting Argument**: The universally accepted molecular biology of ionizing radiation shows that it induces direct DNA damage and, via water radiolysis, generates free radicals that cleave the phosphodiester backbone, producing single‑ and especially double‑strand breaks. DSBs are the most lethal lesions for proliferating tumor cells, making option D the most compelling.\n\n- **Strongest Opposing Argument**: The only potential counterpoint would be to argue that other lesions (e.g., thymidine dimers) could also occur. However, thymidine dimers are characteristic of non‑ionizing UV light, not the ionizing radiation used in external‑beam therapy, so this argument does not apply.\n\n**Tentative Group Answer**  \nAll specialists agree that the correct answer is D.\n\nFinal Answer: D"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.7872344759625993,
+        "correct": true
+      }
+    }
+  }
+}

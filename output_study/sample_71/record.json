@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_71",
+  "roster": "study",
+  "question": "A 66-year-old man is brought to the emergency room by his wife due to abdominal distension and persistent somnolence for the past 2 weeks. The patient’s wife says that he has been sleeping much more than usual for the past 5 days. His bowel and bladder habit have not changed. His past medical history is significant for alcoholic liver cirrhosis. His vital signs include: pulse 76/min, respiratory rate 15/min, temperature 38.0°C (100.4°F) and blood pressure 122/75 mm Hg. On physical examination, the patient is altered and not responsive to commands. Oriented x 0. The abdomen is significantly distended. Shifting dullness is present and a positive fluid wave can be elicited. Hyperreflexia and asterixis are noted. Laboratory findings are significant for the following:\nLaboratory test\nSodium 140 mEq/L\nPotassium 3.5 mEq/L\nChloride 97 mEq/L\nGlucose 90 mg/dL\nAmmonia 100 µg/dL (ref: 19-60 µg/dL)\nArterial blood gas\npH 7.4\npCO2 40 mm Hg\npO2 90 mm Hg\nHCO3 26 mEq/L\nAn abdominal ultrasound shows surface nodularity compatible with cirrhosis but no other changes aside from ascites. An upper GI endoscopy is performed which shows gastric varices with no signs of active bleeding. An MRI of the brain is insignificant. What is the most likely precipitating factor that led to this patient’s condition?",
+  "options": {
+    "A": "Spontaneous bacterial peritonitis",
+    "B": "Metabolic alkalosis",
+    "C": "Portal vein thrombosis",
+    "D": "Hypoglycemia"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.8052457244356571,
+        "seq_confidence": 0.5790742849110184,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.8440244667340872,
+        "seq_confidence": 0.6201750175111215,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.9100153649303184,
+        "seq_confidence": 0.647489463386983,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.773388171741452,
+        "seq_confidence": 0.5924132668773073,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.7618654484356702,
+        "seq_confidence": 0.6393158362710977,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.818907835255437,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.818907835255437
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.7904001492515081,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.8879086525939065,
+              "seq_confidence": 0.6049882880513371,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the panel’s conclusion that spontaneous bacterial peritonitis (SBP) is the most likely precipitating factor. The patient has decompensated cirrhosis with massive ascites, a low‑grade fever, and marked hyperammonemia—all classic clues for SBP‑t"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.792151445327102,
+              "seq_confidence": 0.5158651075357745,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I am not a hepatology specialist, but from what I know of cirrhotic decompensation, the clinical picture here (low‑grade fever, massive ascites, marked hyperammonemia, somnolence, asterixis, and no evidence of hypoglycemia or metabolic alkalosis) strongly poin"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.9347665806324029,
+              "seq_confidence": 0.6155876534156851,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the panel’s conclusion that spontaneous bacterial peritonitis (SBP) is the most likely precipitating factor. The patient’s decompensated cirrhosis with massive ascites, low‑grade fever, marked hyperammonemia, somnolence, asterixis, and hyperre"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.7838233279059579,
+              "seq_confidence": 0.608192671725845,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** that spontaneous bacterial peritonitis (SBP) is the most likely precipitating factor. The patient’s cirrhosis with massive ascites, low‑grade fever, and markedly elevated serum ammonia are classic clues for SBP, which is the most frequent trigger o"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.8394701103047992,
+              "seq_confidence": 0.6232767592566133,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the panel’s conclusion that spontaneous bacterial peritonitis (SBP) is the most plausible precipitant. The patient’s decompensated alcoholic cirrhosis with massive ascites, low‑grade fever (38 °C), and marked hyperammonemia (100 µg/dL) are cla"
+            }
+          ],
+          "round_confidence": 4.238120116764168,
+          "mean_confidence": 0.8476240233528337,
+          "var_confidence": 0.0032861797185269,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five specialists (General Practitioner, Cardiologist, Neurologist, Emergency Physician, Evidence‑Based‑Medicine Specialist) independently concluded that the most likely precipitating factor for this patient’s hepatic encephalopathy is **spontaneous bacterial peritonitis (SBP)** (Option A).  \n\n- **Agreement:**  \n  - All agree that the patient has decompensated alcoholic cirrhosis with ascites, hyperammonemia, and classic signs of hepatic encephalopathy (somnolence, asterixis, hyperreflexia).  \n  - All concur that the most frequent precipitant of encephalopathy in cirrhotic patients with ascites is an intra‑abdominal infection, especially SBP.  \n  - All note the low‑grade fever (38 °C) and the absence of laboratory evidence for metabolic alkalosis, portal vein thrombosis, or hypoglycemia.  \n\n- **Disagreement:**  \n  - None; the panel is unanimous.  \n\n- **Strongest Supporting Argument:**  \n  - The combination of ascites, fever, and markedly elevated serum ammonia in a cirrhotic patient strongly points to SBP, which is the commonest trigger for an acute encephalopathic crisis.  \n- **Strongest Opposing Argument (minimal):**  \n  - The lack of an ascitic fluid analysis (cell count, culture) means SBP has not been definitively confirmed, but the clinical context makes it overwhelmingly likely.  \n\n**Tentative Group Answer:**  \nBased on the unified expert consensus and the weight of clinical evidence, the most probable precipitating factor is **spontaneous bacterial peritonitis**.\n\nFinal Answer: A"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8476240233528337,
+        "correct": true
+      }
+    }
+  }
+}

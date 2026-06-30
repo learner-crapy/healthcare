@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_37",
+  "roster": "study",
+  "question": "A 65-year-old woman schedules an appointment with her physician for evaluation of weight loss and weakness. The weakness is more noticeable when climbing stairs and combing hair. The weakness improves after brief exercise. She also has bladder incontinence for the past 4 weeks and was given an anticholinesterase agent with no improvement. What is the most likely cause of the symptoms?",
+  "options": {
+    "A": "Duchenne muscular dystrophy",
+    "B": "Hypothyroidism",
+    "C": "Myasthenia gravis",
+    "D": "Paraneoplastic syndrome from small cell carcinoma of the lung"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.5064945422611987,
+        "seq_confidence": 0.6275971869600089,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.8074375024464125,
+        "seq_confidence": 0.591396262928573,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.7734005854715644,
+        "seq_confidence": 0.5737443656767882,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.4793086696535161,
+        "seq_confidence": 0.5793516380370846,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.47722331220232017,
+        "seq_confidence": 0.574115126391411,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.6087729224070024,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.6087729224070024
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.3941478166055208,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.6249152807540732,
+              "seq_confidence": 0.5945247126772999,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the most likely cause is a paraneoplastic syndrome from small‑cell lung carcinoma (Lambert‑Eaton myasthenic syndrome – LEMS). The patient’s proximal weakness improves after brief activity, which is the hallmark of p"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.721236408769316,
+              "seq_confidence": 0.5896446568208805,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s conclusion that the most likely cause is a paraneoplastic syndrome from small‑cell lung carcinoma (Lambert‑Eaton myasthenic syndrome). The patient’s proximal weakness improves after brief activity—classic for presynaptic neuromuscular "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.634690654049484,
+              "seq_confidence": 0.5892098723407467,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the presentation is most consistent with Lambert‑Eaton myasthenic syndrome (LEMS) secondary to a small‑cell lung carcinoma. The key clues—proximal weakness that improves with brief activity, lack of response to pyridostigmine, bladder incontin"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.6286014261959432,
+              "seq_confidence": 0.6206600428819516,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the panel that the most likely cause is a paraneoplastic syndrome from small‑cell lung carcinoma (Lambert‑Eaton myasthenic syndrome). The patient’s proximal weakness improves with brief activity—a classic use‑dependent improvement seen in presynap"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.8890868069965117,
+              "seq_confidence": 0.5726305312128382,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s conclusion that the presentation most strongly points to Lambert‑Eaton myasthenic syndrome (LEMS) secondary to a small‑cell lung carcinoma. The proximal, use‑dependent improvement of strength is classic for presynaptic neuromuscular tr"
+            }
+          ],
+          "round_confidence": 3.498530576765328,
+          "mean_confidence": 0.6997061153530656,
+          "var_confidence": 0.01024103117412044,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis:**  \nAll five specialists independently concluded that the presentation is most compatible with **Lambert‑Eaton myasthenic syndrome (LEMS)**, a paraneoplastic neuromuscular disorder most commonly associated with small‑cell lung carcinoma. Their reasoning converges on three key clinical features:\n\n| Feature | How it points to LEMS | How it argues against other options |\n|---------|-----------------------|-------------------------------------|\n| **Proximal weakness that improves with brief activity (“use‑dependent” improvement)** | Classic for presynaptic neuromuscular junction dysfunction seen in LEMS; opposite pattern in classic myasthenia gravis (MG) where strength worsens with use. | In MG, strength typically deteriorates during exertion; improvement with activity is atypical. |\n| **No response to anticholinesterase (pyridostigmine)** | LEMS is not helped by cholinesterase inhibitors; they can even worsen weakness. | MG is the disorder that responds to these agents; the lack of response therefore argues against MG. |\n| **Bladder incontinence (autonomic dysfunction)** | Autonomic manifestations, including bladder, are common in LEMS but rare in MG. | MG usually spares autonomic function. |\n| **Recent unexplained weight loss** | Suggests a systemic neoplasm; small‑cell lung cancer is the most common tumor underlying LEMS. | Neither hypothyroidism nor muscular dystrophy would typically present with such weight loss. |\n\nBecause all specialists used the same diagnostic framework, there were **no substantive disagreements**. Each emphasized the same constellation of findings and ruled out the other answer choices.\n\n**Strongest supporting argument** – The triad of proximal weakness that improves after brief exercise, lack of benefit from anticholinesterase therapy, and bladder incontinence, together with weight loss, creates a highly specific clinical picture for LEMS secondary to small‑cell lung carcinoma.\n\n**Strongest opposing argument** – The primary alternative, myasthenia gravis, shares some overlapping features (proximal weakness) but differs in the pattern of fatigue (worsens with use), response to pyridostigmine, and absence of autonomic symptoms. The specialists collectively found these differences sufficient to exclude MG.\n\n**Tentative group answer** – Given the unanimity of the panel and the weight of the most specific clinical features, the most likely cause of the patient’s symptoms is **paraneoplastic syndrome from small‑cell carcinoma of the lung (Lambert‑Eaton myasthenic syndrome).**\n\nFinal Answer: D"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6997061153530656,
+        "correct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_32",
+  "roster": "study",
+  "question": "A 72-year-old woman is admitted to the intensive care unit for shortness of breath and palpitations. A cardiac catheterization is performed and measurements of the left ventricular volume and pressure at different points in the cardiac cycle are obtained. The patient's pressure-volume loop (gray) is shown with a normal pressure-volume loop (black) for comparison. Which of the following is the most likely underlying cause of this patient's symptoms?",
+  "options": {
+    "A": "Mitral valve regurgitation",
+    "B": "Increased systemic vascular resistance",
+    "C": "Increased ventricular wall stiffness",
+    "D": "Impaired left ventricular contractility"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.6079795634017714,
+        "seq_confidence": 0.48557813874770456,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.6287218631684723,
+        "seq_confidence": 0.5067180091672743,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.6965758300037057,
+        "seq_confidence": 0.5025532299867876,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.4872565730425556,
+        "seq_confidence": 0.47417057539824786,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.8142208803232068,
+        "seq_confidence": 0.48895144935566554,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.6469509419879425,
+    "C0_mean_correct": 0.8,
+    "C1_majority": {
+      "answer": "C",
+      "correct": true,
+      "mean_confidence": 0.6469509419879425
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": true,
+      "answer_confidence": 0.22387503034756298,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.5577592369903743,
+              "seq_confidence": 0.5682015214564962,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the abnormal loop most likely reflects diastolic dysfunction due to increased ventricular wall stiffness (option C). The loop shows an upward‑shifted diastolic segment with markedly elevated end‑diastolic pressure but only a"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.815721949302016,
+              "seq_confidence": 0.631076298089718,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the abnormal PV loop most likely reflects diastolic dysfunction due to increased ventricular wall stiffness (option C). The loop shows an upward‑shifted diastolic segment with markedly elevated end‑diastolic pressure but onl"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.7201669322919405,
+              "seq_confidence": 0.6100534989620778,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the abnormal loop most likely represents diastolic dysfunction due to increased ventricular wall stiffness (option C). The loop shows a marked upward shift of the diastolic portion and a markedly elevated end‑diastolic press"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.5157893340678735,
+              "seq_confidence": 0.5667935258459681,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "D",
+              "reason": "I **agree** with the consensus that the pressure‑volume loop most likely reflects diastolic dysfunction caused by increased ventricular wall stiffness (option C). The loop shows a marked upward shift of the diastolic segment, with an elevated end‑diastolic pre"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.8375914952423195,
+              "seq_confidence": 0.5898266463295061,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the abnormal loop most likely reflects diastolic dysfunction due to increased ventricular wall stiffness (option C). The gray loop shows a pronounced upward shift of the diastolic segment, markedly elevated end‑diastolic pre"
+            }
+          ],
+          "round_confidence": 3.4470289478945237,
+          "mean_confidence": 0.6894057895789047,
+          "var_confidence": 0.017266902380765815,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis:**  \nAll reports except the Emergency Physician (EP) interpret the pressure‑volume (PV) loop as showing a **higher end‑diastolic pressure** with **little change in stroke volume or systolic contour**, which is classic for diastolic dysfunction due to **increased ventricular wall stiffness** (option C). The GP, Cardiologist, Neurologist, and EBM specialists consistently emphasize the upward shift of the diastolic portion and preserved systolic performance as the key features.  \n\nThe EP interprets a **rightward shift with reduced peak systolic pressure and stroke work**, arguing for impaired contractility (option D). This interpretation conflicts with the observed loop shape: the systolic curve remains steep and the peak pressure is not markedly depressed, as would be expected in systolic failure. Additionally, the patient’s age, symptoms of dyspnea and palpitations, and the lack of a large volume overload point away from mitral regurgitation (option A) and from afterload increases (option B), which would mainly elevate end‑systolic pressure rather than end‑diastolic pressure.\n\n**Agreements:**  \n- All specialists agree that the loop does **not** show a markedly depressed systolic pressure or a large volume overload.  \n- All except the EP identify the loop as consistent with diastolic dysfunction.  \n\n**Disagreements:**  \n- EP argues for impaired contractility (D), citing a rightward shift and lower peak pressure.  \n- All other specialists reject this, noting the preserved systolic contour and the specific rise in end‑diastolic pressure.\n\n**Strongest Supporting Argument for C:**  \nThe PV loop’s **upward shift of the diastolic segment** and **elevated end‑diastolic pressure** with only a modest change in stroke volume directly indicate a non‑compliant ventricle—i.e., increased wall stiffness. This matches the classic presentation of heart failure with preserved ejection fraction in an elderly patient.\n\n**Strongest Opposing Argument Against C:**  \nThe EP’s observation of a **rightward shift and reduced peak systolic pressure** could imply systolic dysfunction. However, the loop’s systolic portion remains steep and the peak pressure is not markedly lower, undermining this interpretation.\n\n**Tentative Group Answer:**  \nGiven the overwhelming concordance among the majority of specialists and the clinical‑anatomical fit of diastolic dysfunction, the most likely underlying cause is **increased ventricular wall stiffness**.\n\n**Final Answer: C**"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6894057895789047,
+        "correct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_09",
+  "roster": "study",
+  "question": "A 37-year-old-woman presents to her primary care physician requesting a new form of birth control. She has been utilizing oral contraceptive pills (OCPs) for the past 8 years, but asks to switch to an intrauterine device (IUD). Her vital signs are: blood pressure 118/78 mm Hg, pulse 73/min and respiratory rate 16/min. She is afebrile. Physical examination is within normal limits. Which of the following past medical history statements would make copper IUD placement contraindicated in this patient?",
+  "options": {
+    "A": "A history of stroke or venous thromboembolism",
+    "B": "Active or recurrent pelvic inflammatory disease (PID)",
+    "C": "Past medical history of breast cancer",
+    "D": "Known liver neoplasm"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.9187031117872436,
+        "seq_confidence": 0.5872946131089865,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.9649666605507273,
+        "seq_confidence": 0.6139614137840022,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.9539165085783095,
+        "seq_confidence": 0.6098260258583744,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.9288753001446052,
+        "seq_confidence": 0.5821993533597538,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.8573197774433685,
+        "seq_confidence": 0.5404775335123506,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.9247562717008508,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.9247562717008508
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.9214728656290058,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.9229386332461778,
+              "seq_confidence": 0.5978442909454486,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current leading answer. A copper IUD is contraindicated only in the setting of **active or recurrent pelvic inflammatory disease (PID)** because the device can serve as a nidus for infection and heighten the risk of severe pelvic or abdominal "
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.9240053207559468,
+              "seq_confidence": 0.5694161368961085,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the leading answer (B). A copper IUD is contraindicated in the presence of **active or recurrent pelvic inflammatory disease** because the device can act as a nidus for infection and increase the risk of severe pelvic or abdominal infection. The o"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9473751533554583,
+              "seq_confidence": 0.6166570264147722,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the current leading answer that **B** is the sole contraindication among the options. **Rationale:** A copper IUD is a non‑hormonal device; therefore, conditions that contraindicate estrogen‑based contraceptives (stroke/VTE, breast cancer) or "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.9192836868376943,
+              "seq_confidence": 0.5800742644043048,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the leading answer. Active or recurrent pelvic inflammatory disease (PID) is an absolute contraindication to any intrauterine device, including the copper‑IUD, because the device can act as a nidus for infection and raise the risk of severe pelvic"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.7104166141209152,
+              "seq_confidence": 0.5875081618982274,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the current consensus that the sole contraindication listed is **B** – active or recurrent PID. Copper IUDs are non‑hormonal; therefore, conditions that contraindicate estrogenic contraceptives (history of stroke/VTE or breast cancer) do not a"
+            }
+          ],
+          "round_confidence": 4.424019408316192,
+          "mean_confidence": 0.8848038816632384,
+          "var_confidence": 0.007701190438431936,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "**Synthesis:**  \nAll five specialists independently identified **active or recurrent pelvic inflammatory disease (PID)** as the sole contraindication among the given options for copper‑IUD placement. The reasoning converges on the fact that a copper IUD is a non‑hormonal device; thus, conditions that contraindicate estrogen‑containing contraceptives (stroke/VTE, breast cancer) or unrelated malignancies (liver neoplasm) are irrelevant. The consensus is that a history of active or recurrent PID is an absolute contraindication because the device can serve as a nidus for infection and increase the risk of severe pelvic or abdominal infection.\n\n**Agreement / Disagreement:**  \n- **Agree:** All specialists agree on B as the correct answer.  \n- **Disagree:** None; no opposing viewpoints were presented.\n\n**Strongest Supporting Argument:**  \nThe established clinical guideline that active or recurrent PID is an absolute contraindication to any IUD (including copper) due to the risk of worsening infection and potential perforation.\n\n**Strongest Opposing Argument:**  \nNone of the alternatives present a clinically significant contraindication to copper‑IUD placement, so no compelling counterargument exists.\n\n**Tentative Group Answer (non‑binding):**  \nB\n\n**Final Answer: B**"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8848038816632384,
+        "correct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_12",
+  "roster": "study",
+  "question": "A 72-year-old man comes to the physician because of a 2-month history of fatigue and worsening abdominal pain. During this period, he also has excessive night sweats and shortness of breath on exertion. Over the past 3 months, he has had a 5.6-kg (12-lb) weight loss. He had a myocardial infarction 3 years ago. He has hypertension, diabetes mellitus, and chronic bronchitis. His medications include insulin, aspirin, lisinopril, and an albuterol inhaler. He has smoked half a pack of cigarettes for the past 45 years. Vital signs are within normal limits. The spleen is palpated 6 cm below the left costal margin. Laboratory studies show:\nHemoglobin 6.4 g/dL\nMean corpuscular volume 85 μm3\nLeukocyte count 5,200/mm3\nPlatelet count 96,000/mm3\nA blood smear is shown. Bone marrow aspiration shows extensive fibrosis and a few scattered plasma cells. A JAK 2 assay is positive. Which of the following is the most appropriate next step in management?",
+  "options": {
+    "A": "Cladribine",
+    "B": "Prednisone",
+    "C": "Imatinib",
+    "D": "Ruxolitinib"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.9998638187585689,
+        "seq_confidence": 0.6812450110150281,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.793605982263521,
+        "seq_confidence": 0.6867848089153299,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.6066411288224381,
+        "seq_confidence": 0.6886834625366396,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.4091774535257166,
+        "seq_confidence": 0.6382731518794869,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.34099829819864086,
+        "seq_confidence": 0.7074395215501537,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.6300573363137771,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.6300573363137771
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.44563571122819706,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.512955560644293,
+              "seq_confidence": 0.6477992769453385,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the proposed answer D. The clinical picture—anemia, thrombocytopenia, massive splenomegaly, constitutional symptoms, marrow fibrosis, and a positive JAK2 mutation—defines primary myelofibrosis. The first‑line, disease‑modifying therapy for sym"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.5987855407437181,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the proposed answer. The findings—severe anemia, thrombocytopenia, massive splenomegaly, constitutional symptoms, marrow fibrosis, and a JAK2 mutation—are classic for primary myelofibrosis. Ruxolitinib, a JAK1/2 inhibitor, is the established f"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.43262666182889054,
+              "seq_confidence": 0.5701445259436552,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the proposed answer D. The patient’s anemia, thrombocytopenia, splenomegaly, constitutional symptoms, marrow fibrosis, and positive JAK2 mutation point to primary myelofibrosis. Ruxolitinib, a JAK1/2 inhibitor, is the first‑line disease‑modify"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.4680758981505677,
+              "seq_confidence": 0.5832512712195698,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the proposed answer D. The clinical picture (anemia, thrombocytopenia, splenomegaly, constitutional symptoms, marrow fibrosis, JAK2 mutation) defines primary myelofibrosis, for which the first‑line disease‑modifying agent is a JAK1/2 inhibitor"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.475204810049016,
+              "seq_confidence": 0.686485428848631,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the current leading answer (D). The presentation—normocytic anemia, thrombocytopenia, massive splenomegaly, constitutional symptoms, marrow fibrosis, and a positive JAK2 mutation—is classic primary myelofibrosis. Current guidelines (ELN, NCCN)"
+            }
+          ],
+          "round_confidence": 2.8887267494313362,
+          "mean_confidence": 0.5777453498862672,
+          "var_confidence": 0.04519662062614677,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis:**  \nAll five specialists independently identified the patient’s presentation—anemia, thrombocytopenia, splenomegaly, constitutional symptoms, marrow fibrosis, and a positive JAK2 mutation—as classic primary myelofibrosis. They converged on the fact that the first‑line, disease‑modifying therapy for symptomatic, intermediate‑ or high‑risk primary myelofibrosis is a JAK1/2 inhibitor, specifically **ruxolitinib**, which demonstrably reduces splenomegaly and improves constitutional symptoms and quality of life.  \n\n**Agreement:**  \n- Diagnosis: primary myelofibrosis.  \n- First‑line therapy: ruxolitinib.  \n- Rationale for other options: cladribine (hairy‑cell leukemia), prednisone (non‑specific), imatinib (CML/BCR‑ABL) are inappropriate.  \n\n**Disagreement:** None.  \n\n**Strongest Supporting Argument:**  \nRuxolitinib’s evidence‑based efficacy in symptomatic primary myelofibrosis (RESPONSE trial) directly addresses the patient’s splenomegaly, constitutional symptoms, and cytopenias, making it the most appropriate next step.  \n\n**Strongest Opposing Argument:**  \nThere is no clinically relevant opposing argument; none of the alternative agents address the underlying JAK2‑driven pathophysiology.  \n\n**Tentative Group Answer:** D.  \n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.5777453498862672,
+        "correct": true
+      }
+    }
+  }
+}

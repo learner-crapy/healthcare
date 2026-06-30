@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_57",
+  "roster": "study",
+  "question": "An otherwise healthy 26-year-old man comes to the physician for medication counseling after recently being diagnosed with schizophrenia. Risperidone therapy is initiated. This patient is at increased risk for which of the following adverse effects?",
+  "options": {
+    "A": "Agranulocytosis",
+    "B": "Shortened QT interval",
+    "C": "Gynecomastia",
+    "D": "Weight loss"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.475782747811536,
+        "seq_confidence": 0.7442170154183001,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.8171495178462693,
+        "seq_confidence": 0.6878167429335823,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.7871761887755029,
+        "seq_confidence": 0.6773730485461922,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.8230994588753233,
+        "seq_confidence": 0.671661802948794,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.8523365890807045,
+        "seq_confidence": 0.759850030687421,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.7511089004778672,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "C",
+      "correct": true,
+      "mean_confidence": 0.7511089004778672
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": true,
+      "answer_confidence": 0.7409811779817044,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.7088059995264049,
+              "seq_confidence": 0.617155574691134,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the leading answer (C). Risperidone, an atypical antipsychotic, blocks dopamine D₂ receptors in the tuberoinfundibular pathway, disinhibiting prolactin secretion. Elevated prolactin in men stimulates breast‑gland proliferation, so gynecomastia is "
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.7308556874211398,
+              "seq_confidence": 0.568734664720506,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the current consensus that risperidone most strongly increases the risk of **gynecomastia (C)**. Risperidone blocks dopamine D₂ receptors in the tuberoinfundibular pathway, removing the inhibitory tone on prolactin release. Elevated prolactin "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.7937314857768086,
+              "seq_confidence": 0.689964716506644,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the consensus answer. Risperidone is an atypical antipsychotic that blocks dopamine D₂ receptors in the tuberoinfundibular pathway; this disinhibits prolactin secretion, leading to hyperprolactinemia. In men, elevated prolactin stimulates breast g"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.8222367933126098,
+              "seq_confidence": 0.6242784353279233,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus answer of C. Risperidone is an atypical antipsychotic that blocks dopamine D₂ receptors in the tuberoinfundibular pathway. This disinhibits prolactin release; elevated prolactin in men stimulates breast‑tissue proliferation, prod"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.6580319799060941,
+              "seq_confidence": 0.6178995381175553,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the consensus that the most likely adverse effect is **gynecomastia (C)**. Risperidone is a dopamine D₂ antagonist; blockade in the tuberoinfundibular pathway removes dopaminergic inhibition of lactotroph cells, leading to **hyperprolactinemia**. "
+            }
+          ],
+          "round_confidence": 3.7136619459430573,
+          "mean_confidence": 0.7427323891886115,
+          "var_confidence": 0.0034776146841871214,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis**\n\nAll five specialists – General Practitioner, Cardiologist, Neurologist, Emergency Physician, and Evidence‑Based‑Medicine Specialist – independently concluded that risperidone most strongly increases the risk of **gynecomastia (option C)**. Their reasoning converges on the same pharmacologic pathway: dopamine D₂ receptor blockade in the tuberoinfundibular axis leads to hyperprolactinemia, which in men can stimulate breast tissue growth.  \n\nKey points of agreement:\n\n| Aspect | Consensus |\n|--------|-----------|\n| **Drug class** | Atypical antipsychotic (risperidone) |\n| **Primary adverse‑effect mechanism** | Dopamine D₂ blockade → ↑prolactin → gynecomastia |\n| **Irrelevance of other options** | Agranulocytosis (clozapine‑specific); shortened QT interval (not characteristic of risperidone, many drugs prolong QT); weight loss (atypical antipsychotics usually cause weight gain) |\n\n**Disagreement**: None. All reports reached the same conclusion.\n\n**Strongest Supporting Argument**  \n- The pharmacologic mechanism of risperidone (D₂ antagonism) and its well‑documented effect on prolactin levels directly explains the clinical observation of gynecomastia in men. Drug labels and large‑scale studies consistently list this as a common adverse effect.\n\n**Strongest Opposing Argument**  \n- One could argue that weight loss or QT interval shortening might be possible adverse effects. However, evidence shows that risperidone is associated with weight gain, not loss, and it does not shorten QT; instead, many antipsychotics prolong it. Thus these alternatives lack empirical support for a higher risk than gynecomastia.\n\n**Tentative Group Answer**  \nGiven the unanimous agreement and the robust pharmacologic evidence linking risperidone to hyperprolactinemia‑induced gynecomastia, the group answer is **C**.\n\n**Final Answer: C**"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.7427323891886115,
+        "correct": true
+      }
+    }
+  }
+}

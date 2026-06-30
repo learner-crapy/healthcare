@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_17",
+  "roster": "study",
+  "question": "A 7-year-old boy is brought to his pediatrician’s office for a follow-up visit. He was diagnosed with asthma when he was 3 years old and has since been on treatment for the condition. He is currently on a β-agonist inhaler because of exacerbation of his symptoms. He has observed that his symptoms are more prominent in springtime, especially when the new flowers are blooming. His mother has a backyard garden and whenever he goes out to play there, he experiences chest tightness with associated shortness of breath. He has been advised to take more precaution during this seasonal change and to stay away from pollen. He is also being considered for an experimental therapy, which attenuates the activity of certain mediators which cause his asthmatic attack. The targeted mediator favors the class switching of antibodies. A reduction in this mechanism will eventually reduce the exaggerated response observed during his asthmatic attacks, even when exposed to an allergen. Which of the following mediators is described in this experimental study?",
+  "options": {
+    "A": "IL-2",
+    "B": "IL-10",
+    "C": "IL-13",
+    "D": "IL-4"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.47177798710971763,
+        "seq_confidence": 0.6720424196825909,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.000018640150418153123,
+        "seq_confidence": 0.5896393663579913,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.3443323993781008,
+        "seq_confidence": 0.5953935849910864,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.362038761273442,
+        "seq_confidence": 0.7021362877308608,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.5122713880432077,
+        "seq_confidence": 0.6735389039136425,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.33808783519097724,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.33808783519097724
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.20720497713260516,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.3269424362896326,
+              "seq_confidence": 0.6731952862286747,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer that the experimental therapy targets IL‑4. IL‑4 is the principal Th2 cytokine that induces B‑cell class switching to IgE, the antibody mediating pollen‑triggered asthma. Blocking IL‑4 directly reduces IgE synthesis and down"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.3771051643847251,
+              "seq_confidence": 0.5811990244215927,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I’m a cardiologist, so this allergy‑immunology question falls outside my usual scope, but the evidence points clearly to IL‑4. **Agree** with the consensus that the experimental therapy targets IL‑4. IL‑4 is the classic Th2 cytokine that drives B‑cell class sw"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.35041238901004285,
+              "seq_confidence": 0.5897208184134627,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the experimental therapy targets IL‑4. IL‑4 is the principal Th2 cytokine that drives B‑cell class switching to IgE, the antibody responsible for pollen‑triggered asthma. Blocking IL‑4 (or its receptor) directly reduces IgE "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.27961423971339217,
+              "seq_confidence": 0.6898636374677819,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current leading answer (D). IL‑4 is the classic Th2 cytokine that directly induces B‑cell class switching to IgE, the antibody mediating pollen‑triggered asthma. Experimental blockade of IL‑4 (or its receptor) has been shown to reduce IgE prod"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.41858212757754404,
+              "seq_confidence": 0.6588715177700841,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the experimental therapy targets IL‑4. IL‑4 is the key Th2 cytokine that directly induces B‑cell class switching to IgE, the antibody responsible for pollen‑triggered asthma. Blocking IL‑4 (or its receptor) has been shown to"
+            }
+          ],
+          "round_confidence": 1.7526563569753366,
+          "mean_confidence": 0.35053127139506735,
+          "var_confidence": 0.0021845526945972974,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis:**  \nAll five specialists evaluated the case as allergic, pollen‑triggered asthma driven by a Th2‑mediated IgE response. They uniformly identified the experimental therapy as one that reduces the cytokine responsible for B‑cell class switching to IgE. Each report cites IL‑4 as the principal inducer of IgE class switching, noting that blocking IL‑4 (or its receptor) would dampen the allergic cascade and lessen exacerbations even during allergen exposure. No specialist offered a different answer; thus there is complete agreement.\n\n- **Agreement:**  \n  - Pathophysiology of pollen‑induced asthma is IgE‑mediated.  \n  - IL‑4 is the key cytokine that drives B‑cell class switching to IgE.  \n  - Targeting IL‑4 would reduce the exaggerated asthmatic response.  \n\n- **No disagreement** among reports; all selected **IL‑4**.\n\n**Strongest supporting argument:**  \nIL‑4 is the classic Th2 cytokine that directly induces B‑cell class switching to IgE; experimental blockade of IL‑4 has proven efficacy in reducing IgE production and allergic inflammation.\n\n**Strongest opposing argument (potential counterpoint):**  \nIL‑13 also contributes to IgE synthesis and airway hyperreactivity, but it is secondary to IL‑4 in initiating class switching; thus, while relevant, it does not supersede IL‑4 as the primary target.\n\n**Tentative group answer:**  \nD (IL‑4)\n\n**Final Answer:** D"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.35053127139506735,
+        "correct": true
+      }
+    }
+  }
+}

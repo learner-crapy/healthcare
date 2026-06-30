@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_31",
+  "roster": "study",
+  "question": "A 42-year-old woman comes to the emergency department because of a 2-day history of right upper abdominal pain and nausea. She is 163 cm (5 ft 4 in) tall and weighs 91 kg (200 lb); her BMI is 34 kg/m2. Her temperature is 38.5°C (101.3°F). Physical examination shows a distended abdomen and right upper quadrant tenderness with normal bowel sounds. Laboratory studies show:\nLeukocyte count 14,000/mm3\nSerum\nTotal bilirubin 1.1 mg/dL\nAST 32 U/L\nALT 40 U/L\nAlkaline phosphatase 68 U/L\nAbdominal ultrasonography is performed, but the results are inconclusive. Cholescintigraphy shows the intrahepatic bile ducts, hepatic ducts, common bile duct, and proximal small bowel. Which of the following is the most likely cause of this patient's symptoms?",
+  "options": {
+    "A": "Autodigestion of pancreatic parenchyma",
+    "B": "Fistula between the gallbladder and small intestine",
+    "C": "Infection with a hepatotropic virus",
+    "D": "Obstruction of the cystic duct"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.5652477110444661,
+        "seq_confidence": 0.5551379467614339,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.6952992391719726,
+        "seq_confidence": 0.5837624443899669,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.8525323550927838,
+        "seq_confidence": 0.6008169917090946,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.3039087330323183,
+        "seq_confidence": 0.5846141015588228,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.7048757714040365,
+        "seq_confidence": 0.5630577266966299,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.6243727619491154,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.6243727619491154
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.7270290644320327,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.7161327900350388,
+              "seq_confidence": 0.6037331185033444,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely cause is obstruction of the cystic duct (Option D). The HIDA scan demonstrates tracer flow through the intra‑hepatic ducts, hepatic ducts, common bile duct, and into the proximal small bowel, but there is **no gallbladder visua"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.4255200498470238,
+              "seq_confidence": 0.5004232535984925,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree that the most likely explanation is obstruction of the cystic duct (Option D). A HIDA scan in acute cholecystitis normally shows the tracer filling the gallbladder before it enters the common bile duct and then the small intestine. In this case the gal"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.5915753414397895,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current consensus that the most likely explanation is obstruction of the cystic duct (Option D). In a normal HIDA scan the radiotracer must first fill the gallbladder via the cystic duct before it proceeds into the common bile duct and small i"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.34818344992507466,
+              "seq_confidence": 0.6859172375614874,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the most likely cause is obstruction of the cystic duct (Option D). A HIDA scan normally shows tracer entering the gallbladder via the cystic duct before moving into the common bile duct and small bowel. In this study the tr"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.7772279629003618,
+              "seq_confidence": 0.5997949385495197,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the consensus that the most likely explanation is cystic‑duct obstruction (option D). A HIDA scan that shows tracer passing through the intrahepatic ducts, hepatic ducts, common bile duct, and then into the proximal small bowel **without** filling"
+            }
+          ],
+          "round_confidence": 3.266928071466068,
+          "mean_confidence": 0.6533856142932135,
+          "var_confidence": 0.05687847162740471,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**  \nAll five specialists independently concluded that the patient’s presentation—right‑upper‑quadrant pain, fever, leukocytosis, and an inconclusive ultrasound—most strongly suggests acute cholecystitis. The critical diagnostic clue is the cholescintigraphy (HIDA scan) showing tracer in the intra‑hepatic ducts, hepatic ducts, common bile duct, and proximal small bowel, but **no visualization of the gallbladder**. In a normal HIDA study, the radiotracer must pass through the cystic duct to fill the gallbladder before it enters the common bile duct and then the small intestine. Failure of gallbladder uptake therefore points to obstruction of the cystic duct.  \n\nNo specialist offered a differing interpretation. The only alternative options (pancreatic autodigestion, gallbladder‑small‑bowel fistula, hepatotropic viral infection) were dismissed on the basis that they would produce distinct laboratory or imaging findings (elevated amylase/lipase; gallbladder visualization; marked LFT abnormalities) that were absent here. Thus, the strongest supporting argument is the classic HIDA pattern of cystic‑duct obstruction, while the strongest opposing argument (fistula) is contradicted by the imaging description.\n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6533856142932135,
+        "correct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_15",
+  "roster": "study",
+  "question": "A microbiologist is studying the emergence of a virulent strain of the virus. After a detailed study of the virus and its life cycle, he proposes a theory: Initially, a host cell is co-infected with 2 viruses from the same virus family. Within the host cell, concomitant production of various genome segments from both viruses occurs. Ultimately, the different genome segments from the viruses are packaged into a unique and novel virus particle. The newly formed virus particle is both stable and viable and is a new strain from the virus family that caused the outbreak of infection. Which of the following viruses is capable of undergoing the above-mentioned process?",
+  "options": {
+    "A": "Epstein-Barr virus",
+    "B": "Human immunodeficiency virus",
+    "C": "Rotavirus",
+    "D": "Vaccinia virus"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.8139689570572615,
+        "seq_confidence": 0.6408929490221627,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.7952514161275017,
+        "seq_confidence": 0.6070163482180495,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.9729705574604147,
+        "seq_confidence": 0.5757045300480933,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.769179283550561,
+        "seq_confidence": 0.6357871252694687,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.9251417682559047,
+        "seq_confidence": 0.6349545746229415,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8553023964903288,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "C",
+      "correct": true,
+      "mean_confidence": 0.8553023964903288
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": true,
+      "answer_confidence": 0.6719826471133994,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.5801524049369312,
+              "seq_confidence": 0.5441069762005816,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that rotavirus (C) is the only virus among the options capable of the described reassortment process. Rotavirus possesses 11 discrete, independently packaged double‑stranded RNA segments; co‑infection of a cell with two strains a"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.5180807689803779,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that rotavirus (C) is the only virus among the options capable of the described reassortment process. Rotavirus possesses 11 distinct double‑stranded RNA segments that are encapsidated individually; co‑infection with two strains "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.7465861428336784,
+              "seq_confidence": 0.6172773885098063,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the consensus that the described process—concomitant production of genome segments from two co‑infecting viruses followed by packaging of a mosaic of those segments into a viable virion—requires a virus with a segmented genome. Among the options, "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.7511240229187496,
+              "seq_confidence": 0.557211037531014,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that rotavirus (C) is the only virus among the options capable of the described process. The key requirement is a segmented genome so that co‑infecting virions can mix discrete segments into a single progeny particle (genomic rea"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.6767713308725053,
+              "seq_confidence": 0.5685316229619769,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the consensus answer **C**. The described process is genomic reassortment, which requires a virus with discrete, independently packaged genome segments. Among the choices, only rotavirus (a Reoviridae member) has 11 double‑stranded RNA segments th"
+            }
+          ],
+          "round_confidence": 3.7544977203204333,
+          "mean_confidence": 0.7508995440640867,
+          "var_confidence": 0.019330288681233,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis**\n\nAll five specialists independently concluded that **rotavirus (C)** is the only virus among the options capable of the described process. They all identified the mechanism as *genomic reassortment*, which requires a virus with a segmented genome so that distinct genome segments from two co‑infecting virions can be mixed and packaged into a single progeny particle.  \n\n- **Epstein‑Barr virus (A)**, **HIV (B)**, and **vaccinia virus (D)** are all non‑segmented viruses (single‐contig DNA or RNA genomes). They can undergo homologous recombination during replication or reverse transcription, but they do not have separate genome segments that can reassort.  \n- **Rotavirus (C)** possesses 11 distinct double‑stranded RNA segments. Co‑infection of a cell with two rotavirus strains readily produces progeny virions that incorporate a mosaic of segments from each parent, generating novel, viable strains.  \n\nThere is no disagreement among the reports; the consensus is unequivocal.  \n\n**Strongest supporting argument:** The presence of 11 discrete, independently packaged dsRNA segments in rotavirus is the only feature among the options that permits reassortment, directly matching the described phenomenon.  \n\n**Strongest opposing argument:** None of the other viruses have a segmented genome, so they cannot undergo reassortment. Thus, the opposing position is inherently weak.\n\n**Tentative group answer:** C – Rotavirus.\n\n**Final Answer: C**"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.7508995440640867,
+        "correct": true
+      }
+    }
+  }
+}

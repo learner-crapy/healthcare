@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_72",
+  "roster": "study",
+  "question": "A 27-year-old man presents to the emergency department after a motor vehicle collision. The patient was the front seat unrestrained driver in a head on collision. The patient’s echocardiogram (ECG) is notable only for sinus tachycardia. His temperature is 99.5°F (37.5°C), blood pressure is 107/58 mmHg, pulse is 120/min, respirations are 17/min, and oxygen saturation is 98% on room air. The patient is given 2 liters of Ringer lactate solution and morphine. Initial workup demonstrates that the patient’s pulmonary capillary wedge pressure and troponins are elevated. The patient is currently complaining of chest pain. Physical exam is notable for an uncomfortable young man with bruising over his chest wall. Which of the following is the most likely diagnosis?",
+  "options": {
+    "A": "Cardiac contusion",
+    "B": "Hemorrhage",
+    "C": "Pulmonary contusion",
+    "D": "Takotsubo cardiomyopathy"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.8256653441950291,
+        "seq_confidence": 0.6132998914927823,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.8981643159772236,
+        "seq_confidence": 0.5816342623184518,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.8133971115982791,
+        "seq_confidence": 0.6188812244268581,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.9599215644197792,
+        "seq_confidence": 0.6064404111946926,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.8924355943193085,
+        "seq_confidence": 0.6023590922403153,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8779167861019239,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.8779167861019239
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.8020867739529333,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.8296436283571759,
+              "seq_confidence": 0.5525833471680324,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I agree with the consensus that the most likely diagnosis is **cardiac contusion (A)**. The patient’s blunt chest trauma, acute chest pain, and isolated troponin elevation strongly point to myocardial injury. The elevated pulmonary capillary wedge pressure ref"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.8550077594461887,
+              "seq_confidence": 0.573089567933769,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the consensus that the most likely diagnosis is **cardiac contusion (A)**. The clinical picture of blunt chest trauma, acute chest pain, isolated sinus tachycardia on ECG, and an abrupt rise in troponin fits a myocardial contusion. Pulmonary c"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.7858804005552487,
+              "seq_confidence": 0.6150039072201998,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** that the most likely diagnosis is **cardiac contusion (A)**. Blunt chest trauma directly impacts the myocardium, producing myocardial cell injury that manifests as an early rise in troponins. The concomitant elevation of pulmonary capillary wedge p"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.6160966366503019,
+              "seq_confidence": 0.5671165726853481,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** that the most likely diagnosis is **cardiac contusion (A)**. - Blunt chest trauma directly impacts the myocardium, producing rapid myocyte injury that manifests as an acute troponin rise. - The elevated pulmonary capillary wedge pressure reflects l"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.9539712138070464,
+              "seq_confidence": 0.5955036182236503,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the consensus that the most likely diagnosis is cardiac contusion (A). Blunt chest trauma directly impacts the myocardium, producing early myocyte injury that manifests as an acute rise in troponins. The elevated pulmonary capillary wedge pres"
+            }
+          ],
+          "round_confidence": 4.040599638815962,
+          "mean_confidence": 0.8081199277631924,
+          "var_confidence": 0.012260375397619464,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five specialists converged on cardiac contusion (A) as the most likely diagnosis.  \n- **Agreement:**  \n  - Blunt chest trauma is the inciting event.  \n  - Elevated troponins indicate myocardial injury.  \n  - Elevated pulmonary capillary wedge pressure (PCWP) reflects left‑ventricular dysfunction.  \n  - Physical findings of chest wall bruising and chest pain are classic for direct myocardial impact.  \n  - Normal oxygen saturation and lack of respiratory distress exclude pulmonary contusion.  \n  - Hemodynamic profile (borderline BP, tachycardia) is inconsistent with hemorrhage (which would produce low PCWP and more profound hypotension).  \n  - Takotsubo cardiomyopathy is rare in a 27‑year‑old male and typically presents with wall‑motion abnormalities, not merely elevated troponins and PCWP.  \n- **Disagreement:** None of the reports offered a different diagnosis; each explicitly dismissed the alternatives.  \n- **Strongest supporting argument:** The combination of chest wall trauma, chest pain, elevated troponins, and elevated PCWP (indicative of LV dysfunction) is the hallmark presentation of myocardial contusion.  \n- **Strongest opposing argument:** A potential counterpoint is that PCWP elevation could be fluid‑overload from the 2 L Ringer lactate administered; however, this would not explain the troponin rise, and the timing of the elevation (within minutes of injury) favors myocardial injury.  \n- **Tentative group answer:** Cardiac contusion (A).\n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8081199277631924,
+        "correct": true
+      }
+    }
+  }
+}

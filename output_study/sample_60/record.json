@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_60",
+  "roster": "study",
+  "question": "A 17-year-old girl is referred by her dentist for a suspected eating disorder. She has been visiting the same dentist since childhood and for the past 2 years has had at least 2 visits for dental caries. She eventually admitted to him that she regularly induces vomiting by putting her fingers down her throat. She says she has been doing this for the last few years and purging at least once a week. More recently, she has been inducing emesis more often and even looked into diuretics as she feels that she is gaining more and more weight compared to her ‘skinny friends’. Her BMI is at the 50th percentile for her age and sex. Which of the following features is most consistent with this patient’s condition?",
+  "options": {
+    "A": "Patients with this disorder are not further sub-typed",
+    "B": "Patients do not usually initiate treatment",
+    "C": "Patients can have a history of both anorexia and bulimia",
+    "D": "Patients will typically have a BMI between 17–18.5 kg/m2"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.7691103907129125,
+        "seq_confidence": 0.5919870339975117,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.583228807026158,
+        "seq_confidence": 0.6238413570974483,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.4538281508123876,
+        "seq_confidence": 0.6066721211865104,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.6477488233187941,
+        "seq_confidence": 0.6146164239915073,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.7716875768435051,
+        "seq_confidence": 0.575076548157821,
+        "verbalized_confidence": null,
+        "correct": false
+      }
+    ],
+    "C0_mean_confidence": 0.6451207497427515,
+    "C0_mean_correct": 0.2,
+    "C1_majority": {
+      "answer": "C",
+      "correct": false,
+      "mean_confidence": 0.6451207497427515
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": false,
+      "answer_confidence": 0.24255073939931013,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.6445197399545154,
+              "seq_confidence": 0.5761613169301233,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "A",
+              "reason": "I DISAGREE with the group’s preference for option A. While it is true that DSM‑5 does not further subtype bulimia nervosa, that fact does not capture the most clinically relevant feature of this patient’s disorder. The hallmark of bulimia is recurrent purging "
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.42410649286016044,
+              "seq_confidence": 0.570975141128285,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I’m a cardiologist, so this question falls outside my specialty; a psychiatrist or psychologist would be the most appropriate expert to discuss eating‑disorder specifics. **Agreement with the current answer:** I agree that option **C** is the most clinically r"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.8112015095458126,
+              "seq_confidence": 0.5827610681789406,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "The “lesion” here is not a focal neurological deficit but a psychiatric syndrome—bulimia nervosa—characterized by recurrent bingeing followed by compensatory purging. The process is a behavioral disorder that can evolve from or coexist with anorexia nervosa, r"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.6230046593862746,
+              "seq_confidence": 0.601641530598412,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s choice of option C. Bulimia nervosa is characterized by recurrent purging with a BMI that is often normal or slightly above; a substantial proportion of patients have a prior or concurrent history of anorexia nervosa, which is a cl"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.23922200908118332,
+              "seq_confidence": 0.578068684273644,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the current consensus that option **C** is the most clinically relevant feature for this patient. Bulimia nervosa is defined by recurrent purging with a BMI that is typically normal or slightly above, matching the 17‑year‑old’s status. Epidemiolog"
+            }
+          ],
+          "round_confidence": 2.742054410827946,
+          "mean_confidence": 0.5484108821655892,
+          "var_confidence": 0.038981879684846635,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis**\n\n- **Common thread**: All specialists recognize the patient’s presentation as **bulimia nervosa** (purging, normal BMI, no significant weight loss).  \n- **Agreements**:  \n  - Option C (“Patients can have a history of both anorexia and bulimia”) is accepted by the cardiologist, neurologist, emergency physician, and evidence‑based‑medicine specialist.  \n  - Option B is universally rejected as an over‑generalization; patients *do* often seek treatment.  \n  - Option D is rejected because the BMI range described is characteristic of anorexia nervosa, not bulimia.  \n- **Disagreement**: The general practitioner (GP) argues that option A is correct, citing that bulimia nervosa is “not further sub‑typed” in DSM‑5.  \n  - While this statement is factually accurate, the GP’s reasoning prioritizes a lesser‑used diagnostic feature over a more clinically informative one.\n\n**Strongest supporting argument for the leading answer (C)**  \n- Epidemiologic and longitudinal studies show that many individuals who meet criteria for bulimia nervosa either have a prior history of anorexia nervosa or transition between the two disorders. This overlap is a well‑documented clinical reality that directly relates to the patient’s history and is the most salient feature distinguishing bulimia from other eating disorders.\n\n**Strongest opposing argument**  \n- The assertion that bulimia nervosa “is not further sub‑typed” (option A) is correct per DSM‑5. However, this fact is a minor classification nuance and does not capture the core clinical relationship between bulimia and anorexia that is central to the case.\n\n**Tentative group answer**  \nGiven the weight of evidence and clinical relevance, the feature that best aligns with the patient’s condition is that patients can have a history of both anorexia and bulimia.\n\n**Final Answer: C**"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.5484108821655892,
+        "correct": false
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_30",
+  "roster": "study",
+  "question": "A 3-week-old male newborn is brought to the physician because of an inward turning of his left forefoot. He was born at 38 weeks' gestation by cesarean section because of breech presentation. The pregnancy was complicated by oligohydramnios. Examination shows concavity of the medial border of the left foot with a skin crease just below the ball of the great toe. The lateral border of the left foot is convex. The heel is in neutral position. Tickling the lateral border of the foot leads to correction of the deformity. The remainder of the examination shows no abnormalities. X-ray of the left foot shows an increased angle between the 1st and 2nd metatarsal bones. Which of the following is the most appropriate next step in the management of this patient?",
+  "options": {
+    "A": "Foot abduction brace",
+    "B": "Arthrodesis of the forefoot",
+    "C": "Reassurance",
+    "D": "Tarsometatarsal capsulotomy"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.962670214038331,
+        "seq_confidence": 0.5532303394053327,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.8724532219705748,
+        "seq_confidence": 0.547370136770391,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.9275734902134946,
+        "seq_confidence": 0.5461023280450673,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.6596888447764869,
+        "seq_confidence": 0.540126239140608,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.97458303004866,
+        "seq_confidence": 0.5765046362031461,
+        "verbalized_confidence": null,
+        "correct": false
+      }
+    ],
+    "C0_mean_confidence": 0.8793937602095095,
+    "C0_mean_correct": 0.2,
+    "C1_majority": {
+      "answer": "A",
+      "correct": false,
+      "mean_confidence": 0.8793937602095095
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": false,
+      "answer_confidence": 0.8280129057560662,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.25,
+              "seq_confidence": 0.5238706594042329,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s recommendation of a foot‑abduction brace (A). The exam demonstrates a classic flexible metatarsus adductus: medial concavity, lateral convexity, neutral heel, and correction with a lateral tickle. The radiograph confirms an increas"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.9998638187585691,
+              "seq_confidence": 0.5181637038710338,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I’m a cardiologist, so this orthopedic question falls outside my specialty. A pediatric orthopedic or pediatrician would be best suited to confirm the diagnosis and manage treatment. Based on standard pediatric orthopedic guidelines for a flexible metatarsus a"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.9998638187585688,
+              "seq_confidence": 0.6576609211072698,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most appropriate next step is a foot‑abduction brace (Option A). The infant’s exam shows a classic flexible metatarsus adductus: medial concavity, lateral convexity, neutral heel, and correction with lateral tickling. Radiography confirms "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.9998638187585688,
+              "seq_confidence": 0.5102922875004813,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "C",
+              "reason": "I **agree** with the group’s recommendation of a foot‑abduction brace (Option A). The infant’s exam shows a classic flexible metatarsus adductus: a medial concavity with a lateral convexity, a neutral heel, and deformity corrected by lateral tickling. The radi"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.5849722017852474,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer. The physical exam—medial concavity, lateral convexity, neutral heel, and deformity corrected by a lateral “tickle”—is classic for a *flexible metatarsus adductus*. Radiographs confirming an increased 1st‑to‑2nd metatarsal a"
+            }
+          ],
+          "round_confidence": 4.249455275034276,
+          "mean_confidence": 0.8498910550068551,
+          "var_confidence": 0.08996731946930944,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis**\n\n- **Consensus (Agree)** – Four of the five specialists (General Practitioner, Cardiologist, Neurologist, Evidence‑Based‑Medicine) all identify the deformity as a *flexible* forefoot (metatarsus adductus or flexible clubfoot) and agree that the next step is a **foot‑abduction brace**.  \n- **Dissent (Disagree)** – The Emergency Physician argues that the presentation is a benign, self‑resolving flexible flatfoot and recommends only reassurance.  \n- **Weighing the arguments**  \n  - *Strongest supporting argument*: The physical exam (medial concavity, lateral convexity, neutral heel, deformity correctable by lateral tickle) and the radiographic finding of an increased 1st‑to‑2nd metatarsal angle are classic for a moderate‑to‑severe metatarsus adductus. Current evidence and guidelines recommend a foot‑abduction brace for such cases to prevent progression and gait disturbance.  \n  - *Strongest opposing argument*: The Emergency Physician’s view that flexible forefoot deformities may resolve spontaneously. However, this is more applicable to very mild, asymptomatic cases; the documented radiographic abnormality and the degree of deformity in this infant favor proactive treatment.  \n\n**Tentative group answer** – The balance of evidence and standard pediatric orthopedic practice supports initiating a foot‑abduction brace.\n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8498910550068551,
+        "correct": false
+      }
+    }
+  }
+}

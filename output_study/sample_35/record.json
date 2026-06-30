@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_35",
+  "roster": "study",
+  "question": "A 27-year-old man presents to the emergency department. He was brought in by staff from the homeless shelter when they found him unresponsive. The patient is a known IV drug abuser but otherwise has an unknown past medical history. He currently attends a methadone clinic. His temperature is 99.5°F (37.5°C), blood pressure is 97/48 mmHg, pulse is 140/min, respirations are 29/min, and oxygen saturation is 98% on room air. Initial laboratory values are shown below.\n\nSerum:\nNa+: 139 mEq/L\nCl-: 100 mEq/L\nK+: 6.3 mEq/L\nHCO3-: 17 mEq/L\nGlucose: 589 mg/dL\n\nThe patient is given treatment. After treatment, his temperature is 99.5°F (37.5°C), blood pressure is 117/78 mmHg, pulse is 100/min, respirations are 23/min, and oxygen saturation is 98% on room air. His laboratory values are seen below.\n\nSerum:\nNa+: 139 mEq/L\nCl-: 100 mEq/L\nK+: 4.3 mEq/L\nHCO3-: 19 mEq/L\nGlucose: 90 mg/dL\n\nWhich of the following is the best next step in management?",
+  "options": {
+    "A": "Insulin, potassium, IV fluids, and glucose",
+    "B": "IV fluids only",
+    "C": "Oral rehydration",
+    "D": "Supportive therapy and close monitoring"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.27688848717908304,
+        "seq_confidence": 0.6132018743516422,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.4610641626583785,
+        "seq_confidence": 0.6044542981882599,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.18346813033822745,
+        "seq_confidence": 0.5426000746004338,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.4413720215239259,
+        "seq_confidence": 0.4629450682466041,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.6715942773716743,
+        "seq_confidence": 0.5627252547981706,
+        "verbalized_confidence": null,
+        "correct": false
+      }
+    ],
+    "C0_mean_confidence": 0.40687741581425785,
+    "C0_mean_correct": 0,
+    "C1_majority": {
+      "answer": "D",
+      "correct": false,
+      "mean_confidence": 0.40687741581425785
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": false,
+      "answer_confidence": 0.4144961439481423,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.19251153485992847,
+              "seq_confidence": 0.5377771921626961,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree that the patient has met all the objective resolution criteria for DKA (glucose <200 mg/dL, bicarbonate >15 mmol/L, and hemodynamic stability). The aggressive initial therapy (IV fluids, insulin, potassium, and dextrose) should now be transitioned to m"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.46816875921487383,
+              "seq_confidence": 0.5318784553903272,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "This is a question about diabetic ketoacidosis (DKA) management, which falls under endocrinology/critical care rather than cardiology. An endocrinologist or acute‑care physician would be the most appropriate specialist for follow‑up. I agree with the proposed "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.1934689080063196,
+              "seq_confidence": 0.5814596290301548,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current leading answer. The patient’s DKA has resolved—glucose is now 90 mg/dL (<200 mg/dL), bicarbonate is 19 mmol/L (>15 mmol/L), potassium is 4.3 mEq/L, and hemodynamics are stable. Continuing the aggressive DKA protocol (high‑dose insulin,"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.3045014929125951,
+              "seq_confidence": 0.580542952035486,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer (D). After aggressive DKA therapy, the patient now meets all resolution criteria: glucose <200 mg/dL, bicarbonate >15 mmol/L, potassium >3.5 mEq/L, and hemodynamic stability. Continuing the high‑dose insulin, fluids, or dext"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.2983547908415915,
+              "seq_confidence": 0.6057132911379715,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current leading answer (D). The patient now meets all objective resolution criteria for DKA—glucose <200 mg/dL, bicarbonate >15 mmol/L, potassium >3.5 mEq/L, and stable vitals—so the aggressive initial protocol can be stopped. “Supportive ther"
+            }
+          ],
+          "round_confidence": 1.4570054858353085,
+          "mean_confidence": 0.2914010971670617,
+          "var_confidence": 0.010167327955474013,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\nAll five specialists assessed the patient as having classic diabetic ketoacidosis (DKA) and noted that the initial aggressive therapy (IV fluids, insulin, potassium, and dextrose) has resolved the metabolic derangements.  \n- **Resolution criteria**: glucose <200 mg/dL, bicarbonate >15 mmol/L, and hemodynamic stability.  \n- **Post‑treatment status**: glucose 90 mg/dL, K⁺ 4.3 mEq/L, HCO₃⁻ 19 mmol/L; vitals now stable.\n\n**Agreement/Disagreement**  \n- **All specialists agree** that the patient no longer requires the initial aggressive DKA protocol.  \n- No disagreement exists among the reports.\n\n**Strongest Supporting Argument**  \n- The patient meets objective resolution criteria for DKA; continuing the same aggressive therapy would be unnecessary and could risk hypoglycemia or electrolyte shifts. Thus, supportive care and close monitoring is the appropriate next step.\n\n**Strongest Opposing Argument**  \n- None of the reports present a compelling counter‑argument; the only potential alternative is to transition to maintenance insulin, but that falls under “supportive therapy” and is not explicitly listed.\n\n**Tentative Group Answer**  \n- Given unanimous consensus, the best next step is supportive therapy and close monitoring.\n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.2914010971670617,
+        "correct": false
+      }
+    }
+  }
+}

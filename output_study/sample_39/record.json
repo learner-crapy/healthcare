@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_39",
+  "roster": "study",
+  "question": "A 53-year-old man with recurrent pancreatic adenocarcinoma is enrolled in a clinical trial for a novel chemotherapeutic agent that his physician believes may be beneficial to his condition. The novel drug was previously tested in a small population and is now undergoing a larger phase 3 trial in preparation for FDA approval. A dose-response trial had the following results:\n\n10 mg dose - 6/59 patients demonstrated improvement\n20 mg dose - 19/49 patients demonstrated improvement\n30 mg dose - 26/53 patients demonstrated improvement\n40 mg dose - 46/51 patients demonstrated improvement\n\nThe same trial also had the following safety profile:\n\n20 mg dose - 5/49 patients had a treatment related adverse event\n40 mg dose - 11/51 patients had a treatment related adverse event\n60 mg dose - 15/42 patients had a treatment related adverse event\n80 mg dose - 23/47 patients had a treatment related adverse event\n100 mg dose - 47/52 patients had a treatment related adverse event\n\nBased on this study, which of the following represents the most likely therapeutic index for this novel chemotherapeutic agent?",
+  "options": {
+    "A": "0.375",
+    "B": "0.5",
+    "C": "2.5",
+    "D": "2.67"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.2641453673852841,
+        "seq_confidence": 0.6577736467067362,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.5971940356755002,
+        "seq_confidence": 0.7854842267759969,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.22568984789146296,
+        "seq_confidence": 0.8283877215436596,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.18673406063356637,
+        "seq_confidence": 0.7374100400653427,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.3172351535042026,
+        "seq_confidence": 0.7864641241795399,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.3181996930180032,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.3181996930180032
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.2262717914719539,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.5155453742295973,
+              "seq_confidence": 0.7371802901629831,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the panel’s conclusion that the therapeutic index (TI) is approximately 2.67. The TI is defined as the ratio of the dose that causes a 50 % toxic effect (TD₅₀) to the dose that achieves a 50 % therapeutic effect (ED₅₀). **Efficacy (ED₅₀)**: - 10 m"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.7448510207600718,
+              "seq_confidence": 0.6033521381789257,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the therapeutic index (TI) is approximately 2.67. The TI is defined as the ratio of the dose producing a 50 % toxic effect (TD₅₀) to the dose producing a 50 % therapeutic effect (ED₅₀). From the efficacy data, the f"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.8326951969628589,
+              "seq_confidence": 0.7076338581412369,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the therapeutic index is approximately 2.67. The therapeutic index (TI) is defined as the ratio of the dose that produces a 50 % toxic effect (TD₅₀) to the dose that yields a 50 % therapeutic effect (ED₅₀). - **Effi"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.4453697661649216,
+              "seq_confidence": 0.6987242427107367,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the therapeutic index is 2.67. The ED₅₀ is the dose producing ~50 % therapeutic effect; 30 mg (26/53≈49 %) is the nearest point. The TD₅₀ is the dose producing ~50 % toxicity; 80 mg (23/47≈49 %) is the closest. Thus"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.4438093734251603,
+              "seq_confidence": 0.7154745763310462,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the therapeutic index is approximately 2.67. The TI is defined as TD₅₀/ED₅₀, i.e., the dose that produces a 50 % toxic effect divided by the dose that gives a 50 % therapeutic effect. From the efficacy data the firs"
+            }
+          ],
+          "round_confidence": 2.9822707315426102,
+          "mean_confidence": 0.596454146308522,
+          "var_confidence": 0.026100922474512483,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\nAll five specialists (General Practitioner, Cardiologist, Neurologist, Emergency Physician, and Evidence‑Based‑Medicine specialist) applied the same conceptual framework: the therapeutic index (TI) is the ratio of the dose that yields a 50 % toxic effect (TD₅₀) to the dose that yields a 50 % therapeutic effect (ED₅₀).  \n\n- **Efficacy (ED₅₀)**: Across the dose‑response data, the first dose that achieves ≈ 50 % improvement is 30 mg (26/53 ≈ 49 %). The 40 mg dose far exceeds 50 % (≈ 90 %), so 30 mg is the appropriate ED₅₀ estimate.  \n- **Toxicity (TD₅₀)**: In the safety profile, 80 mg produces ≈ 49 % treatment‑related adverse events (23/47), while 60 mg is only ≈ 36 % and 100 mg is ≈ 90 %. Therefore 80 mg is the closest dose to 50 % toxicity, making it the TD₅₀ estimate.  \n- **TI Calculation**: TI = 80 mg / 30 mg ≈ 2.67, which corresponds to option **D**.  \n\n**Agreement/Disagreement**\n\n- **Agreements**: All specialists concur on the definition of TI, the identification of ED₅₀ ≈ 30 mg, the identification of TD₅₀ ≈ 80 mg, and the resulting TI ≈ 2.67.  \n- **Disagreements**: None. All five reports present the same conclusion, with only minor variations in phrasing or mention of linear interpolation that still leads to the same numerical answer.\n\n**Strongest Supporting Argument**\n\nThe most compelling support is the consistent, data‑driven identification of ED₅₀ at 30 mg and TD₅₀ at 80 mg, directly yielding TI ≈ 2.67. This argument is reinforced by multiple independent reports.\n\n**Strongest Opposing Argument**\n\nNo opposing argument is presented; all specialists agree on the same interpretation.\n\n**Tentative Group Answer**\n\nGiven the unanimous consensus and the clear data alignment, the group’s tentative answer is option **D (2.67)**.\n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.596454146308522,
+        "correct": true
+      }
+    }
+  }
+}

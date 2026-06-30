@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_26",
+  "roster": "study",
+  "question": "A 5-year-old female suffers from recurrent infections by Aspergillus species, Pseudomonas species, and Staphylococcus aureus. The patient's neutrophils are examined in the laboratory and they fail to react during the nitroblue tetrazolium test. Which of the following is most likely dysfunctional in this patient?",
+  "options": {
+    "A": "Immunoglobulin class switching",
+    "B": "Superoxide dismutase",
+    "C": "Myeloperoxidase",
+    "D": "Respiratory burst"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.4124671270920866,
+        "seq_confidence": 0.6978111356536153,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.5502578087164389,
+        "seq_confidence": 0.7282144911311774,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.5148787822376547,
+        "seq_confidence": 0.648229617015325,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.3599750757775834,
+        "seq_confidence": 0.7213900402472231,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.4171996877049726,
+        "seq_confidence": 0.7307526621721128,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.45095569630574717,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.45095569630574717
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.3497976180160497,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.5190077345615927,
+              "seq_confidence": 0.6373681820229002,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the defect lies in the respiratory burst. The nitroblue tetrazolium (NBT) test specifically measures the ability of neutrophils to generate superoxide via the NADPH‑oxidase complex; a negative result is the hallmark"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.6400554751607198,
+              "seq_confidence": 0.6290350317560163,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the defect lies in the respiratory burst (option D). The nitroblue tetrazolium (NBT) test is a classic assay for the NADPH‑oxidase–mediated production of superoxide during the neutrophil respiratory burst. A negativ"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.8169965358660897,
+              "seq_confidence": 0.6751835645040909,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s conclusion that the defect lies in the respiratory burst (option D). The nitroblue tetrazolium (NBT) test specifically measures the reduction of NBT by superoxide generated via the NADPH‑oxidase complex during the neutrophil respirator"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.5282828573819418,
+              "seq_confidence": 0.7071003557147078,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the defect lies in the respiratory burst (option D). The nitroblue tetrazolium (NBT) test directly measures the ability of neutrophils to generate superoxide through the NADPH‑oxidase complex during the respiratory "
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.5091225127425638,
+              "seq_confidence": 0.6689381842303501,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion. A negative nitroblue tetrazolium (NBT) test directly reflects an inability of neutrophils to generate superoxide via the NADPH‑oxidase complex—i.e., a defect in the respiratory burst, the hallmark of chronic granulomato"
+            }
+          ],
+          "round_confidence": 3.0134651157129078,
+          "mean_confidence": 0.6026930231425816,
+          "var_confidence": 0.013723497819274316,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\nAll five specialists independently concluded that the most likely dysfunctional component in this patient is **the respiratory burst**.  Their reasoning converges on the following points:\n\n| Specialist | Key reasoning |\n|------------|---------------|\n| General Practitioner | Negative NBT test → failure of oxidative burst (CGD). |\n| Cardiologist | NBT evaluates NADPH‑oxidase–mediated superoxide production; failure = respiratory burst defect. |\n| Neurologist | Negative NBT indicates defective respiratory burst; other options unrelated to NBT. |\n| Emergency Physician | NBT reduction depends on NADPH‑oxidase activity; absence signals respiratory burst failure. |\n| Evidence‑Based‑Medicine Specialist | Same as above; clarifies downstream enzymes (SOD, MPO) do not abolish NBT reduction. |\n\n**Agreement/Disagreement**  \nAll specialists **agree** on the answer (D). No disagreement is present.\n\n**Strongest Supporting Argument**  \nThe nitroblue tetrazolium (NBT) test specifically measures the generation of superoxide by the neutrophil respiratory burst via the NADPH‑oxidase complex. A negative result unequivocally points to a defect in this burst mechanism, which is the hallmark of chronic granulomatous disease (CGD) and explains the recurrent infections with catalase‑positive organisms.\n\n**Strongest Opposing Argument**  \nThere is none: every alternative option (A, B, C) is biologically unrelated to the NBT test or would not abolish its reduction.\n\n**Tentative Group Answer**  \nGiven the unanimity of the panel and the clear pathophysiologic link between a negative NBT test and respiratory‑burst dysfunction, the most plausible answer is **D. Respiratory burst**.\n\nFinal Answer: D"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6026930231425816,
+        "correct": true
+      }
+    }
+  }
+}

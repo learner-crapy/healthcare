@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_53",
+  "roster": "study",
+  "question": "A 65-year-old man comes to the physician because of a 1-week history of yellowish discoloration of his skin and generalized pruritus. Examination shows jaundice of the skin and scleral icterus. Urinalysis shows an elevated concentration of bilirubin and a low concentration of urobilinogen. Which of the following is the most likely underlying cause of these findings?",
+  "options": {
+    "A": "Absent UDP-glucuronosyltransferase activity",
+    "B": "Increased hemoglobin breakdown",
+    "C": "Increased intestinal bilirubin reabsorption",
+    "D": "Defective hepatic bile excretion"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.7090656736368401,
+        "seq_confidence": 0.6475365438462897,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.7463302969158986,
+        "seq_confidence": 0.6680077290140863,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.834758750366483,
+        "seq_confidence": 0.6784905845584025,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.5625349699569209,
+        "seq_confidence": 0.5998555486761433,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.7622305074093875,
+        "seq_confidence": 0.5921997352015345,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.7229840396571061,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.7229840396571061
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.466990787626132,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.7157758841712067,
+              "seq_confidence": 0.5952221136755791,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the most likely underlying cause is defective hepatic bile excretion (cholestasis). The key clinical clues are: 1) skin and scleral jaundice with pruritus (classical for cholestatic disease); 2) urine shows conjugat"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.7433782311120368,
+              "seq_confidence": 0.6148380577341205,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I am a cardiologist, so this question falls outside my specialty; however, I can comment on the reasoning. I **agree** with the panel’s conclusion that the most likely underlying cause is defective hepatic bile excretion (cholestasis). The key clues—conjugated"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.7247621776741794,
+              "seq_confidence": 0.6567278194964767,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the most likely underlying cause is defective hepatic bile excretion (cholestasis). The clinical picture of jaundice with pruritus, coupled with the laboratory findings of conjugated bilirubin in the urine and a low"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.6243222409715443,
+              "seq_confidence": 0.6333872450744373,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the most likely underlying cause is defective hepatic bile excretion (cholestasis). The presence of conjugated bilirubin in the urine (water‑soluble form) coupled with a low urinary urobilinogen indicates that conju"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.7531189953040867,
+              "seq_confidence": 0.6485255035781294,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that the most likely underlying cause is defective hepatic bile excretion (cholestasis). **Why:** - Conjugated (water‑soluble) bilirubin appears in the urine only when hepatic excretion into bile is impaired, allowing co"
+            }
+          ],
+          "round_confidence": 3.561357529233054,
+          "mean_confidence": 0.7122715058466108,
+          "var_confidence": 0.002107903298785562,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\nAll five specialists (GP, Cardiologist, Neurologist, Emergency Physician, Evidence‑Based‑Medicine) reached the same conclusion: the patient's laboratory pattern and clinical presentation are most consistent with **defective hepatic bile excretion (cholestasis)**, answer **D**.\n\n*Agreement:*  \n- All agree that the presence of bilirubin in the urine (water‑soluble conjugated bilirubin) and the **low urinary urobilinogen** indicate a post‑hepatocellular process where conjugated bilirubin is not reaching the intestines.  \n- All agree that the classic symptoms of jaundice plus pruritus are hallmarks of cholestatic disease.  \n- All rule out the other options because they would produce unconjugated hyperbilirubinemia (A, B) or do not account for the urinary findings (C).\n\n*Disagreement:*  \n- None. All panels present the same mechanistic explanation.\n\n**Strongest Supporting Argument**  \nThe combination of **conjugated hyperbilirubinemia** (urinary bilirubin) with **reduced urobilinogen** demonstrates that conjugated bilirubin is accumulating in the bloodstream due to impaired excretion into bile ducts, a textbook hallmark of obstructive or hepatocellular cholestasis.\n\n**Strongest Opposing Argument**  \nA defect in UDP‑glucuronosyltransferase or hemolysis would produce unconjugated hyperbilirubinemia and **normal or increased** urinary urobilinogen; thus these options are incompatible with the observed laboratory pattern, rendering them weak opposing points.\n\n**Tentative Group Answer**  \nGiven the unanimous consensus and the weight of the pathophysiologic explanation, the group’s provisional answer is **D. Defective hepatic bile excretion**.\n\nFinal Answer: D"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.7122715058466108,
+        "correct": true
+      }
+    }
+  }
+}

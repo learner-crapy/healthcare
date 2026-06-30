@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_28",
+  "roster": "study",
+  "question": "A 26-year-old woman presents to a gynecologist after a missed period. After performing a complete physical examination and a screening test for pregnancy, her gynecologist informs her that she is pregnant. She is very surprised as she has been taking oral contraceptives regularly. When the gynecologist asks her about the consumption of any other medications, she mentions that she was placed on treatment for pulmonary tuberculosis (TB) 2 months ago. Her current anti-TB regimen includes rifampin, isoniazid, pyrazinamide, and ethambutol. Which of the following mechanisms best explains the failure of oral contraceptives in this patient?",
+  "options": {
+    "A": "Induction of CYP3A4 by rifampin leading to decreased serum levels of ethinylestradiol and progesterone",
+    "B": "Induction of CYP2A6 by rifampin leading to increased inactivation of ethinylestradiol",
+    "C": "Interference with the intestinal absorption of the oral contraceptive by pyrazinamide",
+    "D": "Increased renal elimination of the progesterone component of the oral contraceptive by ethambutol"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.8320002467788059,
+        "seq_confidence": 0.687166315592629,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.7741352748218426,
+        "seq_confidence": 0.7075481215722885,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.8618771381437857,
+        "seq_confidence": 0.666869364700956,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.8813297538622438,
+        "seq_confidence": 0.6168546162841332,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.8437798361596123,
+        "seq_confidence": 0.6638823887993957,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.838624449953258,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.838624449953258
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.9998638187585689,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.9054834987382395,
+              "seq_confidence": 0.6051259179484976,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current leading answer. Rifampin is a well‑documented potent inducer of hepatic CYP3A4, the enzyme that metabolizes both ethinylestradiol and the progestin in combined oral contraceptives. Induction increases enzyme expression within days, acc"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.8322644187312668,
+              "seq_confidence": 0.6331930279537348,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the proposed answer. Rifampin is a well‑documented, rapid inducer of hepatic CYP3A4, the enzyme primarily responsible for metabolizing both ethinylestradiol and the progestin component of combined oral contraceptives. Induction increases enzym"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.6717702075261449,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **AGREE** with the current leading answer. Rifampin is a potent inducer of hepatic CYP3A4, the enzyme responsible for metabolizing both ethinylestradiol and the progestin in combined oral contraceptives. Induction accelerates clearance, lowering serum hormon"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.8323244865312818,
+              "seq_confidence": 0.6611136144857719,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the current consensus answer (A). Rifampin is a potent, rapid inducer of hepatic CYP3A4, the primary enzyme that metabolizes both ethinylestradiol and the progestin in combined oral contraceptives. Induction increases enzyme synthesis within d"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.8980051455640407,
+              "seq_confidence": 0.6273975230690184,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the leading answer (A). Rifampin is a potent, rapid inducer of hepatic CYP3A4, the primary enzyme that metabolizes both ethinylestradiol and the progestin in combined oral contraceptives. Induction increases enzyme expression within days, accelera"
+            }
+          ],
+          "round_confidence": 4.467941368323397,
+          "mean_confidence": 0.8935882736646794,
+          "var_confidence": 0.0037938726839499754,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five specialists independently identify rifampin as the culprit and converge on the mechanism of **CYP3A4 induction** as the most plausible explanation for the contraceptive failure. Their reasoning is consistent:  \n1. Combined oral contraceptives (ethinylestradiol + progestin) are predominantly cleared by hepatic CYP3A4.  \n2. Rifampin is a well‑documented potent inducer of CYP3A4 (and P‑gp), accelerating the metabolism of both hormone components and lowering serum concentrations below the contraceptive threshold.  \n3. None of the other anti‑TB agents (isoniazid, pyrazinamide, ethambutol) have known effects on CYP3A4, intestinal absorption, or renal elimination of the contraceptive hormones.  \n\n**Agreement vs. Disagreement:**  \n- **AGREE:** All specialists agree that rifampin’s CYP3A4 induction is the key mechanism (Option A).  \n- **DISAGREE:** None; no conflicting viewpoints were presented.  \n\n**Strongest Supporting Argument:**  \nThe pharmacologic profile of rifampin—potent, rapid induction of hepatic CYP3A4—directly increases the clearance of both ethinylestradiol and progestin, providing a clear, mechanistically sound explanation for the breakthrough pregnancy.  \n\n**Strongest Opposing Argument:**  \nThere is no compelling counter‑evidence presented. The only potential counterpoint would be questioning whether any other TB drug could interfere, but literature shows no significant interaction affecting oral contraceptive metabolism or absorption.  \n\n**Tentative Group Answer:**  \nGiven the unanimity of evidence and the mechanistic clarity, the most reasonable group conclusion is **Option A**.\n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8935882736646794,
+        "correct": true
+      }
+    }
+  }
+}

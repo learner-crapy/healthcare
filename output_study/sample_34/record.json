@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_34",
+  "roster": "study",
+  "question": "An otherwise healthy 50-year-old man comes to the physician because of a 6-month history of increasingly frequent episodes of upper abdominal pain, nausea, vomiting, and diarrhea. He has had a 3.2-kg (7-lb) weight loss during this time. Physical examination shows bilateral pitting pedal edema. An endoscopy shows prominent rugae in the gastric fundus. Biopsy shows parietal cell atrophy. Which of the following is the most likely underlying cause?",
+  "options": {
+    "A": "Serotonin-secreting gastric tumor",
+    "B": "Proliferation of gastric mucus-producing cells",
+    "C": "Excessive somatostatin secretion",
+    "D": "Ectopic secretion of gastrin"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.25932949964436125,
+        "seq_confidence": 0.5814917905332541,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.7280291680939955,
+        "seq_confidence": 0.6273232918395025,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.8922982205298587,
+        "seq_confidence": 0.5414093872134964,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.639627552349492,
+        "seq_confidence": 0.5503476693831881,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.545512178583808,
+        "seq_confidence": 0.6726039673701818,
+        "verbalized_confidence": null,
+        "correct": false
+      }
+    ],
+    "C0_mean_confidence": 0.612959323840303,
+    "C0_mean_correct": 0,
+    "C1_majority": {
+      "answer": "C",
+      "correct": false,
+      "mean_confidence": 0.612959323840303
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": false,
+      "answer_confidence": 0.2218751763553648,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.22627173821115984,
+              "seq_confidence": 0.5562914078346739,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree that the most likely underlying mechanism is **excessive somatostatin secretion (Option C)**. Parietal‑cell atrophy directly leads to hypochlorhydria, which in turn causes fat and vitamin B12 malabsorption, protein‑losing enteropathy, and the pedal ede"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.9102187727682214,
+              "seq_confidence": 0.6091392318963383,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the consensus answer. Excessive somatostatin secretion (Option C) best explains the constellation of findings: parietal‑cell atrophy, hypochlorhydria, fat and vitamin B12 malabsorption, protein‑losing enteropathy, and the resulting peripheral edem"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.40398708102351255,
+              "seq_confidence": 0.5649219611001923,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "D",
+              "reason": "I **agree** with the current consensus that the most likely mechanism is excessive somatostatin secretion (C). Somatostatin directly inhibits gastrin release and gastric acid secretion; chronically elevated levels produce hypochlorhydria, which in turn drives "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.31499018476388024,
+              "seq_confidence": 0.5926106082319544,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely underlying mechanism is excessive somatostatin secretion (C). Somatostatin is a potent inhibitor of gastrin release and gastric acid secretion; chronic elevation leads to hypochlorhydria, which drives parietal‑cell atrophy. The"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.684448611765257,
+              "seq_confidence": 0.5577586629338317,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the consensus answer. Parietal‑cell atrophy produces hypochlorhydria, malabsorption of fat and B12, protein‑losing enteropathy, and peripheral edema—exactly the patient’s presentation. Excessive somatostatin is a potent inhibitor of gastrin releas"
+            }
+          ],
+          "round_confidence": 2.5399163885320313,
+          "mean_confidence": 0.5079832777064063,
+          "var_confidence": 0.06407126838898733,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis**\n\nAll five specialists examined the same key findings: chronic upper‑abdominal symptoms with weight loss, edema, endoscopic prominent rugae in the fundus, and biopsy‑proven parietal‑cell atrophy.  \n- **Consensus (4/5)**: Excessive somatostatin secretion (Option C) is the most plausible mechanism.  \n- **Discordant opinion (1/5)**: The neurologist favored ectopic gastrin secretion (Option D), arguing that hypergastrinemia can produce prominent rugae and, through a feedback loop, parietal‑cell loss.\n\n**Agreement**  \n- All reports agree that a serotonin‑secreting tumor or mucus‑cell hyperplasia cannot explain parietal‑cell atrophy and the constellation of malabsorptive symptoms.  \n- All recognize that parietal‑cell atrophy leads to hypochlorhydria, malabsorption of fat and vitamin B12, protein loss, and the observed edema.\n\n**Disagreement**  \n- The neurologist’s position rests on the classic association of hypergastrinemia with prominent folds; however, ectopic gastrin typically produces hyperacidity and ulceration rather than atrophy.  \n- The other specialists note that somatostatin, by inhibiting gastrin, directly reduces acid secretion and can precipitate parietal‑cell loss, fitting the biopsy.\n\n**Strongest supporting argument for C**  \n- Somatostatin is a direct inhibitor of gastrin release and gastric acid secretion. Excess production leads to hypochlorhydria and consequent parietal‑cell atrophy, matching the biopsy and the clinical picture of malabsorption‑related weight loss and edema.\n\n**Strongest opposing argument for D**  \n- Ectopic gastrin secretion is a known cause of prominent rugae and hypergastrinemia; the neurologist argues that the feedback inhibition could lead to parietal‑cell loss. Yet this pathway usually results in hyperacidity and ulceration, not atrophy.\n\n**Tentative group answer**  \nGiven the preponderance of evidence and the logical fit of somatostatin’s inhibitory role, the most likely underlying cause is **excessive somatostatin secretion**.\n\n**Final Answer: C**"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.5079832777064063,
+        "correct": false
+      }
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_75",
+  "roster": "study",
+  "question": "A 21-year-old man comes to the physician because of pruritus and a hypopigmented rash on his upper body for 5 days. He first noticed the symptoms after returning from a business trip last week in the Bahamas. While he was there, he visited a couple of beaches and went hiking with some coworkers. The rash initially started as a single lesion on his upper back but since then has extended to his shoulders. He has a history of type 1 diabetes mellitus controlled with an insulin pump. He works as an office manager and has no known exposure to melanocytotoxic chemicals. He has been sexually active with three female partners over the past year and uses condoms inconsistently. He is 183 cm (6 ft) tall and weighs 80 kg (176 lb); BMI is 23.9 kg/m2. His temperature is 37.2°C (99°F), pulse is 78/min, and blood pressure is 130/84 mm Hg. A photograph of the rash is shown. One month ago, his hemoglobin A1C was 7.8%. Which of the following is most likely to confirm the diagnosis?",
+  "options": {
+    "A": "Wood lamp examination",
+    "B": "Skin culture",
+    "C": "Potassium hydroxide preparation",
+    "D": "Skin biopsy"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.9171556375934854,
+        "seq_confidence": 0.5583191433564427,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.9998638187585689,
+        "seq_confidence": 0.5182300736419481,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.9497066718543328,
+        "seq_confidence": 0.5981200689165966,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.9068973968111662,
+        "seq_confidence": 0.5779145525913829,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.5850588067967654,
+        "seq_confidence": 0.5587855508632379,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8717364663628636,
+    "C0_mean_correct": 0.2,
+    "C1_majority": {
+      "answer": "A",
+      "correct": false,
+      "mean_confidence": 0.8717364663628636
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": false,
+      "answer_confidence": 0.7670825898937239,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.6854208219543224,
+              "seq_confidence": 0.5521403505565814,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "A",
+              "correct": true,
+              "reason": "I DISAGREE with the current leading answer. While a Wood lamp can suggest tinea versicolor by showing yellow‑green fluorescence, it is not diagnostic—many conditions can fluoresce, and its sensitivity is variable. The definitive bedside confirmation is a potas"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.5023400695535144,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "A",
+              "correct": true,
+              "reason": "I’m a cardiologist, so I’m stepping outside my specialty here. This question is dermatologic, and a dermatologist or infectious‑disease clinician would be the most appropriate expert for definitive diagnosis. **Disagree** with the leading answer (A). While a W"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.6341962522667335,
+              "seq_confidence": 0.6295113364589106,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "A",
+              "correct": true,
+              "reason": "I DISAGREE with the current leading answer. While a Wood lamp can reveal yellow‑green fluorescence in tinea versicolor, its sensitivity is limited and the fluorescence is not pathognomonic; other dermatoses (e.g., fungal infections, lichenoid eruptions) may al"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.4369852255749136,
+              "seq_confidence": 0.5718845405093843,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "A",
+              "correct": true,
+              "reason": "I DISAGREE with the current leading answer. The most reliable bedside confirmation for pityriasis versicolor is a potassium hydroxide (KOH) preparation, which visually demonstrates the characteristic “spaghetti‑and‑meatball” hyphae of Malassezia species. A Woo"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.5710868458192326,
+              "seq_confidence": 0.5502978346885108,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I DISAGREE with the current leading answer. For superficial mycoses such as pityriasis versicolor, the most reliable bedside confirmation is a 10 % potassium hydroxide (KOH) preparation, which directly visualizes the characteristic “spaghetti‑and‑meatball” hyp"
+            }
+          ],
+          "round_confidence": 3.327552964373771,
+          "mean_confidence": 0.6655105928747542,
+          "var_confidence": 0.034861754463232295,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five specialists concur that the patient’s hypopigmented, pruritic rash after a tropical trip is classic for *pityriasis (tinea) versicolor* caused by *Malassezia* spp. The disagreement lies in the choice of the most definitive bedside test.  \n- **Agree:** Wood lamp examination is a rapid, non‑invasive test that typically shows yellow‑green fluorescence in tinea versicolor and is routinely used in outpatient settings.  \n- **Disagree:** Direct microscopy (10 % KOH preparation) provides the classic “spaghetti‑and‑meatball” appearance of yeast hyphae and is considered a more definitive microscopic confirmation, although it requires a skin scrapings procedure.  \n\n**Strongest supporting argument for Wood lamp (A):** It is the quickest, bedside test that yields a characteristic fluorescence, allowing immediate clinical confirmation without additional invasive procedures.  \n**Strongest opposing argument for KOH prep (C):** It directly visualizes the fungal hyphae, providing microscopic proof of infection and is considered the gold standard for diagnosing superficial mycoses in guideline‑based practice.\n\n**Tentative group answer:** Considering the clinical context, the typical appearance, and the utility of a non‑invasive bedside test, Wood lamp examination is the most likely test to confirm the diagnosis.  \n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6655105928747542,
+        "correct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_48",
+  "roster": "study",
+  "question": "A 55-year-old man comes to the physician because of a 6-week history of tingling pain in the sole of his right foot when he raises it above chest level during exercises. He reports that he started exercising regularly 2 months ago and that his right calf cramps when he uses the incline feature on the treadmill, forcing him to take frequent breaks. The pain completely disappears after resting for a few minutes. He has an 8-year history of type 2 diabetes mellitus. He has smoked two packs of cigarettes daily for 34 years. His only medication is metformin. His pulse is 82/min, and blood pressure is 170/92 mm Hg. Straight leg raise test elicits pallor and tingling pain in the right foot. There is no pain in the back. His muscle strength is normal. Femoral pulses are palpable; right pedal pulses are absent. Which of the following is the most likely diagnosis?",
+  "options": {
+    "A": "Femoropopliteal artery stenosis",
+    "B": "Acute thrombosis of right popliteal vein",
+    "C": "Lumbar spinal stenosis",
+    "D": "Aortoiliac artery stenosis\n\""
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.8526688488509868,
+        "seq_confidence": 0.6018051079869489,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.9143838421003436,
+        "seq_confidence": 0.615109752575672,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.9124815464399028,
+        "seq_confidence": 0.5520248765519009,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.8130005681887663,
+        "seq_confidence": 0.6073780557633771,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.8946135256437675,
+        "seq_confidence": 0.6329348832160022,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8774296662447535,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.8774296662447535
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.9036180810106362,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.6896106651792758,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s conclusion that the most likely diagnosis is femoropopliteal artery stenosis (option A). The patient’s exertional, isolated sole pain that resolves with rest is classic intermittent claudication. The exam shows intact femoral pulse"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.6761932827953678,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s conclusion that the most likely diagnosis is femoropopliteal artery stenosis (option A). The patient’s pain is exertional, isolated to the sole, and resolves with rest—classic intermittent claudication. Physical exam shows intact f"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.8255076632591747,
+              "seq_confidence": 0.6666376718883174,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the current leading answer (A). The patient’s exercise‑induced, isolated sole pain that resolves with rest is classic intermittent claudication, and the exam shows intact femoral pulses with absent pedal pulses, localizing disease to the femor"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.5916568891500067,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s conclusion that the most likely diagnosis is femoropopliteal artery stenosis (option A). The presentation is classic intermittent claudication: pain in the sole that is triggered by exertion, relieved with brief rest, and localized"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.25,
+              "seq_confidence": 0.6350696450917107,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the current consensus that the most likely diagnosis is **femoropopliteal artery stenosis (option A)**. **Why A is best** 1. **Intermittent claudication**: Pain in the sole that occurs only during exertion and resolves with brief rest is classic f"
+            }
+          ],
+          "round_confidence": 4.075099119534881,
+          "mean_confidence": 0.8150198239069762,
+          "var_confidence": 0.08437186069604698,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis**\n\nAll five specialists independently concluded that the most likely diagnosis is **femoropopliteal artery stenosis (option A)**.  \nThey all base this on the classic clinical picture of intermittent claudication confined to the foot, the pattern of pulse loss (palpable femoral pulses with absent pedal pulses), and the absence of findings that would point to a venous thrombosis or neurogenic cause.\n\n**Agreement**  \n- All agree that the symptom is exertional, improves with rest, and is localized to the sole of the foot.  \n- All agree that the physical exam shows intact femoral pulses but absent pedal pulses, localizing disease to the distal aorto‑iliac‑femoropopliteal segment.  \n- All agree that the lack of back pain, normal strength, and the pallor/tingling on straight‑leg raise argue against lumbar spinal stenosis.  \n- All agree that the absence of swelling, redness, or a palpable cord argues against acute popliteal‑vein thrombosis.\n\n**Disagreement**  \nNone; all five reports are concordant.\n\n**Strongest Supporting Argument**  \nThe combination of absent pedal pulses with intact femoral pulses in the setting of exercise‑induced foot pain that resolves with rest is the classic hallmark of below‑knee (femoropopliteal) arterial disease.\n\n**Strongest Opposing Argument**  \nThe most plausible alternative would be lumbar spinal stenosis; however, the patient has no back pain, normal strength, and the straight‑leg raise causes pallor rather than neurogenic symptoms, making this unlikely.\n\n**Tentative Group Answer**  \nGiven the unanimous agreement and the weight of the supporting evidence, the group’s most probable diagnosis is femoropopliteal artery stenosis.\n\n**Final Answer:** A"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8150198239069762,
+        "correct": true
+      }
+    }
+  }
+}

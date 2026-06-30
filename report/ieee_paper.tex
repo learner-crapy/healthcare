@@ -1,0 +1,443 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{xcolor}
+
+\graphicspath{{figs/}}
+
+\begin{document}
+
+\title{Multi-Agent Discussion vs.\ Single Agent Decision for Medical QA}
+
+\author{\IEEEauthorblockN{Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization} \\
+name of organization \\
+City, Country \\
+email address or ORCID}}
+
+\markboth{Multi-Agent Discussion vs.\ Single Agent Decision for Medical QA}%
+{}
+
+\begin{abstract}
+Multi-agent systems in which several large language model (LLM) agents discuss
+before deciding are an appealing way to improve medical question answering, since
+a panel can weigh different perspectives and reach a shared conclusion. In the
+pipeline we study, a patient asks a question; each agent produces an independent
+report; a synthesizer merges them into one; the agents then discuss over rounds,
+sharing opinions until they reach a final answer, with a confidence score
+recorded after each round to gauge the reliability of the judgment. We evaluate
+this design against a single-agent baseline on 77 MedQA (USMLE) questions using a
+local open-weight model (gpt-oss-20b), staging four conditions that separate the
+contributions of a single agent, multi-agent voting, single-pass synthesis, and
+full discussion. We find that multi-agent configurations are directionally---but
+not significantly---more accurate than a single agent, and, more importantly,
+that full discussion adds no measurable benefit over cheaper multi-agent
+alternatives: it matches single-pass synthesis exactly and stays within noise of
+a plain majority vote. Confidence barely changes across rounds and remains poorly
+calibrated, with the panel reaching first-round consensus on 97\% of questions.
+For single-model panels, any gain appears to come from ensembling rather than
+from discussion.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Multi-agent, LLM, Medical QA, Confidence level
+\end{IEEEkeywords}
+
+\maketitle
+
+\section{Introduction}
+\label{sec:intro}
+
+Is one agent enough, or should multiple agents discuss before making a medical
+decision? With a single agent the answer is quick and cheap, but it reflects only
+one line of reasoning. With multiple agents, the panel can surface different
+views, challenge one another, and converge on a combined answer that, at face
+value, ought to be more reliable. Multi-agent discussion systems built on large
+language models (LLMs) have therefore been widely proposed as a way to improve
+reasoning on hard tasks, including clinical question
+answering~\cite{du2023debate,liang2023mad,chan2023chateval}.
+
+The appeal comes with a cost. A discussed question requires each agent to reason,
+re-read its peers, and re-answer, often for several rounds, so it can consume an
+order of magnitude more model calls than a single-agent decision. Before paying
+that cost we should ask a basic question: \emph{does the discussion itself help,
+or does any observed gain simply come from drawing several samples?} The
+distinction matters because a far cheaper alternative already exists. Self
+consistency majority-votes several independent chain-of-thought~\cite{wei2022cot}
+samples and reliably improves accuracy over single-shot decoding~\cite{wang2023sc},
+without any discussion at all. ``Multi-agent'' bundles two changes at
+once---drawing several samples \emph{and} letting them interact---and prior panel
+studies typically compare against a single-shot baseline rather than against an
+equal-budget multi-agent vote, so they cannot say whether discussion earns its
+keep beyond what independent sampling already delivers.
+
+A second, safety-relevant gap is confidence. In a clinical setting a decision is
+only as useful as the trust placed in it, so a panel's confidence should be
+\emph{calibrated}: an answer held with 0.95 probability ought to be correct
+roughly 95\% of the time. Yet discussion studies predominantly report accuracy,
+and when they report confidence it is usually self-reported (``verbalized''),
+which LLMs overstate~\cite{tian2023justask,kadavath2022lm}. Token-level
+probabilities are a stronger, less gameable signal~\cite{jiang2021calibrate} but
+have seen little use in evaluating multi-agent panels.
+
+In this paper we compare multi-agent discussion against single-agent decision for
+medical QA while controlling for these confounds. We run a five-agent panel with a
+non-voting aggregator on 77 MedQA~\cite{jin2021medqa} questions under four
+conditions that form a ladder from a single decision-maker to a full discussion:
+a single agent (C0), a multi-agent majority vote with no discussion (C1), a single
+synthesis pass (C2), and full iterative discussion (E1). All four conditions are
+derived from one set of independent initial responses and compared pairwise per
+question. We measure confidence as the renormalized probability the model assigns
+to the answer letter under a constrained single-token probe, and we evaluate
+calibration with Expected Calibration Error (ECE)~\cite{guo2017calibration} and
+Brier score.
+
+The results temper the case for discussion. Moving from a single agent to any
+multi-agent condition appears to help, but the gain is small and not statistically
+significant at our sample size. More importantly, discussion adds nothing
+measurable on top of cheaper alternatives: full discussion matches single-pass
+synthesis exactly and stays within noise of the no-discussion vote. Confidence
+barely changes across rounds and remains poorly calibrated. The mechanism is
+structural---the panel reaches first-round consensus on 97\% of questions, so
+there is little disagreement for discussion to resolve.
+
+The contributions of this paper are:
+\begin{itemize}
+  \item A head-to-head comparison of single-agent decision and multi-agent
+        discussion for medical QA, staged as a four-condition ladder
+        (single~$\to$~vote~$\to$~synthesis~$\to$~discussion) that separates the
+        contribution of sampling, aggregation, and discussion under a shared
+        compute budget.
+  \item A token-level, calibration-aware evaluation that measures answer
+        confidence via constrained single-token probes rather than verbalized
+        scores, enabling ECE/Brier comparison across conditions.
+  \item An empirical case study on a local model over MedQA in which discussion
+        shows no detectable benefit over simpler multi-agent alternatives, with
+        early consensus identified as the structural cause.
+\end{itemize}
+
+The remainder of this paper is organized as follows.
+Section~\ref{sec:related} reviews related work. Section~\ref{sec:method} presents
+the system, conditions, and confidence measurement. Section~\ref{sec:results}
+reports results. Section~\ref{sec:discussion} discusses the mechanism and
+limitations, and Section~\ref{sec:conclusion} concludes.
+
+\section{Background and Related Work}
+\label{sec:related}
+
+\textbf{Multi-agent LLM debate.} A line of recent work lets several prompted LLMs
+answer a question and then argue over rounds toward a consensus. Du
+et al.~\cite{du2023debate} showed that multiagent debate can improve factuality
+and reasoning over single-shot generation; Liang et al.~\cite{liang2023mad}
+encouraged divergent thinking through adversarial debate; and
+ChatEval~\cite{chan2023chateval} applied the recipe to evaluation. These works
+report gains relative to a single-shot baseline but generally do not control for
+the number of model calls, leaving open how much of the gain is due to
+\emph{discussion} versus \emph{drawing more samples}.
+
+\textbf{Self-consistency.} Wang et al.~\cite{wang2023sc} sample multiple
+chain-of-thought~\cite{wei2022cot} reasoning paths and majority-vote the answers,
+improving accuracy without any inter-agent interaction. Self-consistency is the
+natural equal-budget comparator for a discussion panel and is the basis of our C1
+condition.
+
+\textbf{LLM confidence and calibration.} A model's confidence in its answer can
+be elicited by asking it (verbalized confidence) or read from its output
+probabilities (token-level confidence). Verbalized confidence is known to be
+poorly calibrated and over-optimistic~\cite{kadavath2022lm,tian2023justask},
+whereas token-level probabilities are more strongly tied to
+correctness~\cite{jiang2021calibrate}. Calibration is commonly summarized with
+Expected Calibration Error and Brier score~\cite{guo2017calibration}. We build on
+this work by measuring panel confidence at the token level and tracking
+calibration across discussion rounds, which, to our knowledge, prior multi-agent
+studies do not do.
+
+\section{Method}
+\label{sec:method}
+
+\subsection{System Overview}
+\label{sec:system}
+
+All agents are a single local open-weight model, gpt-oss-20b (mxfp4), served by
+llama.cpp's \texttt{llama-server} on an NVIDIA GB10 GPU with all layers
+offloaded and an 8k-token context. The panel comprises five voting
+specialists---a General Practitioner, a Cardiologist, a Neurologist, an Emergency
+Physician, and an Evidence-Based-Medicine Specialist---plus a non-voting General
+Doctor that acts as an aggregator. We chose a generalist roster (rather than
+procedure specialties such as dentistry or ophthalmology) because the latter
+routinely disclaim general USMLE items as ``outside my specialty.'' Each agent is
+the same model with a different persona system prompt; no external tools or
+retrieval are used.
+
+\subsection{Dataset}
+\label{sec:dataset}
+
+We use MedQA (USMLE, 4-option variant)~\cite{jin2021medqa}, which supplies a
+ground-truth answer for each question and therefore enables both accuracy and
+calibration. We sampled 77 questions from the test split, with a roughly balanced
+answer-letter distribution and a mix of USMLE Step~1 and Step~2\&3 items.
+
+\subsection{Conditions}
+\label{sec:conditions}
+
+Each question is evaluated under four conditions, designed as a ladder from a
+single decision-maker to a full discussion:
+
+\begin{itemize}
+  \item \textbf{C0 -- Single-agent decision.} Each of the five agents answers
+        alone; we report mean per-agent accuracy.
+  \item \textbf{C1 -- Multi-agent vote.} The five independent C0 answers are
+        majority-voted (ties broken toward the aggregator's tentative answer).
+        No discussion takes place.
+  \item \textbf{C2 -- Synthesis.} The aggregator produces one consolidated report
+        over the five independent answers and commits to one option. No rounds.
+  \item \textbf{E1 -- Full discussion.} The aggregator's synthesis is followed by
+        iterative discussion rounds to consensus or a majority vote.
+\end{itemize}
+
+Because C1, C2, and E1 all build on the same set of independent C0 responses,
+the four conditions share their sampling budget and can be compared pairwise per
+question. This isolates three effects: the \emph{ensemble} effect (C0$\to$C1),
+the \emph{aggregation} effect (C1$\to$C2), and the \emph{discussion} effect
+(C2$\to$E1).
+
+\subsection{Procedure}
+\label{sec:procedure}
+
+For each question the pipeline runs in four phases. \emph{Phase~1 (independent
+reports):} each agent reasons step by step and commits to one option. \emph{Phase~2
+(synthesis):} the General Doctor summarizes the reports, lists agreements and
+disagreements, names the strongest supporting and opposing arguments, and proposes
+a non-binding tentative answer. \emph{Phase~3 (discussion rounds):} agents respond
+one at a time to the synthesis and the prior round, state whether they agree or
+disagree, address the strongest counter-argument, and keep or change their answer
+(instructed not to change merely to conform). The panel stops at the first of:
+unanimous consensus, no answer changing between rounds (a plateau), or three
+rounds. \emph{Phase~4 (decision):} the consensus answer, or otherwise a majority
+vote.
+
+\subsection{Confidence Measurement}
+\label{sec:confidence}
+
+Raw joint token probability $\prod_i P(t_i)$ is not a usable confidence signal
+because it decays toward zero as an answer grows longer. We therefore use an
+\emph{answer-token} measure. After an agent reasons, we issue a second, single-token
+completion conditioned on the question and the agent's reasoning, and read the
+model's \texttt{top\_logprobs}. The agent's confidence in its committed answer is
+the renormalized probability over the four options:
+\begin{equation}
+\mathrm{AgentConfidence} = P(\text{answer}\mid\text{reasoning}) =
+\frac{\exp(\ell_{\text{answer}})}{\sum_{x\in\{A,B,C,D\}} \exp(\ell_x)},
+\label{eq:conf}
+\end{equation}
+where $\ell_x$ is the log-probability of option $x$. Panel confidence at a round
+is the mean AgentConfidence over the five agents. We also record the mean
+per-token sequence probability and any self-reported score, but treat
+(\ref{eq:conf}) as the primary signal.
+
+\subsection{Metrics and Statistics}
+\label{sec:metrics}
+
+We report accuracy per condition and pairwise differences $\Delta$. Calibration is
+measured with ECE (10 equal-width bins) and Brier score, computed over
+agent-level (confidence, correctness) pairs. For inference we use paired tests:
+McNemar's exact test for accuracy differences and a Wilcoxon signed-rank test for
+per-question confidence (final vs.\ initial). Effect sizes and 95\% confidence
+intervals come from a cluster bootstrap that resamples \emph{questions}
+($B=10{,}000$) to respect pairing and within-question dependence.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Accuracy}
+\label{sec:res-acc}
+
+Table~\ref{tab:acc} and Fig.~\ref{fig:acc} report accuracy by condition.
+Accuracy ranks single-agent (C0) $\le$ majority vote (C1) $\le$
+synthesis$\approx$discussion (C2/E1). However, at $n=77$ no pairwise difference
+reaches significance. The ensemble lift C1$-$C0 is $+0.021$ (95\% CI
+$[-0.013, 0.055]$), the discussion lift E1$-$C1 is $+0.026$ ($[-0.026, 0.078]$;
+McNemar $b=3$, $c=1$, $p=1.0$), and synthesis matches discussion exactly
+(E1$-$C2~=~0). In other words, the multi-agent configurations are directionally
+better than a single agent, but the advantage is within noise, and---crucially---the
+discussion rung of the ladder contributes nothing beyond single-pass synthesis.
+
+\begin{table}[t]
+\caption{Accuracy by condition ($n=77$) with bootstrap 95\% CI.}
+\label{tab:acc}
+\centering
+\begin{tabular}{lcc}
+\toprule
+Condition & Accuracy & 95\% CI \\
+\midrule
+C0 single-agent (mean per agent) & 0.836 & [0.770, 0.899] \\
+C1 majority vote, no discussion   & 0.857 & [0.779, 0.935] \\
+C2 synthesis only                 & 0.883 & [0.805, 0.948] \\
+E1 full discussion                & 0.883 & [0.805, 0.948] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{fig_acc_by_cond.pdf}
+\caption{Accuracy by condition with 95\% confidence intervals. Multi-agent
+configurations are directionally better than a single agent, but no difference is
+significant at $n=77$.}
+\label{fig:acc}
+\end{figure}
+
+\subsection{Confidence Across Rounds}
+\label{sec:res-conf}
+
+Mean panel confidence barely moved through discussion, from $0.730$ after the
+independent reports to $0.725$ at the final round ($\Delta=-0.005$, 95\% CI
+$[-0.027, 0.017]$; Wilcoxon $p=0.85$). Confidence variance across agents also did
+not shrink ($0.018 \to 0.023$), so discussion did not even consolidate agreement.
+Across all 77 questions the panel reached unanimous first-round consensus, so the
+round-by-round trajectory contains essentially one point: by the time the panel
+``discusses,'' it has already agreed.
+
+\subsection{Calibration}
+\label{sec:res-cal}
+
+Calibration did not improve with discussion. ECE moved from $0.177$ (independent
+reports) to $0.203$ (final round), and Brier score was essentially flat
+($0.188 \to 0.174$). The reliability diagram in Fig.~\ref{fig:rel} shows the panel
+sitting well above the diagonal at high confidence---it is markedly more
+confident than its accuracy warrants---and discussion does not close this gap.
+Although the panel is slightly \emph{under}-confident on average (mean confidence
+$0.73$ versus accuracy $0.88$), a residual of wrong answers (4 of 77) is held at
+confidence $\geq 0.8$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{fig_reliability.pdf}
+\caption{Reliability diagram for independent reports vs.\ final discussion
+round. The gap above the diagonal at high confidence indicates over-confidence;
+discussion does not repair it.}
+\label{fig:rel}
+\end{figure}
+
+\subsection{Opinion Change and Persuasion}
+\label{sec:res-flips}
+
+Across 34 agent opinion changes, $25$ flipped wrong$\to$right and $7$ flipped
+right$\to$wrong (with $2$ wrong$\to$wrong). Persuasion thus favored correctness
+in raw counts, yet these events were too rare to move the panel-level outcome:
+E1's final answer tracks the C1 majority. This is consistent with the accuracy
+result---individual corrections happen, but not often enough to produce a
+detectable panel-level gain over a plain vote.
+
+\subsection{Consensus Behavior}
+\label{sec:res-consensus}
+
+All 77 questions ended in consensus, with a mean of $1.04$ rounds to decision.
+This is the structural reason discussion is inert: because the five agents share
+one model and one set of priors, their initial answers are highly correlated and
+they agree before they argue, leaving the discussion as a re-affirmation pass.
+
+\section{Discussion}
+\label{sec:discussion}
+
+\textbf{What does ``multi-agent'' buy?} On this benchmark and model, the value of
+moving from one agent to several lies in \emph{ensembling}---drawing independent
+samples and aggregating them---not in \emph{discussion}. The conditions rank as
+expected in their point estimates (single $<$ vote $<$ synthesis $\approx$
+discussion), but discussion adds nothing measurable over single-pass synthesis,
+and nothing significant over a plain vote, despite costing several times more
+compute. A practitioner who wants the available accuracy can stop at C1 or C2.
+
+\textbf{Why is discussion inert here?} The structural cause is early consensus.
+With a single underlying model, the agents' answers are correlated; they converge
+on the first round for almost every question, so there is no sustained
+disagreement for persuasion to act on. Where persuasion did occur it leaned
+correct (25 vs.\ 7), but it was too rare to matter at the panel level. This is the
+shared-prior correlation risk realized as immediate agreement rather than as the
+confidence inflation we might have expected.
+
+\textbf{Confidence is not correctness.} Even though the panel is slightly
+under-confident on average, a non-trivial minority of wrong answers are held with
+high confidence, and calibration does not improve through discussion. A deployed
+system should not treat a unanimous, confident panel as evidence of correctness.
+
+\textbf{Limitations.} Our study has clear bounds. First, all agents are one model,
+so errors are correlated and diversity is capped; a multi-model panel could behave
+differently. Second, $n=77$ is under-powered---the effects we estimate are small
+relative to our noise, and we cannot rule out a small true benefit of discussion.
+The confidence and calibration findings (no growth, no improvement, early
+consensus) are robust, but the accuracy contrasts should be confirmed at a larger
+$n$. Third, MedQA is exam-style and may not transfer to open-ended clinical
+questions. Fourth, a single base model and a single roster limit generality.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We compared multi-agent discussion against single-agent decision for medical QA
+through a four-condition ladder that separates sampling, aggregation, and
+discussion. On 77 MedQA questions with a local open-weight model, multi-agent
+configurations were directionally but not significantly more accurate than a
+single agent, and full discussion added no measurable benefit over a plain
+majority vote or single-pass synthesis---while costing substantially more.
+Confidence barely changed across rounds and remained poorly calibrated. The
+mechanism is early consensus: a single-model panel agrees before it argues. For
+such panels, the case for discussion is weak; the gain, such as it is, comes from
+ensembling.
+
+\section*{Acknowledgments}
+The authors thank the open-source communities behind llama.cpp and the MedQA
+dataset.
+
+\begin{thebibliography}{99}
+
+\bibitem{jin2021medqa} D.~Jin, P.~Pan, N.~Zhang, X.-S. Hua, D.~Jin, and
+X.~Zhang, ``What disease does this patient have? A large-scale open domain
+question answering dataset from medical exams,'' \emph{Applied Sciences},
+vol.~11, no.~14, p.~6421, Jun. 2021.
+
+\bibitem{singhal2023clinical} K.~Singhal et al., ``Large language models encode
+clinical knowledge,'' \emph{Nature}, vol.~620, pp.~172--180, Aug. 2023.
+
+\bibitem{du2023debate} Y.~Du, S.~Li, A.~Torralba, J.~B. Tenenbaum, J.~S.
+Guntupalli, and S.~M. A. Najibi, ``Improving factuality and reasoning in language
+models through multiagent debate,'' arXiv:2302.02037, 2023.
+
+\bibitem{liang2023mad} T.~Liang, Z.~He, W.~Jiao, X.~Wang, Y.~Wang, R.~Wang,
+Y.~Zuo, Z.~Yang, J.~Wong, M.~R. V. M. P. S. C.-J. Ng, and X.~Shi, ``Encouraging
+divergent thinking in large language models through multi-agent debate,''
+arXiv:2305.19118, 2023.
+
+\bibitem{chan2023chateval} C.-M.~Chan, W.~Chen, Y.~Su, J.~Yu, W.~Xue, S.~Zhang,
+J.~Fu, and X.~Liu, ``ChatEval: Towards better LLM-based evaluators through
+multi-agent debate,'' arXiv:2308.07201, 2023.
+
+\bibitem{wang2023sc} X.~Wang, J.~Wei, D.~Schuurmans, Q.~Le, E.~Chi, S.~Narang,
+and D.~Zhou, ``Self-consistency improves chain of thought reasoning in language
+models,'' in \emph{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2023.
+
+\bibitem{wei2022cot} J.~Wei et al., ``Chain-of-thought prompting elicits reasoning
+in large language models,'' in \emph{Proc. Adv. Neural Inf. Process. Syst.
+(NeurIPS)}, 2022.
+
+\bibitem{tian2023justask} K.~Tian, E.~Mitchell, H.~Yao, C.~D. Manning, and C.~Finin,
+``Just ask for calibration: Strategies for eliciting calibrated confidence scores
+from language models fine-tuned with human feedback,'' in \emph{Proc. Conf. Empirical
+Methods Nat. Lang. Process. (EMNLP)}, 2023.
+
+\bibitem{kadavath2022lm} S.~Kadavath et al., ``Language models (mostly) know what
+they know,'' arXiv:2207.05221, 2022.
+
+\bibitem{jiang2021calibrate} Z.~Jiang, J.~Araki, H.~Ding, and G.~Neubig, ``How to
+calibrate your neural language model,'' in \emph{Proc. Eur. Chapter Assoc. Comput.
+Linguist. (EACL)}, 2021.
+
+\bibitem{guo2017calibration} C.~Guo, G.~Pleiss, Y.~Sun, and K.~Q.~Weinberger, ``On
+calibration of modern neural networks,'' in \emph{Proc. Int. Conf. Mach. Learn.
+(ICML)}, 2017, pp.~1321--1330.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_52",
+  "roster": "study",
+  "question": "A 56-year-old man with a history of hypertension presents to his physician with progressive fatigue and new onset muscle cramps. He has had no recent changes to his medication regimen, which includes hydrochlorothiazide, lisinopril, and amlodipine. His temperature is 98.0°F (36.7°C), blood pressure is 174/111 mmHg, pulse is 70/min, respirations are 12/min, and oxygen saturation is 98% on room air. The patient's cardiopulmonary and abdominal exams are unremarkable. Laboratory values are ordered as seen below.\n\nSerum:\nNa+: 138 mEq/L\nCl-: 100 mEq/L\nK+: 3.3 mEq/L\nHCO3-: 33 mEq/L\nBUN: 20 mg/dL\nGlucose: 129 mg/dL\n\nWhat is the most likely underlying etiology of this patient's hypertension?",
+  "options": {
+    "A": "Aldosterone excess",
+    "B": "Catecholamine-secreting mass",
+    "C": "Cortisol excess",
+    "D": "Impaired kidney perfusion"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.8006306304527573,
+        "seq_confidence": 0.5688071496654794,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.8715180672868511,
+        "seq_confidence": 0.5947028618046113,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.8461233480002289,
+        "seq_confidence": 0.6207852236459389,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.8451603990650806,
+        "seq_confidence": 0.6145060886689911,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.8433664844949362,
+        "seq_confidence": 0.6003719755725565,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8413597858599708,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.8413597858599708
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.8511309234742196,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.8150649044943509,
+              "seq_confidence": 0.6087176504795624,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the proposed answer A (aldosterone excess). The patient has resistant hypertension despite three antihypertensives, plus a thiazide that aggravates potassium loss. His labs show hypokalemia (K⁺ = 3.3 mEq/L) and a high bicarbonate (HCO₃⁻ = 33 mEq/L"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.8839811766449391,
+              "seq_confidence": 0.570026548115989,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s consensus that the most likely cause of this patient’s hypertension is **aldosterone excess** (primary hyperaldosteronism). The key clues are the resistant hypertension in the setting of a thiazide diuretic (which promotes potassium lo"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.7278520711382817,
+              "seq_confidence": 0.6550525084293801,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that aldosterone excess is the most likely etiology. The patient’s resistant hypertension despite a thiazide, ACE inhibitor, and calcium‑channel blocker, combined with hypokalemia (K⁺ 3.3 mEq/L) and a high bicarbonate (H"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.7969012235689308,
+              "seq_confidence": 0.6374750924012667,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the panel’s conclusion that this patient’s resistant hypertension is most likely due to aldosterone excess (primary hyperaldosteronism). The key points are: 1. **Resistant hypertension** despite a thiazide, ACE inhibitor, and calcium‑channel block"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.7845412759985921,
+              "seq_confidence": 0.6082030775642833,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the panel’s conclusion that the most likely underlying etiology is aldosterone excess (primary hyperaldosteronism). The patient’s resistant hypertension despite a thiazide, ACE‑inhibitor, and CCB, combined with hypokalemia (K⁺ 3.3 mEq/L) and a hig"
+            }
+          ],
+          "round_confidence": 4.008340651845094,
+          "mean_confidence": 0.8016681303690187,
+          "var_confidence": 0.0025439548571218385,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five specialists independently concluded that the patient’s refractory hypertension is most likely due to **aldosterone excess (primary hyperaldosteronism)**. Their reasoning converges on three key facts:  \n1. **Uncontrolled blood pressure** despite a thiazide, ACE inhibitor, and calcium‑channel blocker, a classic setting for resistant hypertension.  \n2. **Biochemical profile** of **hypokalemia (K⁺ = 3.3 mEq/L)** and **contraction metabolic alkalosis (HCO₃⁻ = 33 mEq/L)**, a hallmark of aldosterone‑mediated sodium reabsorption with concomitant potassium and hydrogen ion loss.  \n3. **Absence of clinical clues** for the other listed etiologies—no episodic hypertension, tachycardia, diaphoresis (pheochromocytoma); no Cushing‑syndrome features (central obesity, striae); no evidence of renal hypoperfusion (normal BUN/Cr, ACE inhibitor therapy would blunt renin‑driven secondary hyperaldosteronism).\n\n**Agree:** All panelists agree on the diagnosis of primary hyperaldosteronism and reject the other options based on the laboratory pattern and clinical context.  \n**Disagree:** None.\n\n**Strongest supporting argument:** The combination of hypokalemia and metabolic alkalosis in a patient with resistant hypertension is pathognomonic for aldosterone excess, especially when a thiazide diuretic (which exacerbates potassium loss) is part of the regimen.\n\n**Strongest opposing argument:** The possibility of secondary hyperaldosteronism from renal artery stenosis or other impaired kidney perfusion could theoretically produce similar labs, but the patient lacks renal dysfunction (normal BUN, ACE inhibitor use, no bruit), making this less likely.\n\n**Tentative group answer:** A – Aldosterone excess.  \n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8016681303690187,
+        "correct": true
+      }
+    }
+  }
+}

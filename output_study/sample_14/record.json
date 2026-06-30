@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_14",
+  "roster": "study",
+  "question": "A 47-year-old executive schedules an appointment his physician for a routine medical check-up. He currently has no complaints and claims to be “as fit as a fiddle.” The physical examination findings are unremarkable, except for a mid-systolic murmur heard in the 2nd left intercostal space that radiates to the carotids on auscultation. The physician instructs the patient to stand from a supine position with the stethoscope still placed on his chest. Which of the following changes would occur with this maneuver?",
+  "options": {
+    "A": "An increase in right atrial pressure",
+    "B": "An increase in pulmonary capillary wedge pressure",
+    "C": "A reduction in the slope of the pacemaker potential",
+    "D": "A reduction in diastolic filling time"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.43796895620548854,
+        "seq_confidence": 0.589244530383857,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.6000153706430437,
+        "seq_confidence": 0.6071169763671291,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.5878180588885337,
+        "seq_confidence": 0.6103335647764779,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.46431673589246764,
+        "seq_confidence": 0.5584363593690963,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.6212452044141776,
+        "seq_confidence": 0.5982985665580159,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.5422728652087423,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.5422728652087423
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.5081427774107937,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.3144934545740855,
+              "seq_confidence": 0.5392430500490186,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the consensus that the correct answer is **D**. Standing from supine causes venous pooling → ↓ preload → baroreceptor‑mediated sympathetic surge. The surge increases heart rate, which shortens the duration of diastole and therefore reduces diastol"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.552228972864191,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree that the correct answer is **D**. In a patient with aortic stenosis, standing from supine causes gravity‑induced venous pooling and a rapid drop in preload. The baroreceptor reflex compensates by increasing sympathetic tone, which elevates heart rate. "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.6732833113279064,
+              "seq_confidence": 0.5768151233037366,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer of **D**. In aortic stenosis, standing from supine abruptly reduces venous return, lowering preload. The baroreceptor reflex compensates by increasing sympathetic outflow, which raises heart rate. A higher heart rate shorten"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.5348619923801223,
+              "seq_confidence": 0.5979474736201383,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the consensus answer. Standing abruptly from supine causes venous pooling, ↓ preload, and triggers a baroreceptor‐mediated sympathetic surge. Sympathetic activity raises heart rate, which shortens diastole and thus reduces diastolic filling time. "
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.6245374241774628,
+              "seq_confidence": 0.5985809839844084,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the correct answer is **D**. Standing abruptly from supine induces gravity‑driven venous pooling, which lowers venous return and preload. The baroreceptor reflex compensates by increasing sympathetic tone, raising heart rate"
+            }
+          ],
+          "round_confidence": 3.147040001218146,
+          "mean_confidence": 0.6294080002436292,
+          "var_confidence": 0.04945927951654275,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis:**  \nAll five specialists independently concluded that the maneuver of standing from supine in a patient with a mid‑systolic aortic‑stenosis murmur most directly produces a **reduction in diastolic filling time** (Option D). Their reasoning converges on the same hemodynamic chain: gravity‑induced venous pooling → ↓ venous return (preload) → baroreceptor‑mediated sympathetic surge → ↑ heart rate → shortened diastole → less filling time.  \n\n- **Agreement:** Every report agreed that the maneuver lowers preload, triggers sympathetic activation, and shortens diastole; they all dismissed the other options as physiologically inconsistent (RA pressure or pulmonary wedge pressure would fall, not rise; pacemaker potential slope would not decrease).  \n- **Disagreement:** None. The only minor variance was in wording; all recognized the same causal sequence.  \n\n**Strongest Supporting Argument:**  \nThe most compelling point is the well‑established baroreflex response to sudden orthostatic change: a rapid rise in heart rate that inevitably truncates diastole, directly explaining the observed effect on diastolic filling time.  \n\n**Strongest Opposing Argument (absent in consensus):**  \nGiven the unanimity, there is no robust opposing argument among the specialists. Potential counterpoints—such as questioning whether aortic stenosis might alter the reflex—are not supported by the evidence or the clinical scenario presented.  \n\n**Tentative Group Answer:**  \nBased on the consensus and the strongest physiologic rationale, the group endorses **Option D**.  \n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6294080002436292,
+        "correct": true
+      }
+    }
+  }
+}

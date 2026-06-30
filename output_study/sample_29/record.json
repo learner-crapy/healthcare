@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_29",
+  "roster": "study",
+  "question": "A 4-year-old previously healthy boy presents with 4 days of intermittent vomiting and 5-6 daily loose stools. His mother noted bloody stools and decreased oral intake of food and water over the last 24 hours. He is normally in daycare; however, he has been home for the past 3 days. On physical exam his temperature is 102.2°F (39°C), blood pressure is 140/90 mmHg, pulse is 120/min, respirations are 22/min and O2 saturation is 99% on room air. He has dry mucous membranes. On abdominal exam you note diffuse tenderness to palpation without rebound or guarding. There are no masses, hepatosplenomegaly, and bowel sounds are hyperactive. Ultrasound of the right lower quadrant is negative for appendicitis. Stool is guaiac positive. He receives 15mg/kg acetaminophen and fluids are started. The next day, he complains of lower extremity weakness and tingling. On repeat exam, lower extremity strength is 3/5 with diminished patellar deep tendon reflexes. Which of the following lab findings would most likely be seen in this patient?",
+  "options": {
+    "A": "Gram stain positive CSF",
+    "B": "Peripheral eosinophilia",
+    "C": "Xanthochromia on cerebrospinal fluid analysis",
+    "D": "Increased cerebrospinal fluid protein with normal cell count"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.4593968039257618,
+        "seq_confidence": 0.6486184097568912,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.5836007667967115,
+        "seq_confidence": 0.667879387843712,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.479841575725437,
+        "seq_confidence": 0.6861364765885625,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.5022892602132655,
+        "seq_confidence": 0.6571125008441151,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.5205664125438213,
+        "seq_confidence": 0.6465958861262415,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.5091389638409994,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.5091389638409994
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.00001433717461567206,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.45037009375632153,
+              "seq_confidence": 0.6180785372965585,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s choice of **D**. The clinical picture—acute bloody diarrheal illness followed by ascending, areflexic weakness—fits classic Guillain‑Barré syndrome (often triggered by Campylobacter jejuni). In GBS, lumbar puncture reveals albuminocyto"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.25,
+              "seq_confidence": 0.6300141440908036,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the panel’s selection of option **D**. The child’s recent bloody diarrheal illness (often Campylobacter jejuni) followed by rapid, ascending, areflexic lower‑extremity weakness is classic for Guillain‑Barré syndrome (GBS). GBS is characterized by "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.45975042645958003,
+              "seq_confidence": 0.6380828227372977,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s choice of **D**. The history of bloody diarrheal illness followed by rapid, ascending, areflexic lower‑extremity weakness is classic for Guillain‑Barré syndrome (often post‑Campylobacter jejuni). In GBS, lumbar puncture shows album"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.5084140209998761,
+              "seq_confidence": 0.6446208488441146,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s choice of **D**. The child’s recent bloody diarrheal illness (commonly Campylobacter jejuni) followed by rapid, ascending, areflexic weakness is classic for Guillain‑Barré syndrome, which is characterized by albuminocytologic dissociat"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.6990405968820588,
+              "seq_confidence": 0.6471421779187028,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s choice of option D. The child’s recent bloody diarrheal illness—commonly caused by Campylobacter jejuni—followed by rapid, ascending, areflexic weakness is classic for Guillain‑Barré syndrome (GBS). GBS is characterized by albumino"
+            }
+          ],
+          "round_confidence": 2.3675751380978367,
+          "mean_confidence": 0.4735150276195673,
+          "var_confidence": 0.02055276838210663,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\nAll five specialists independently identified the clinical picture as an acute inflammatory demyelinating polyneuropathy consistent with Guillain‑Barré syndrome (GBS).  \n- **Common reasoning**: Recent bloody diarrhea (often Campylobacter jejuni), fever, and subsequent flaccid, ascending weakness with hyporeflexia are classic antecedent and early manifestations of GBS.  \n- **CSF expectation**: GBS is characterized by albuminocytologic dissociation—markedly elevated protein with a normal (or minimally elevated) white‑cell count. None of the other options fit the history or neurological findings: Gram‑positive CSF suggests meningitis; eosinophilia points to a parasitic or allergic process; xanthochromia indicates subarachnoid hemorrhage.  \n\n**Agreement / Disagreement**  \n- **Agree**: All panelists concur on the diagnosis of GBS and the expected CSF profile (option D).  \n- **Disagree**: No disagreement; every report supports the same conclusion.\n\n**Strongest Supporting Argument**  \nThe temporal relationship between a severe gastrointestinal infection and the onset of ascending, areflexic weakness is the most compelling evidence for GBS, which directly predicts albuminocytologic dissociation on lumbar puncture.\n\n**Strongest Opposing Argument**  \nWhile bacterial meningitis can cause fever and neurological symptoms, it would present with a positive Gram stain and pleocytosis, not with the normal cell count seen in GBS; thus, the alternative explanations are less consistent with the clinical data.\n\n**TENTATIVE Group Answer**  \nThe most likely laboratory finding in this patient is **increased cerebrospinal fluid protein with a normal cell count**.\n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.4735150276195673,
+        "correct": true
+      }
+    }
+  }
+}

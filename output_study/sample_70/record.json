@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_70",
+  "roster": "study",
+  "question": "A 65-year-old man with a history of hypertension, obesity, and alcoholic cirrhosis is seen in clinic for follow-up. He feels well and currently drinks 5 glasses of wine each night. Medications include atenolol and lisinopril. On physical exam, temperature is 98.1 deg F (36.7 deg C), blood pressure is 151/82 mmHg, pulse is 71/min, and respirations are 14/min. He has spider angiomata on his chest; no asterixis, jaundice, ascites, or peripheral edema is noted. Screening ultrasound reveals a new liver nodule, and follow up CT demonstrates a 2 cm right hepatic lobe lesion with enhancement in the arterial phase. No hypodense attenuation is seen on the venous or delayed phase. What is the next step in management?",
+  "options": {
+    "A": "Proceed with liver biopsy",
+    "B": "Refer for surgical resection",
+    "C": "Refer for radiofrequency ablation",
+    "D": "Observe and get follow-up imaging in 3 months"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.8138031586070529,
+        "seq_confidence": 0.5556074590946941,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.9089723457157798,
+        "seq_confidence": 0.5718718732663526,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.924764410606479,
+        "seq_confidence": 0.5489136181238704,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.2873795283162689,
+        "seq_confidence": 0.5630677466570424,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.8352610393160592,
+        "seq_confidence": 0.5691844985158157,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.7540360965123281,
+    "C0_mean_correct": 0.8,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.7540360965123281
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.5203523281265983,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.631307346051732,
+              "seq_confidence": 0.5528607294845621,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the proposed answer A. In cirrhotic livers, the AASLD and EASL guidelines state that a lesion >1 cm that shows arterial phase hyperenhancement but **lacks the classic wash‑out in the portal/late phases is indeterminate** for hepatocellular car"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.7474395753871445,
+              "seq_confidence": 0.6270915520766851,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the proposed answer A. In cirrhotic livers, a lesion >1 cm that demonstrates arterial‑phase hyperenhancement but lacks the characteristic wash‑out on portal/late phases is considered indeterminate for hepatocellular carcinoma (HCC). Current he"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.8301377452129917,
+              "seq_confidence": 0.6106605283438591,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I AGREE with the leading answer (A). In cirrhosis, the AASLD/EASL guidelines state that a lesion >1 cm with arterial phase hyper‑enhancement but no portal/late‑phase washout is indeterminate for hepatocellular carcinoma; tissue diagnosis is recommended before "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.8315200437912988,
+              "seq_confidence": 0.6310319964974385,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "D",
+              "correct": true,
+              "reason": "I DISAGREE with the current leading answer (D). In cirrhosis, any focal hepatic lesion >1 cm that lacks the classic arterial hyper‑enhancement plus portal/late‑phase wash‑out is considered indeterminate for hepatocellular carcinoma (HCC). Current AASLD/EASL gu"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.7234828892221808,
+              "seq_confidence": 0.6036023659459517,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the proposed answer A. In cirrhotic livers, a focal lesion >1 cm that shows arterial‑phase hyperenhancement but lacks the classic washout on portal‑venous or delayed phases is considered “indeterminate” for hepatocellular carcinoma (HCC). The "
+            }
+          ],
+          "round_confidence": 3.763887599665348,
+          "mean_confidence": 0.7527775199330696,
+          "var_confidence": 0.005565332340429841,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis**\n\nAll five specialists agree that the patient has cirrhosis and that a new 2‑cm hepatic nodule with arterial‑phase hyperenhancement **without** venous or delayed‑phase washout is *indeterminate* for hepatocellular carcinoma (HCC).  \n- **Agreement:**  \n  - The lesion does not meet the full non‑invasive imaging criteria for HCC (arterial hyperenhancement + washout).  \n  - The size (>1 cm) and the patient’s cirrhotic background warrant a definitive diagnosis before any definitive therapy.  \n- **Disagreement:**  \n  - The emergency physician argues that absence of washout makes HCC unlikely and that observation with repeat imaging in 3 months is adequate.  \n  - All other specialists contend that a 2‑cm indeterminate lesion in cirrhosis should be biopsied to rule out HCC, as guidelines recommend tissue diagnosis for lesions >1 cm that do not meet imaging criteria.\n\n**Strongest Supporting Argument for Biopsy (A)**  \nGuidelines from hepatology societies (AASLD, EASL) state that in cirrhosis, lesions >1 cm that lack the classic washout pattern are indeterminate and should undergo percutaneous biopsy for histologic confirmation before any surgical or ablative intervention.\n\n**Strongest Opposing Argument (Observation)**  \nObservation is generally reserved for lesions <1 cm or those with classic benign imaging features (e.g., hemangioma). A 2‑cm lesion with arterial hyperenhancement but no washout falls outside these benign criteria; therefore observation alone risks missing early HCC.\n\n**Tentative Group Answer**  \nGiven the consensus among four specialists and guideline recommendations, the most appropriate next step is to obtain a liver biopsy to establish a definitive diagnosis before considering resection, ablation, or surveillance.\n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.7527775199330696,
+        "correct": true
+      }
+    }
+  }
+}

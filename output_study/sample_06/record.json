@@ -1,0 +1,212 @@
+{
+  "sample_id": "sample_06",
+  "roster": "study",
+  "question": "A 39-year-old man presents to the emergency department because of progressively worsening chest pain and nausea that started at a local bar 30 minutes prior. The pain radiates to the epigastric area. He has a 5-year history of untreated hypertension. He has smoked 1 pack of cigarettes daily for the past 5 years and started abusing cocaine 2 weeks before his emergency room visit. The patient is diaphoretic and in marked distress. What should be the first step in management?",
+  "options": {
+    "A": "Diltiazem",
+    "B": "Labetalol",
+    "C": "Propranolol",
+    "D": "Reassurance and continuous monitoring"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.6464341760166151,
+        "seq_confidence": 0.5451840874934821,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.8449497725247069,
+        "seq_confidence": 0.5916570576551672,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.8646332267640591,
+        "seq_confidence": 0.5779405509503552,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.8590408839164533,
+        "seq_confidence": 0.5586850310062323,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.7430229596415097,
+        "seq_confidence": 0.552783056646438,
+        "verbalized_confidence": null,
+        "correct": false
+      }
+    ],
+    "C0_mean_confidence": 0.7916162037726688,
+    "C0_mean_correct": 0,
+    "C1_majority": {
+      "answer": "A",
+      "correct": false,
+      "mean_confidence": 0.7916162037726688
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": false,
+      "answer_confidence": 0.6767978817053508,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.520927068304206,
+              "seq_confidence": 0.5414752967759653,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the proposed answer (A). In an acute cocaine‑associated chest pain, the pathophysiology is primarily catecholamine‑mediated coronary vasospasm. A calcium‑channel blocker such as diltiazem rapidly relaxes coronary smooth muscle, lowers heart ra"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.855581130301474,
+              "seq_confidence": 0.5778801782454241,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the first step in an acute cocaine‑induced chest pain should be a calcium‑channel blocker—specifically diltiazem. Cocaine triggers a surge of catecholamines that provoke coronary vasospasm; the goal is to relieve that spasm "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.7457192792474748,
+              "seq_confidence": 0.5749328946057222,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "The chest pain is most consistent with cocaine‑induced coronary vasospasm, a sympathetic‑mediated process. **Localization** – the sympathetic nerve terminals in the coronary artery walls are “lesioned” by excess catecholamines released after cocaine blocks nor"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585691,
+              "seq_confidence": 0.5279063366471859,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **disagree** with the leading answer (A). The consensus in acute cocaine‑induced chest pain is to avoid β‑blockade alone, but mixed α/β agents such as labetalol are also not recommended as the initial therapy because they provide only partial α‑blockade and "
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.6468680859391294,
+              "seq_confidence": 0.5090538202258422,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that diltiazem is the most appropriate first step. The clinical picture is classic for cocaine‑induced coronary vasospasm driven by catecholamine surge. Calcium‑channel blockers directly relax coronary smooth muscle, lower heart rate, and reduce my"
+            }
+          ],
+          "round_confidence": 3.768959382550853,
+          "mean_confidence": 0.7537918765101705,
+          "var_confidence": 0.027327267133347155,
+          "answer_distribution": {
+            "A": 4,
+            "B": 1,
+            "C": 0,
+            "D": 0
+          }
+        },
+        {
+          "round": 2,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.9998638187585691,
+              "seq_confidence": 0.5772800141106436,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the first step is **A. Diltiazem**. Diltiazem is a calcium‑channel blocker that rapidly relaxes coronary smooth muscle and reduces heart rate, directly counteracting cocaine‑induced catecholamine‑mediated vasospasm. Cocaine raises norepinephri"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.7465792864068062,
+              "seq_confidence": 0.5740147319276714,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the first step should be **A. Diltiazem**. Cocaine precipitates a catecholamine surge that causes coronary vasospasm and tachycardia; a calcium‑channel blocker rapidly relaxes coronary smooth muscle, lowers heart rate, and blunts the sympathet"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.7510808540784907,
+              "seq_confidence": 0.6090211013285151,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer (A: diltiazem). Cocaine blocks norepinephrine reuptake, producing a catecholamine surge that triggers coronary vasospasm and tachycardia. A calcium‑channel blocker like diltiazem rapidly relaxes coronary smooth muscle and lo"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.668857615958107,
+              "seq_confidence": 0.5270618381814408,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "B",
+              "reason": "I **agree** with the leading answer (A: diltiazem). Cocaine blocks norepinephrine reuptake, causing a surge of catecholamines that precipitate coronary vasospasm and tachycardia. The most immediate reversible cause is that spasm; it must be relieved before any"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.7714413680352169,
+              "seq_confidence": 0.6168618829898946,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer (A). Cocaine blocks norepinephrine reuptake, producing a surge of catecholamines that triggers intense coronary vasospasm and tachycardia. The most rapid reversal of that vasospasm is achieved with a calcium‑channel blocker "
+            }
+          ],
+          "round_confidence": 3.9378229432371894,
+          "mean_confidence": 0.7875645886474378,
+          "var_confidence": 0.012486624920321656,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five reports (GP, Cardiologist, Neurologist, Evidence‑Based‑Medicine specialist) identify the presentation as cocaine‑induced coronary vasospasm/acute coronary syndrome. They converge on two key points:  \n\n1. **Avoid β‑blockade alone** (propranolol or labetalol) because β‑blockade removes β‑mediated vasodilation while leaving potent α‑adrenergic stimulation from cocaine unopposed, potentially worsening vasospasm and hypertension.  \n2. **Use a vasodilator that does not rely on β‑adrenergic pathways.** Calcium‑channel blockers (diltiazem or verapamil) directly relax coronary smooth muscle and reduce heart rate without provoking α‑effects, making them the first‑line pharmacologic choice.  \n\nThe sole dissenting report (Emergency Physician) argues that labetalol, by blocking both α and β receptors, is the safest first‑step agent. This argument hinges on the premise that combined α/β blockade will mitigate the catecholamine surge without leaving α‑effects unopposed. However, the consensus view is that even α‑blocking β‑blockers may not fully counteract the intense α‑adrenergic stimulation seen with recent cocaine use, and most guidelines still advise against their use in acute cocaine toxicity.  \n\n**Agreements:**  \n- All agree on the diagnosis (cocaine‑induced vasospasm/ACS).  \n- All agree that propranolol is contraindicated.  \n- All agree that reassurance alone is insufficient.  \n\n**Disagreements:**  \n- Whether labetalol is an acceptable first‑line agent (Emergency Physician) versus contraindicated (others).  \n\n**Strongest Supporting Argument for A:**  \nCalcium‑channel blockers relieve coronary vasospasm directly and lower heart rate without risking unopposed α‑adrenergic stimulation—exactly the danger posed by cocaine’s catecholamine surge.  \n\n**Strongest Opposing Argument for A:**  \nLabetalol provides both α‑ and β‑blockade, potentially attenuating the catecholamine surge from cocaine while avoiding the risk of unopposed α‑effects that pure β‑blockers carry.  \n\n**Tentative Group Answer (non‑binding):**  \nGiven the preponderance of evidence and guideline recommendations, the most prudent first step is to administer a calcium‑channel blocker, specifically diltiazem.  \n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 2,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.7875645886474378,
+        "correct": false
+      }
+    }
+  }
+}

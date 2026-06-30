@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_16",
+  "roster": "study",
+  "question": "A 59-year-old overweight woman presents to the urgent care clinic with the complaint of severe abdominal pain for the past 2 hours. She also complains of a dull pain in her back with nausea and vomiting several times. Her pain has no relation with food. Her past medical history is significant for recurrent abdominal pain due to cholelithiasis. Her father died at the age of 60 with some form of abdominal cancer. Her temperature is 37°C (98.6°F), respirations are 15/min, pulse is 67/min, and blood pressure is 122/98 mm Hg. Physical exam is unremarkable. However, a CT scan of the abdomen shows a calcified mass near her gallbladder. Which of the following diagnoses should be excluded first in this patient?",
+  "options": {
+    "A": "Acute cholecystitis",
+    "B": "Gallbladder cancer",
+    "C": "Choledocholithiasis",
+    "D": "Pancreatitis"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.8749776881733997,
+        "seq_confidence": 0.5950639807767927,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.962684207140805,
+        "seq_confidence": 0.5700327266771462,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.4428224581713757,
+        "seq_confidence": 0.6089178842401101,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.4041170936957449,
+        "seq_confidence": 0.5274056817134084,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.6492303509917086,
+        "seq_confidence": 0.6233772374521714,
+        "verbalized_confidence": null,
+        "correct": false
+      }
+    ],
+    "C0_mean_confidence": 0.6667663596346067,
+    "C0_mean_correct": 0.4,
+    "C1_majority": {
+      "answer": "D",
+      "correct": false,
+      "mean_confidence": 0.6667663596346067
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": false,
+      "answer_confidence": 0.6853609525224705,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.7842190942785059,
+              "seq_confidence": 0.5564434914485713,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "B",
+              "reason": "I DISAGREE with the suggestion that gallbladder cancer (B) should be the first diagnosis to exclude. The clinical picture—severe epigastric pain radiating to the back, nausea/vomiting, obesity, and age over 50—fits the classic triad of acute pancreatitis more "
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.9127793467732953,
+              "seq_confidence": 0.5224040025536019,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "B",
+              "reason": "This question is outside the realm of cardiology; for definitive evaluation I’d recommend a gastroenterologist or emergency‑medicine specialist. I **agree** that the priority is to rule out acute pancreatitis (option D). The classic triad—epigastric pain radia"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.7461413589649323,
+              "seq_confidence": 0.5394504912460681,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the first diagnosis to exclude is acute pancreatitis (D). The patient’s severe epigastric pain radiating to the back, coupled with nausea, vomiting, obesity, and age >50, constitutes the classic triad of acute pancreatitis—a potentially life‑t"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.5445569802839373,
+              "seq_confidence": 0.5371935353454179,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the panel’s selection of **Pancreatitis (D)**. The classic triad—epigastric pain radiating to the back, nausea/vomiting, obesity/age—points to an acute, potentially lethal process that must be ruled out immediately (e.g., serum lipase and supporti"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.43112684027668563,
+              "seq_confidence": 0.5541238611162669,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current leading answer (D). The patient’s classic triad—epigastric pain radiating to the back, nausea/vomiting, and obesity/age risk factors—most strongly suggests acute pancreatitis, a potentially life‑threatening condition that requires imme"
+            }
+          ],
+          "round_confidence": 3.418823620577356,
+          "mean_confidence": 0.6837647241154712,
+          "var_confidence": 0.02992686374886125,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "Synthesis:  \n- **Agreement**: Five specialists agree that the patient’s presentation is atypical for simple gallbladder inflammation (no fever, RUQ tenderness, leukocytosis) and that a calcified gallbladder wall is a known premalignant lesion. They also agree that the CT finding alone does not prove malignancy.  \n- **Disagreement**: Two specialists (GP and Cardiologist) prioritize ruling out gallbladder cancer first because of the porcelain gallbladder finding, whereas the other three (Neurologist, Emergency Physician, Evidence‑Based‑Medicine Specialist) prioritize excluding acute pancreatitis, citing the classic epigastric pain radiating to the back, vomiting, obesity, age, and the potential for rapid systemic deterioration.  \n\n**Strongest supporting argument for the leading answer (pancreatitis)**:  \nThe classic clinical triad—epigastric pain radiating to the back, vomiting, and obesity/age risk factors—coupled with the absence of fever or localized peritoneal signs, points to acute pancreatitis as a life‑threatening condition that must be excluded immediately (e.g., by serum lipase and supportive imaging).\n\n**Strongest opposing argument against the leading answer (pancreatitis)**:  \nThe CT shows a calcified mass adjacent to the gallbladder, which is pathognomonic for a porcelain gallbladder, a lesion with high malignant potential; missing an early gallbladder carcinoma could have significant long‑term consequences.\n\n**Tentative group answer**: The most urgent diagnosis to rule out first is acute pancreatitis, because it is the most likely life‑threatening cause of the patient’s current symptoms and requires immediate management.  \n\nFinal Answer: D"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6837647241154712,
+        "correct": false
+      }
+    }
+  }
+}

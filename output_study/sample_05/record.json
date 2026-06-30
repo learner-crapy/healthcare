@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_05",
+  "roster": "study",
+  "question": "A 35-year-old man comes to the physician because of itchy, watery eyes for the past week. He has also been sneezing multiple times a day during this period. He had a similar episode 1 year ago around springtime. He has iron deficiency anemia and ankylosing spondylitis. Current medications include ferrous sulfate, artificial tear drops, and indomethacin. He works as an elementary school teacher. His vital signs are within normal limits. Visual acuity is 20/20 without correction. Physical examination shows bilateral conjunctival injection with watery discharge. The pupils are 3 mm, equal, and reactive to light. Examination of the anterior chamber of the eye is unremarkable. Which of the following is the most appropriate treatment?",
+  "options": {
+    "A": "Erythromycin ointment",
+    "B": "Ketotifen eye drops",
+    "C": "Warm compresses",
+    "D": "Fluorometholone eye drops"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.9155590768707447,
+        "seq_confidence": 0.6505421053343843,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.8454331755742724,
+        "seq_confidence": 0.6659452294297676,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.924840497658827,
+        "seq_confidence": 0.6323682133328798,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.8316219886499239,
+        "seq_confidence": 0.6390981592448572,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.9373649355910781,
+        "seq_confidence": 0.6619903794376304,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8909639348689693,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.8909639348689693
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.9646635100816194,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.8582457549867419,
+              "seq_confidence": 0.6523039674043102,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s choice of **B. Ketotifen eye drops**. The patient’s presentation—bilateral itchy, watery conjunctivitis with clear discharge, a seasonal history, and no corneal involvement—fits uncomplicated seasonal allergic (vasomotor) conjunctiviti"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.9146284541910163,
+              "seq_confidence": 0.6248162773229999,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the panel’s recommendation of **ketotifen eye drops (B)**. The patient’s presentation—bilateral itchy, watery conjunctiva with clear discharge, seasonal recurrence, and no corneal involvement or signs of infection—fits uncomplicated seasonal aller"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9604382593995775,
+              "seq_confidence": 0.6195949729568058,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s recommendation of ketotifen eye drops (B). The presentation is classic for uncomplicated seasonal allergic (vasomotor) conjunctivitis: bilateral itching, watery discharge, clear conjunctival injection, and a clear seasonal history,"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585688,
+              "seq_confidence": 0.6093207624206036,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s recommendation of **B. Ketotifen eye drops**. The patient has classic uncomplicated seasonal allergic conjunctivitis—bilateral itching, watery discharge, clear conjunctival injection, and no corneal involvement or signs of infection. K"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.7889525760080339,
+              "seq_confidence": 0.6409144896325953,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s choice of **B. Ketotifen eye drops**. The patient’s picture is classic uncomplicated seasonal allergic (vasomotor) conjunctivitis: bilateral itching, clear watery discharge, conjunctival hyperemia, and a clear seasonal history, wit"
+            }
+          ],
+          "round_confidence": 4.522128863343939,
+          "mean_confidence": 0.9044257726687878,
+          "var_confidence": 0.005563313440322656,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "**Synthesis**\n\nAll five specialists (General Practitioner, Cardiologist, Neurologist, Emergency Physician, Evidence‑Based‑Medicine Specialist) independently concluded **B – Ketotifen eye drops** as the most appropriate treatment for this patient’s presentation.\n\n**Agreement**\n\n- **Diagnosis**: All agree the patient has uncomplicated seasonal allergic (vasomotor) conjunctivitis, based on itchy, watery, bilateral conjunctival injection with a clear discharge and a history of seasonal recurrence.\n- **First‑line therapy**: All recommend a topical antihistamine‑mast‑cell stabilizer, specifically ketotifen, as the initial treatment for mild, uncomplicated allergic conjunctivitis.\n- **Exclusion of other options**: Each specialist ruled out erythromycin ointment (bacterial infection), warm compresses (blepharitis/ dry eye), and topical steroids (fluorometholone) for this mild case, citing lack of corneal involvement and the risks associated with steroids.\n\n**Disagreement**\n\n- None. The panel is unanimous; no specialist presented a conflicting opinion or alternative treatment.\n\n**Strongest Supporting Argument**\n\n- Ketotifen combines antihistamine action with mast‑cell stabilization, directly targeting the IgE‑mediated histamine release that drives itching, tearing, and conjunctival hyperemia. Numerous studies and clinical guidelines endorse it as first‑line therapy for seasonal allergic conjunctivitis, with a favorable safety profile for short‑term use.\n\n**Strongest Opposing Argument (if any)**\n\n- While topical steroids can control severe or refractory inflammation, their use in uncomplicated allergic conjunctivitis is unnecessary and carries risks (elevated intra‑ocular pressure, cataract). This argument does not apply to the patient’s mild presentation but could be cited if the disease were more severe.\n\n**Tentative Group Answer**\n\n- **B – Ketotifen eye drops** is the most appropriate, evidence‑based initial therapy for this patient’s seasonal allergic conjunctivitis.\n\n**Final Answer: B**"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9044257726687878,
+        "correct": true
+      }
+    }
+  }
+}

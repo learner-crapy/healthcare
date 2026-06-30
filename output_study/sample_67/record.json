@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_67",
+  "roster": "study",
+  "question": "A 4-year-old boy is brought to the emergency department because of severe abdominal pain and bilious vomiting for 6 hours. He has not had bowel movements in the past 24 hours. He appears ill. His temperature is 37.8°C (100°F) and pulse is 122/min. Examination shows a distended abdomen. There is tenderness to palpation in the lower abdomen; guarding and rebound tenderness are present. Bowel sounds are decreased. An x-ray of the abdomen shows dilated loops of bowel. He has been accompanied by his 14-year-old brother. The surgeon recommends an emergency laparotomy. The parents are away visiting friends and cannot be reached. Which of the following is the most appropriate next best step in management?",
+  "options": {
+    "A": "Get consent from the patient's brother",
+    "B": "Get consent from the patient",
+    "C": "Perform emergency laparotomy",
+    "D": "Delay surgery until parental consent"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.612398817041062,
+        "seq_confidence": 0.5380005397181433,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.9066536930943033,
+        "seq_confidence": 0.5702458411252039,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.7210202835694294,
+        "seq_confidence": 0.5377627061009674,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.5214775863124647,
+        "seq_confidence": 0.5606165756276565,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.8790651732786832,
+        "seq_confidence": 0.5497861017729405,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.7281231106591886,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "C",
+      "correct": true,
+      "mean_confidence": 0.7281231106591886
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": true,
+      "answer_confidence": 0.6198606769250926,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.6030510625522465,
+              "seq_confidence": 0.47273611353037814,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the leading answer (C). In an acute surgical abdomen with signs of peritonitis, the child faces imminent bowel necrosis or perforation; delaying operative management would likely result in sepsis or death. The child is 4 years old and legally "
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.5167676141615973,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the leading answer (C). The 4‑year‑old presents with a classic surgical abdomen (peritonitis, possible bowel ischemia) where delaying definitive care would likely result in sepsis or death. A minor cannot legally consent, and the parents are u"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.8486700903787232,
+              "seq_confidence": 0.5920119556115351,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the consensus answer (C). The child has a classic surgical abdomen with peritonitis, implying imminent bowel necrosis or perforation; delaying surgery would likely cause sepsis or death. A 4‑year‑old lacks legal capacity to consent, and the pa"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.545899262862008,
+              "seq_confidence": 0.5565161788384154,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the consensus answer (C). The child has a classic surgical abdomen with peritonitis, indicating imminent bowel ischemia or perforation; delaying operative treatment would almost certainly result in sepsis or death. A 4‑year‑old lacks the legal"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.7911366405601479,
+              "seq_confidence": 0.5444879535278361,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the consensus answer (C). **Rationale** - **Clinical urgency**: A 4‑year‑old with a classic surgical abdomen (bilious vomiting, distension, peritonitis, decreased bowel sounds) faces imminent bowel ischemia or perforation. Delaying surgery inc"
+            }
+          ],
+          "round_confidence": 3.788620875111695,
+          "mean_confidence": 0.757724175022339,
+          "var_confidence": 0.027362544914990423,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis**\n\nAll five specialists reached the same conclusion: the next step is to proceed with the emergency laparotomy (Option C).\n\n| Specialist | Key reasoning | Agreement with others | Points of divergence |\n|------------|---------------|-----------------------|----------------------|\n| General Practitioner | Urgent surgical emergency; implied consent applies; brother not a legal guardian | Agrees on urgency, legality, and lack of parental availability | None |\n| Cardiologist | Same as above; stresses that the child lacks capacity; parents unavailable | Agrees on all points | None |\n| Neurologist | Emphasizes “emergency exception” and legal framework; brother not a substitute decision maker | Agrees on all points | None |\n| Emergency Physician | Focuses on risk of bowel ischemia/perforation; waiting would be dangerous; law allows implied consent | Agrees on all points | None |\n| Evidence‑Based‑Medicine Specialist | Summarizes U.S. legal precedent for implied consent in emergencies; confirms parental unavailability | Agrees on all points | None |\n\n**Consensus**  \n- The patient has a classic surgical abdomen with imminent risk of bowel necrosis, sepsis, or death if treatment is delayed.  \n- The child is under 18 and legally incapable of consenting.  \n- The parents are absent and cannot be reached; no other legal guardian is present.  \n- The 14‑year‑old brother is not a legal substitute decision maker.  \n- In a true emergency where delaying treatment would pose a substantial risk of serious harm or death, the doctrine of implied (or emergency) consent permits proceeding without explicit parental consent.\n\n**Strongest Supporting Argument**  \nThe child’s life‑threatening condition and the impossibility of obtaining parental consent within a reasonable timeframe justify proceeding under the emergency exception (implied consent).\n\n**Strongest Opposing Argument**  \nThe only theoretical counterpoint is that parental consent is normally required for major surgery on a minor; however, the legal exception is clear and applies precisely in this scenario.\n\n**Tentative Group Answer**  \nProceed with the emergency laparotomy without waiting for parental or sibling consent.\n\n**Final Answer: C**"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.757724175022339,
+        "correct": true
+      }
+    }
+  }
+}

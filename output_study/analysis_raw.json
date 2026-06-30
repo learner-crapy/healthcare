@@ -1,0 +1,8300 @@
+{
+  "meta": {
+    "out_dir": "output_study",
+    "n_questions": 77,
+    "roster": "study"
+  },
+  "accuracy": {
+    "C0_single_mean": 0.8363636363636364,
+    "C0_mean_correct": 0.8363636363636364,
+    "C1_majority": 0.8571428571428571,
+    "C2_synthesis": 0.8831168831168831,
+    "E1_debate": 0.8831168831168831
+  },
+  "perQuestion": [
+    {
+      "id": "sample_01",
+      "gold": "B",
+      "init_mean_conf": 0.8612332421200011,
+      "final_mean_conf": 0.8226180856789276,
+      "init_pairs": [
+        {
+          "conf": 0.819543649506874,
+          "correct": false
+        },
+        {
+          "conf": 0.9128658814883035,
+          "correct": false
+        },
+        {
+          "conf": 0.8875749924179529,
+          "correct": false
+        },
+        {
+          "conf": 0.8366289943951027,
+          "correct": false
+        },
+        {
+          "conf": 0.8495526927917721,
+          "correct": false
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.7645695142977761,
+          "correct": false
+        },
+        {
+          "conf": 0.9065446311974666,
+          "correct": false
+        },
+        {
+          "conf": 0.7835968478876673,
+          "correct": false
+        },
+        {
+          "conf": 0.835792076883469,
+          "correct": false
+        },
+        {
+          "conf": 0.8225873581282583,
+          "correct": false
+        }
+      ],
+      "final_var_conf": 0.0024219027338539673,
+      "C0_mean_correct": 0,
+      "C1": {
+        "answer": "A",
+        "correct": false
+      },
+      "C2": {
+        "answer": "A",
+        "correct": false
+      },
+      "E1": {
+        "answer": "A",
+        "correct": false,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_02",
+      "gold": "D",
+      "init_mean_conf": 0.6023144543098431,
+      "final_mean_conf": 0.6580066431511041,
+      "init_pairs": [
+        {
+          "conf": 0.7736726388416812,
+          "correct": false
+        },
+        {
+          "conf": 0.5369575183974876,
+          "correct": true
+        },
+        {
+          "conf": 0.8006224100857589,
+          "correct": true
+        },
+        {
+          "conf": 0.25,
+          "correct": true
+        },
+        {
+          "conf": 0.6503197042242875,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.5677674095414408,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.25,
+          "correct": true
+        },
+        {
+          "conf": 0.47253816869694215,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.08854875043657441,
+      "C0_mean_correct": 0.8,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_03",
+      "gold": "B",
+      "init_mean_conf": 0.9257090515365901,
+      "final_mean_conf": 0.9233296116343522,
+      "init_pairs": [
+        {
+          "conf": 0.9111617259172324,
+          "correct": true
+        },
+        {
+          "conf": 0.9778568514572435,
+          "correct": true
+        },
+        {
+          "conf": 0.8907640112792604,
+          "correct": true
+        },
+        {
+          "conf": 0.9419964062276137,
+          "correct": true
+        },
+        {
+          "conf": 0.9067662628016003,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.8377702165712841,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.9772515516342912,
+          "correct": true
+        },
+        {
+          "conf": 0.8854936355625993,
+          "correct": true
+        },
+        {
+          "conf": 0.9162688356450174,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0035133772399843005,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_04",
+      "gold": "D",
+      "init_mean_conf": 0.7157564889432513,
+      "final_mean_conf": 0.6990278563459053,
+      "init_pairs": [
+        {
+          "conf": 0.7939224897081801,
+          "correct": true
+        },
+        {
+          "conf": 0.9471644541949698,
+          "correct": false
+        },
+        {
+          "conf": 0.5818067479598259,
+          "correct": true
+        },
+        {
+          "conf": 0.35783727805601573,
+          "correct": true
+        },
+        {
+          "conf": 0.8980514747972641,
+          "correct": false
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.48277215870924817,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.6067315622844769,
+          "correct": true
+        },
+        {
+          "conf": 0.4059079232186637,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.06444179608316333,
+      "C0_mean_correct": 0.6,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_05",
+      "gold": "B",
+      "init_mean_conf": 0.8909639348689693,
+      "final_mean_conf": 0.9044257726687878,
+      "init_pairs": [
+        {
+          "conf": 0.9155590768707447,
+          "correct": true
+        },
+        {
+          "conf": 0.8454331755742724,
+          "correct": true
+        },
+        {
+          "conf": 0.924840497658827,
+          "correct": true
+        },
+        {
+          "conf": 0.8316219886499239,
+          "correct": true
+        },
+        {
+          "conf": 0.9373649355910781,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.8582457549867419,
+          "correct": true
+        },
+        {
+          "conf": 0.9146284541910163,
+          "correct": true
+        },
+        {
+          "conf": 0.9604382593995775,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585688,
+          "correct": true
+        },
+        {
+          "conf": 0.7889525760080339,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.005563313440322656,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_06",
+      "gold": "D",
+      "init_mean_conf": 0.7916162037726688,
+      "final_mean_conf": 0.7875645886474378,
+      "init_pairs": [
+        {
+          "conf": 0.6464341760166151,
+          "correct": false
+        },
+        {
+          "conf": 0.8449497725247069,
+          "correct": false
+        },
+        {
+          "conf": 0.8646332267640591,
+          "correct": false
+        },
+        {
+          "conf": 0.8590408839164533,
+          "correct": false
+        },
+        {
+          "conf": 0.7430229596415097,
+          "correct": false
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9998638187585691,
+          "correct": false
+        },
+        {
+          "conf": 0.7465792864068062,
+          "correct": false
+        },
+        {
+          "conf": 0.7510808540784907,
+          "correct": false
+        },
+        {
+          "conf": 0.668857615958107,
+          "correct": false
+        },
+        {
+          "conf": 0.7714413680352169,
+          "correct": false
+        }
+      ],
+      "final_var_conf": 0.012486624920321656,
+      "C0_mean_correct": 0,
+      "C1": {
+        "answer": "A",
+        "correct": false
+      },
+      "C2": {
+        "answer": "A",
+        "correct": false
+      },
+      "E1": {
+        "answer": "A",
+        "correct": false,
+        "rounds": 2,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_07",
+      "gold": "C",
+      "init_mean_conf": 0.6945047781749434,
+      "final_mean_conf": 0.6734281647508344,
+      "init_pairs": [
+        {
+          "conf": 0.6587839218694769,
+          "correct": true
+        },
+        {
+          "conf": 0.8107854096969717,
+          "correct": true
+        },
+        {
+          "conf": 0.7127677516870092,
+          "correct": true
+        },
+        {
+          "conf": 0.4048595946095464,
+          "correct": true
+        },
+        {
+          "conf": 0.8853272130117124,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.4482054414424173,
+          "correct": true
+        },
+        {
+          "conf": 0.8536875482937124,
+          "correct": true
+        },
+        {
+          "conf": 0.7482230996471807,
+          "correct": true
+        },
+        {
+          "conf": 0.8431546313807411,
+          "correct": true
+        },
+        {
+          "conf": 0.4738701029901207,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.031488699244846506,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_08",
+      "gold": "C",
+      "init_mean_conf": 0.8158254078100746,
+      "final_mean_conf": 0.8019645842366762,
+      "init_pairs": [
+        {
+          "conf": 0.5650584852251556,
+          "correct": true
+        },
+        {
+          "conf": 0.9520809056143212,
+          "correct": true
+        },
+        {
+          "conf": 0.9129067395973642,
+          "correct": true
+        },
+        {
+          "conf": 0.841169992943906,
+          "correct": true
+        },
+        {
+          "conf": 0.8079109156696265,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.7343019645507542,
+          "correct": true
+        },
+        {
+          "conf": 0.9810693419215883,
+          "correct": true
+        },
+        {
+          "conf": 0.9004088250204583,
+          "correct": true
+        },
+        {
+          "conf": 0.5320582588469629,
+          "correct": true
+        },
+        {
+          "conf": 0.8619845308436175,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.02455996626954119,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_09",
+      "gold": "B",
+      "init_mean_conf": 0.9247562717008508,
+      "final_mean_conf": 0.8848038816632384,
+      "init_pairs": [
+        {
+          "conf": 0.9187031117872436,
+          "correct": true
+        },
+        {
+          "conf": 0.9649666605507273,
+          "correct": true
+        },
+        {
+          "conf": 0.9539165085783095,
+          "correct": true
+        },
+        {
+          "conf": 0.9288753001446052,
+          "correct": true
+        },
+        {
+          "conf": 0.8573197774433685,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9229386332461778,
+          "correct": true
+        },
+        {
+          "conf": 0.9240053207559468,
+          "correct": true
+        },
+        {
+          "conf": 0.9473751533554583,
+          "correct": true
+        },
+        {
+          "conf": 0.9192836868376943,
+          "correct": true
+        },
+        {
+          "conf": 0.7104166141209152,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.007701190438431936,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_10",
+      "gold": "A",
+      "init_mean_conf": 0.8838012071553741,
+      "final_mean_conf": 0.7585088686941944,
+      "init_pairs": [
+        {
+          "conf": 0.9527708859709154,
+          "correct": true
+        },
+        {
+          "conf": 0.8884713472134219,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585691,
+          "correct": true
+        },
+        {
+          "conf": 0.7081496625443122,
+          "correct": true
+        },
+        {
+          "conf": 0.8697503212896511,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9026492513309439,
+          "correct": true
+        },
+        {
+          "conf": 0.8939067319108074,
+          "correct": true
+        },
+        {
+          "conf": 0.8596215832612286,
+          "correct": true
+        },
+        {
+          "conf": 0.25,
+          "correct": true
+        },
+        {
+          "conf": 0.8863667769679922,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0648523453132416,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_11",
+      "gold": "D",
+      "init_mean_conf": 0.5530001443149213,
+      "final_mean_conf": 0.6248761585135177,
+      "init_pairs": [
+        {
+          "conf": 0.34625790654953875,
+          "correct": true
+        },
+        {
+          "conf": 0.7163624259907296,
+          "correct": true
+        },
+        {
+          "conf": 0.7196516530279045,
+          "correct": true
+        },
+        {
+          "conf": 0.4000669727485586,
+          "correct": true
+        },
+        {
+          "conf": 0.582661763257875,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.5708076675701423,
+          "correct": true
+        },
+        {
+          "conf": 0.7148741835111284,
+          "correct": true
+        },
+        {
+          "conf": 0.8669303753356203,
+          "correct": true
+        },
+        {
+          "conf": 0.4573513882973218,
+          "correct": true
+        },
+        {
+          "conf": 0.5144171778533758,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.02197580502843855,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_12",
+      "gold": "D",
+      "init_mean_conf": 0.6300573363137771,
+      "final_mean_conf": 0.5777453498862672,
+      "init_pairs": [
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.793605982263521,
+          "correct": true
+        },
+        {
+          "conf": 0.6066411288224381,
+          "correct": true
+        },
+        {
+          "conf": 0.4091774535257166,
+          "correct": true
+        },
+        {
+          "conf": 0.34099829819864086,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.512955560644293,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.43262666182889054,
+          "correct": true
+        },
+        {
+          "conf": 0.4680758981505677,
+          "correct": true
+        },
+        {
+          "conf": 0.475204810049016,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.04519662062614677,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_13",
+      "gold": "B",
+      "init_mean_conf": 0.921963388880474,
+      "final_mean_conf": 0.9452756049272514,
+      "init_pairs": [
+        {
+          "conf": 0.8444786319777253,
+          "correct": true
+        },
+        {
+          "conf": 0.9585656347983422,
+          "correct": true
+        },
+        {
+          "conf": 0.9036926519981087,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585687,
+          "correct": true
+        },
+        {
+          "conf": 0.9032162068696254,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.8211567154021026,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.9446108763826017,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585691,
+          "correct": true
+        },
+        {
+          "conf": 0.9608827953344147,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.004321854234397389,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_14",
+      "gold": "D",
+      "init_mean_conf": 0.5422728652087423,
+      "final_mean_conf": 0.6294080002436292,
+      "init_pairs": [
+        {
+          "conf": 0.43796895620548854,
+          "correct": true
+        },
+        {
+          "conf": 0.6000153706430437,
+          "correct": true
+        },
+        {
+          "conf": 0.5878180588885337,
+          "correct": true
+        },
+        {
+          "conf": 0.46431673589246764,
+          "correct": true
+        },
+        {
+          "conf": 0.6212452044141776,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.3144934545740855,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.6732833113279064,
+          "correct": true
+        },
+        {
+          "conf": 0.5348619923801223,
+          "correct": true
+        },
+        {
+          "conf": 0.6245374241774628,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.04945927951654275,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_15",
+      "gold": "C",
+      "init_mean_conf": 0.8553023964903288,
+      "final_mean_conf": 0.7508995440640867,
+      "init_pairs": [
+        {
+          "conf": 0.8139689570572615,
+          "correct": true
+        },
+        {
+          "conf": 0.7952514161275017,
+          "correct": true
+        },
+        {
+          "conf": 0.9729705574604147,
+          "correct": true
+        },
+        {
+          "conf": 0.769179283550561,
+          "correct": true
+        },
+        {
+          "conf": 0.9251417682559047,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.5801524049369312,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.7465861428336784,
+          "correct": true
+        },
+        {
+          "conf": 0.7511240229187496,
+          "correct": true
+        },
+        {
+          "conf": 0.6767713308725053,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.019330288681233,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_16",
+      "gold": "B",
+      "init_mean_conf": 0.6667663596346067,
+      "final_mean_conf": 0.6837647241154712,
+      "init_pairs": [
+        {
+          "conf": 0.8749776881733997,
+          "correct": true
+        },
+        {
+          "conf": 0.962684207140805,
+          "correct": true
+        },
+        {
+          "conf": 0.4428224581713757,
+          "correct": false
+        },
+        {
+          "conf": 0.4041170936957449,
+          "correct": false
+        },
+        {
+          "conf": 0.6492303509917086,
+          "correct": false
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.7842190942785059,
+          "correct": false
+        },
+        {
+          "conf": 0.9127793467732953,
+          "correct": false
+        },
+        {
+          "conf": 0.7461413589649323,
+          "correct": false
+        },
+        {
+          "conf": 0.5445569802839373,
+          "correct": false
+        },
+        {
+          "conf": 0.43112684027668563,
+          "correct": false
+        }
+      ],
+      "final_var_conf": 0.02992686374886125,
+      "C0_mean_correct": 0.4,
+      "C1": {
+        "answer": "D",
+        "correct": false
+      },
+      "C2": {
+        "answer": "D",
+        "correct": false
+      },
+      "E1": {
+        "answer": "D",
+        "correct": false,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_17",
+      "gold": "D",
+      "init_mean_conf": 0.33808783519097724,
+      "final_mean_conf": 0.35053127139506735,
+      "init_pairs": [
+        {
+          "conf": 0.47177798710971763,
+          "correct": true
+        },
+        {
+          "conf": 0.000018640150418153123,
+          "correct": true
+        },
+        {
+          "conf": 0.3443323993781008,
+          "correct": true
+        },
+        {
+          "conf": 0.362038761273442,
+          "correct": true
+        },
+        {
+          "conf": 0.5122713880432077,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.3269424362896326,
+          "correct": true
+        },
+        {
+          "conf": 0.3771051643847251,
+          "correct": true
+        },
+        {
+          "conf": 0.35041238901004285,
+          "correct": true
+        },
+        {
+          "conf": 0.27961423971339217,
+          "correct": true
+        },
+        {
+          "conf": 0.41858212757754404,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0021845526945972974,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_18",
+      "gold": "D",
+      "init_mean_conf": 0.6002038092556077,
+      "final_mean_conf": 0.3565685271041514,
+      "init_pairs": [
+        {
+          "conf": 0.4357155088219077,
+          "correct": true
+        },
+        {
+          "conf": 0.9074150896086781,
+          "correct": false
+        },
+        {
+          "conf": 0.49291590679389286,
+          "correct": true
+        },
+        {
+          "conf": 0.31980245667649365,
+          "correct": true
+        },
+        {
+          "conf": 0.8451700843770661,
+          "correct": false
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.282183613801704,
+          "correct": true
+        },
+        {
+          "conf": 0.2788407758011706,
+          "correct": true
+        },
+        {
+          "conf": 0.3464097192507005,
+          "correct": true
+        },
+        {
+          "conf": 0.2337638556983932,
+          "correct": true
+        },
+        {
+          "conf": 0.6416446709687886,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.021605463029288317,
+      "C0_mean_correct": 0.6,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_19",
+      "gold": "B",
+      "init_mean_conf": 0.9325317116615512,
+      "final_mean_conf": 0.9268096647264301,
+      "init_pairs": [
+        {
+          "conf": 0.9406204538055835,
+          "correct": true
+        },
+        {
+          "conf": 0.946504064361837,
+          "correct": true
+        },
+        {
+          "conf": 0.9744758058157532,
+          "correct": true
+        },
+        {
+          "conf": 0.8957587413170904,
+          "correct": true
+        },
+        {
+          "conf": 0.9052994930074917,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9292070787032585,
+          "correct": true
+        },
+        {
+          "conf": 0.9535987015432558,
+          "correct": true
+        },
+        {
+          "conf": 0.9725966744973245,
+          "correct": true
+        },
+        {
+          "conf": 0.939342014059459,
+          "correct": true
+        },
+        {
+          "conf": 0.8393038548288522,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0021268353793491256,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_20",
+      "gold": "D",
+      "init_mean_conf": 0.5187748761988729,
+      "final_mean_conf": 0.5047957478266659,
+      "init_pairs": [
+        {
+          "conf": 0.9063638333614491,
+          "correct": false
+        },
+        {
+          "conf": 0.6452499818381017,
+          "correct": true
+        },
+        {
+          "conf": 0.5329238999951663,
+          "correct": true
+        },
+        {
+          "conf": 0.2835115583872329,
+          "correct": true
+        },
+        {
+          "conf": 0.22582510741241513,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.3302524846314878,
+          "correct": true
+        },
+        {
+          "conf": 0.554611349446465,
+          "correct": true
+        },
+        {
+          "conf": 0.5886269274447412,
+          "correct": true
+        },
+        {
+          "conf": 0.384855119372583,
+          "correct": true
+        },
+        {
+          "conf": 0.6656328582380527,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.016045788401433347,
+      "C0_mean_correct": 0.8,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_21",
+      "gold": "C",
+      "init_mean_conf": 0.7351705429951272,
+      "final_mean_conf": 0.6983777664295792,
+      "init_pairs": [
+        {
+          "conf": 0.6554750525420577,
+          "correct": true
+        },
+        {
+          "conf": 0.6423155774602388,
+          "correct": true
+        },
+        {
+          "conf": 0.791880966238921,
+          "correct": true
+        },
+        {
+          "conf": 0.9237671555513428,
+          "correct": true
+        },
+        {
+          "conf": 0.6624139631830757,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.5547927969607138,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.6097818912740808,
+          "correct": true
+        },
+        {
+          "conf": 0.32758650639596354,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585688,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.06954794211341933,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_22",
+      "gold": "A",
+      "init_mean_conf": 0.8701313119823478,
+      "final_mean_conf": 0.7732496057052602,
+      "init_pairs": [
+        {
+          "conf": 0.8171675811374601,
+          "correct": true
+        },
+        {
+          "conf": 0.9343396843459416,
+          "correct": true
+        },
+        {
+          "conf": 0.810525017595461,
+          "correct": true
+        },
+        {
+          "conf": 0.8661301673361026,
+          "correct": true
+        },
+        {
+          "conf": 0.9224941094967739,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.8633903494630442,
+          "correct": true
+        },
+        {
+          "conf": 0.5396726774196612,
+          "correct": true
+        },
+        {
+          "conf": 0.7202378162666516,
+          "correct": true
+        },
+        {
+          "conf": 0.9035644538600617,
+          "correct": true
+        },
+        {
+          "conf": 0.8393827315168827,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.017369866982250112,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_23",
+      "gold": "C",
+      "init_mean_conf": 0.7398377782058702,
+      "final_mean_conf": 0.6732226075808588,
+      "init_pairs": [
+        {
+          "conf": 0.5479406062878934,
+          "correct": true
+        },
+        {
+          "conf": 0.6696590051468354,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.7809899111022686,
+          "correct": true
+        },
+        {
+          "conf": 0.7007355497337843,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.5885569219333459,
+          "correct": true
+        },
+        {
+          "conf": 0.3306753356385011,
+          "correct": true
+        },
+        {
+          "conf": 0.7753309266329612,
+          "correct": true
+        },
+        {
+          "conf": 0.7375902254008289,
+          "correct": true
+        },
+        {
+          "conf": 0.9339596282986571,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.04141200097151446,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_24",
+      "gold": "D",
+      "init_mean_conf": 0.5227223487509159,
+      "final_mean_conf": 0.6041002537793215,
+      "init_pairs": [
+        {
+          "conf": 0.4141192790556869,
+          "correct": true
+        },
+        {
+          "conf": 0.39444594334190114,
+          "correct": true
+        },
+        {
+          "conf": 0.741650830666705,
+          "correct": true
+        },
+        {
+          "conf": 0.37342147346370963,
+          "correct": true
+        },
+        {
+          "conf": 0.689974217226577,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.5018064285729675,
+          "correct": true
+        },
+        {
+          "conf": 0.5710894587886156,
+          "correct": true
+        },
+        {
+          "conf": 0.886011322966281,
+          "correct": true
+        },
+        {
+          "conf": 0.4523309169474354,
+          "correct": true
+        },
+        {
+          "conf": 0.6092631416213081,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.022817635440932127,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_25",
+      "gold": "A",
+      "init_mean_conf": 0.8821999684153591,
+      "final_mean_conf": 0.8259534335840918,
+      "init_pairs": [
+        {
+          "conf": 0.9105912795656642,
+          "correct": true
+        },
+        {
+          "conf": 0.9255699324275439,
+          "correct": true
+        },
+        {
+          "conf": 0.9062615967285058,
+          "correct": true
+        },
+        {
+          "conf": 0.73904846105087,
+          "correct": true
+        },
+        {
+          "conf": 0.9295285723042113,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9325610433060989,
+          "correct": true
+        },
+        {
+          "conf": 0.6737854448473245,
+          "correct": true
+        },
+        {
+          "conf": 0.8199712485702847,
+          "correct": true
+        },
+        {
+          "conf": 0.8599998337039301,
+          "correct": true
+        },
+        {
+          "conf": 0.8434495974928209,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.007204267779402675,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_26",
+      "gold": "D",
+      "init_mean_conf": 0.45095569630574717,
+      "final_mean_conf": 0.6026930231425816,
+      "init_pairs": [
+        {
+          "conf": 0.4124671270920866,
+          "correct": true
+        },
+        {
+          "conf": 0.5502578087164389,
+          "correct": true
+        },
+        {
+          "conf": 0.5148787822376547,
+          "correct": true
+        },
+        {
+          "conf": 0.3599750757775834,
+          "correct": true
+        },
+        {
+          "conf": 0.4171996877049726,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.5190077345615927,
+          "correct": true
+        },
+        {
+          "conf": 0.6400554751607198,
+          "correct": true
+        },
+        {
+          "conf": 0.8169965358660897,
+          "correct": true
+        },
+        {
+          "conf": 0.5282828573819418,
+          "correct": true
+        },
+        {
+          "conf": 0.5091225127425638,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.013723497819274316,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_27",
+      "gold": "D",
+      "init_mean_conf": 0.5894902968449788,
+      "final_mean_conf": 0.4131684815432409,
+      "init_pairs": [
+        {
+          "conf": 0.5190320395295707,
+          "correct": true
+        },
+        {
+          "conf": 0.530991710803475,
+          "correct": true
+        },
+        {
+          "conf": 0.7055193596147662,
+          "correct": true
+        },
+        {
+          "conf": 0.6444368411286794,
+          "correct": false
+        },
+        {
+          "conf": 0.5474715331484028,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.32026725799149575,
+          "correct": true
+        },
+        {
+          "conf": 0.5208461221567504,
+          "correct": true
+        },
+        {
+          "conf": 0.5887050170247293,
+          "correct": true
+        },
+        {
+          "conf": 0.3387077570020157,
+          "correct": true
+        },
+        {
+          "conf": 0.2973162535412131,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.014000865029317067,
+      "C0_mean_correct": 0.8,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_28",
+      "gold": "A",
+      "init_mean_conf": 0.838624449953258,
+      "final_mean_conf": 0.8935882736646794,
+      "init_pairs": [
+        {
+          "conf": 0.8320002467788059,
+          "correct": true
+        },
+        {
+          "conf": 0.7741352748218426,
+          "correct": true
+        },
+        {
+          "conf": 0.8618771381437857,
+          "correct": true
+        },
+        {
+          "conf": 0.8813297538622438,
+          "correct": true
+        },
+        {
+          "conf": 0.8437798361596123,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9054834987382395,
+          "correct": true
+        },
+        {
+          "conf": 0.8322644187312668,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.8323244865312818,
+          "correct": true
+        },
+        {
+          "conf": 0.8980051455640407,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0037938726839499754,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_29",
+      "gold": "D",
+      "init_mean_conf": 0.5091389638409994,
+      "final_mean_conf": 0.4735150276195673,
+      "init_pairs": [
+        {
+          "conf": 0.4593968039257618,
+          "correct": true
+        },
+        {
+          "conf": 0.5836007667967115,
+          "correct": true
+        },
+        {
+          "conf": 0.479841575725437,
+          "correct": true
+        },
+        {
+          "conf": 0.5022892602132655,
+          "correct": true
+        },
+        {
+          "conf": 0.5205664125438213,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.45037009375632153,
+          "correct": true
+        },
+        {
+          "conf": 0.25,
+          "correct": true
+        },
+        {
+          "conf": 0.45975042645958003,
+          "correct": true
+        },
+        {
+          "conf": 0.5084140209998761,
+          "correct": true
+        },
+        {
+          "conf": 0.6990405968820588,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.02055276838210663,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_30",
+      "gold": "C",
+      "init_mean_conf": 0.8793937602095095,
+      "final_mean_conf": 0.8498910550068551,
+      "init_pairs": [
+        {
+          "conf": 0.962670214038331,
+          "correct": false
+        },
+        {
+          "conf": 0.8724532219705748,
+          "correct": false
+        },
+        {
+          "conf": 0.9275734902134946,
+          "correct": false
+        },
+        {
+          "conf": 0.6596888447764869,
+          "correct": true
+        },
+        {
+          "conf": 0.97458303004866,
+          "correct": false
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.25,
+          "correct": false
+        },
+        {
+          "conf": 0.9998638187585691,
+          "correct": false
+        },
+        {
+          "conf": 0.9998638187585688,
+          "correct": false
+        },
+        {
+          "conf": 0.9998638187585688,
+          "correct": false
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": false
+        }
+      ],
+      "final_var_conf": 0.08996731946930944,
+      "C0_mean_correct": 0.2,
+      "C1": {
+        "answer": "A",
+        "correct": false
+      },
+      "C2": {
+        "answer": "A",
+        "correct": false
+      },
+      "E1": {
+        "answer": "A",
+        "correct": false,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_31",
+      "gold": "D",
+      "init_mean_conf": 0.6243727619491154,
+      "final_mean_conf": 0.6533856142932135,
+      "init_pairs": [
+        {
+          "conf": 0.5652477110444661,
+          "correct": true
+        },
+        {
+          "conf": 0.6952992391719726,
+          "correct": true
+        },
+        {
+          "conf": 0.8525323550927838,
+          "correct": true
+        },
+        {
+          "conf": 0.3039087330323183,
+          "correct": true
+        },
+        {
+          "conf": 0.7048757714040365,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.7161327900350388,
+          "correct": true
+        },
+        {
+          "conf": 0.4255200498470238,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.34818344992507466,
+          "correct": true
+        },
+        {
+          "conf": 0.7772279629003618,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.05687847162740471,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_32",
+      "gold": "C",
+      "init_mean_conf": 0.6469509419879425,
+      "final_mean_conf": 0.6894057895789047,
+      "init_pairs": [
+        {
+          "conf": 0.6079795634017714,
+          "correct": true
+        },
+        {
+          "conf": 0.6287218631684723,
+          "correct": true
+        },
+        {
+          "conf": 0.6965758300037057,
+          "correct": true
+        },
+        {
+          "conf": 0.4872565730425556,
+          "correct": false
+        },
+        {
+          "conf": 0.8142208803232068,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.5577592369903743,
+          "correct": true
+        },
+        {
+          "conf": 0.815721949302016,
+          "correct": true
+        },
+        {
+          "conf": 0.7201669322919405,
+          "correct": true
+        },
+        {
+          "conf": 0.5157893340678735,
+          "correct": true
+        },
+        {
+          "conf": 0.8375914952423195,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.017266902380765815,
+      "C0_mean_correct": 0.8,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_33",
+      "gold": "D",
+      "init_mean_conf": 0.3982587110164633,
+      "final_mean_conf": 0.3925970683847782,
+      "init_pairs": [
+        {
+          "conf": 0.20825256743998494,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.28344269295734614,
+          "correct": true
+        },
+        {
+          "conf": 0.09979799766625944,
+          "correct": true
+        },
+        {
+          "conf": 0.3999364782601571,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.29023245036366,
+          "correct": true
+        },
+        {
+          "conf": 0.3389666342978393,
+          "correct": true
+        },
+        {
+          "conf": 0.4081412109778841,
+          "correct": true
+        },
+        {
+          "conf": 0.6065277685071955,
+          "correct": true
+        },
+        {
+          "conf": 0.3191172777773121,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.012952396586900486,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_34",
+      "gold": "B",
+      "init_mean_conf": 0.612959323840303,
+      "final_mean_conf": 0.5079832777064063,
+      "init_pairs": [
+        {
+          "conf": 0.25932949964436125,
+          "correct": false
+        },
+        {
+          "conf": 0.7280291680939955,
+          "correct": false
+        },
+        {
+          "conf": 0.8922982205298587,
+          "correct": false
+        },
+        {
+          "conf": 0.639627552349492,
+          "correct": false
+        },
+        {
+          "conf": 0.545512178583808,
+          "correct": false
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.22627173821115984,
+          "correct": false
+        },
+        {
+          "conf": 0.9102187727682214,
+          "correct": false
+        },
+        {
+          "conf": 0.40398708102351255,
+          "correct": false
+        },
+        {
+          "conf": 0.31499018476388024,
+          "correct": false
+        },
+        {
+          "conf": 0.684448611765257,
+          "correct": false
+        }
+      ],
+      "final_var_conf": 0.06407126838898733,
+      "C0_mean_correct": 0,
+      "C1": {
+        "answer": "C",
+        "correct": false
+      },
+      "C2": {
+        "answer": "C",
+        "correct": false
+      },
+      "E1": {
+        "answer": "C",
+        "correct": false,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_35",
+      "gold": "A",
+      "init_mean_conf": 0.40687741581425785,
+      "final_mean_conf": 0.2914010971670617,
+      "init_pairs": [
+        {
+          "conf": 0.27688848717908304,
+          "correct": false
+        },
+        {
+          "conf": 0.4610641626583785,
+          "correct": false
+        },
+        {
+          "conf": 0.18346813033822745,
+          "correct": false
+        },
+        {
+          "conf": 0.4413720215239259,
+          "correct": false
+        },
+        {
+          "conf": 0.6715942773716743,
+          "correct": false
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.19251153485992847,
+          "correct": false
+        },
+        {
+          "conf": 0.46816875921487383,
+          "correct": false
+        },
+        {
+          "conf": 0.1934689080063196,
+          "correct": false
+        },
+        {
+          "conf": 0.3045014929125951,
+          "correct": false
+        },
+        {
+          "conf": 0.2983547908415915,
+          "correct": false
+        }
+      ],
+      "final_var_conf": 0.010167327955474013,
+      "C0_mean_correct": 0,
+      "C1": {
+        "answer": "D",
+        "correct": false
+      },
+      "C2": {
+        "answer": "D",
+        "correct": false
+      },
+      "E1": {
+        "answer": "D",
+        "correct": false,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_36",
+      "gold": "A",
+      "init_mean_conf": 0.8717379737606855,
+      "final_mean_conf": 0.883286535897793,
+      "init_pairs": [
+        {
+          "conf": 0.7751511171344231,
+          "correct": true
+        },
+        {
+          "conf": 0.9016871936161689,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585687,
+          "correct": true
+        },
+        {
+          "conf": 0.7066307679201396,
+          "correct": true
+        },
+        {
+          "conf": 0.9753569713741274,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9998638187585687,
+          "correct": true
+        },
+        {
+          "conf": 0.6321985175587806,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.7993311789425959,
+          "correct": true
+        },
+        {
+          "conf": 0.9851753454704512,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.02153111003788457,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_37",
+      "gold": "D",
+      "init_mean_conf": 0.6087729224070024,
+      "final_mean_conf": 0.6997061153530656,
+      "init_pairs": [
+        {
+          "conf": 0.5064945422611987,
+          "correct": true
+        },
+        {
+          "conf": 0.8074375024464125,
+          "correct": true
+        },
+        {
+          "conf": 0.7734005854715644,
+          "correct": true
+        },
+        {
+          "conf": 0.4793086696535161,
+          "correct": true
+        },
+        {
+          "conf": 0.47722331220232017,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.6249152807540732,
+          "correct": true
+        },
+        {
+          "conf": 0.721236408769316,
+          "correct": true
+        },
+        {
+          "conf": 0.634690654049484,
+          "correct": true
+        },
+        {
+          "conf": 0.6286014261959432,
+          "correct": true
+        },
+        {
+          "conf": 0.8890868069965117,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.01024103117412044,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_38",
+      "gold": "A",
+      "init_mean_conf": 0.8482693665014848,
+      "final_mean_conf": 0.7222683016967254,
+      "init_pairs": [
+        {
+          "conf": 0.8571096679986238,
+          "correct": true
+        },
+        {
+          "conf": 0.9558249002177939,
+          "correct": true
+        },
+        {
+          "conf": 0.7954056012701544,
+          "correct": true
+        },
+        {
+          "conf": 0.7926813209252194,
+          "correct": true
+        },
+        {
+          "conf": 0.8403253420956325,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.6583784725941414,
+          "correct": true
+        },
+        {
+          "conf": 0.6711107281709788,
+          "correct": true
+        },
+        {
+          "conf": 0.7620161176248055,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585691,
+          "correct": true
+        },
+        {
+          "conf": 0.5199723713351327,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.025252362199309365,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_39",
+      "gold": "D",
+      "init_mean_conf": 0.3181996930180032,
+      "final_mean_conf": 0.596454146308522,
+      "init_pairs": [
+        {
+          "conf": 0.2641453673852841,
+          "correct": true
+        },
+        {
+          "conf": 0.5971940356755002,
+          "correct": true
+        },
+        {
+          "conf": 0.22568984789146296,
+          "correct": true
+        },
+        {
+          "conf": 0.18673406063356637,
+          "correct": true
+        },
+        {
+          "conf": 0.3172351535042026,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.5155453742295973,
+          "correct": true
+        },
+        {
+          "conf": 0.7448510207600718,
+          "correct": true
+        },
+        {
+          "conf": 0.8326951969628589,
+          "correct": true
+        },
+        {
+          "conf": 0.4453697661649216,
+          "correct": true
+        },
+        {
+          "conf": 0.4438093734251603,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.026100922474512483,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_40",
+      "gold": "A",
+      "init_mean_conf": 0.882848346795333,
+      "final_mean_conf": 0.8567434842666856,
+      "init_pairs": [
+        {
+          "conf": 0.9452177314036995,
+          "correct": true
+        },
+        {
+          "conf": 0.7393192866591526,
+          "correct": true
+        },
+        {
+          "conf": 0.9876700786765926,
+          "correct": true
+        },
+        {
+          "conf": 0.7711309555876512,
+          "correct": true
+        },
+        {
+          "conf": 0.9709036816495688,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.7561502204982842,
+          "correct": true
+        },
+        {
+          "conf": 0.834383534385894,
+          "correct": true
+        },
+        {
+          "conf": 0.9243875374561739,
+          "correct": true
+        },
+        {
+          "conf": 0.7689323102345075,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.008677784487226208,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_41",
+      "gold": "C",
+      "init_mean_conf": 0.626974621049091,
+      "final_mean_conf": 0.6327084801646443,
+      "init_pairs": [
+        {
+          "conf": 0.4929702473182844,
+          "correct": true
+        },
+        {
+          "conf": 0.726339295995559,
+          "correct": true
+        },
+        {
+          "conf": 0.8682994286270138,
+          "correct": true
+        },
+        {
+          "conf": 0.4819103518236804,
+          "correct": true
+        },
+        {
+          "conf": 0.5653537814809173,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.47526263971929195,
+          "correct": true
+        },
+        {
+          "conf": 0.7845664820301148,
+          "correct": true
+        },
+        {
+          "conf": 0.32553598540474143,
+          "correct": true
+        },
+        {
+          "conf": 0.9070183711756694,
+          "correct": true
+        },
+        {
+          "conf": 0.6711589224934035,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.04378586795257937,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_42",
+      "gold": "C",
+      "init_mean_conf": 0.5995067465223018,
+      "final_mean_conf": 0.7624600516325779,
+      "init_pairs": [
+        {
+          "conf": 0.4349487417234547,
+          "correct": true
+        },
+        {
+          "conf": 0.563818822303566,
+          "correct": true
+        },
+        {
+          "conf": 0.4536315635613311,
+          "correct": true
+        },
+        {
+          "conf": 0.708959789527642,
+          "correct": true
+        },
+        {
+          "conf": 0.8361748154955151,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.5159476730168264,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.9526552702877026,
+          "correct": true
+        },
+        {
+          "conf": 0.8343308462106838,
+          "correct": true
+        },
+        {
+          "conf": 0.5095026498891082,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0444911961731547,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_43",
+      "gold": "A",
+      "init_mean_conf": 0.8815724896115491,
+      "final_mean_conf": 0.9495469651901777,
+      "init_pairs": [
+        {
+          "conf": 0.9998638187585689,
+          "correct": false
+        },
+        {
+          "conf": 0.8594632995529752,
+          "correct": true
+        },
+        {
+          "conf": 0.9469117333962089,
+          "correct": false
+        },
+        {
+          "conf": 0.6862425058807761,
+          "correct": true
+        },
+        {
+          "conf": 0.9153810904692169,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9471700442527073,
+          "correct": false
+        },
+        {
+          "conf": 0.9998638187585688,
+          "correct": false
+        },
+        {
+          "conf": 0.9321116813613467,
+          "correct": false
+        },
+        {
+          "conf": 0.9998638187585688,
+          "correct": false
+        },
+        {
+          "conf": 0.8687254628196971,
+          "correct": false
+        }
+      ],
+      "final_var_conf": 0.0023810651253604606,
+      "C0_mean_correct": 0.6,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": false,
+        "rounds": 3,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_44",
+      "gold": "B",
+      "init_mean_conf": 0.7928774166973909,
+      "final_mean_conf": 0.9331078935332251,
+      "init_pairs": [
+        {
+          "conf": 0.9442109055135611,
+          "correct": true
+        },
+        {
+          "conf": 0.9120698410208116,
+          "correct": true
+        },
+        {
+          "conf": 0.3589103418385475,
+          "correct": false
+        },
+        {
+          "conf": 0.8385067719775133,
+          "correct": false
+        },
+        {
+          "conf": 0.9106892231365216,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9495188688943272,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585687,
+          "correct": true
+        },
+        {
+          "conf": 0.9517049836299974,
+          "correct": true
+        },
+        {
+          "conf": 0.8781952535535633,
+          "correct": true
+        },
+        {
+          "conf": 0.8862565428296687,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0020563945034690833,
+      "C0_mean_correct": 0.6,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_45",
+      "gold": "A",
+      "init_mean_conf": 0.6863361400553026,
+      "final_mean_conf": 0.8507381545611878,
+      "init_pairs": [
+        {
+          "conf": 0.3653793555154042,
+          "correct": false
+        },
+        {
+          "conf": 0.8900797648102711,
+          "correct": true
+        },
+        {
+          "conf": 0.4897423855109174,
+          "correct": false
+        },
+        {
+          "conf": 0.7824010331922209,
+          "correct": true
+        },
+        {
+          "conf": 0.9040781612476997,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.6550493915486245,
+          "correct": true
+        },
+        {
+          "conf": 0.8847039162970578,
+          "correct": true
+        },
+        {
+          "conf": 0.8614610846572759,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585688,
+          "correct": true
+        },
+        {
+          "conf": 0.8526125615444111,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.012360944658675885,
+      "C0_mean_correct": 0.6,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_46",
+      "gold": "D",
+      "init_mean_conf": 0.7898919617292877,
+      "final_mean_conf": 0.5506316115188215,
+      "init_pairs": [
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.6855241993256794,
+          "correct": true
+        },
+        {
+          "conf": 0.7722849363000699,
+          "correct": true
+        },
+        {
+          "conf": 0.8112550191199546,
+          "correct": true
+        },
+        {
+          "conf": 0.6805318351421653,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.5207114357354029,
+          "correct": true
+        },
+        {
+          "conf": 0.8494952076355214,
+          "correct": true
+        },
+        {
+          "conf": 0.39864950860931864,
+          "correct": true
+        },
+        {
+          "conf": 0.5198600163141845,
+          "correct": true
+        },
+        {
+          "conf": 0.46444188929967956,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.02433775697903244,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_47",
+      "gold": "C",
+      "init_mean_conf": 0.4868552483577135,
+      "final_mean_conf": 0.5009590203706904,
+      "init_pairs": [
+        {
+          "conf": 0.3754972684193252,
+          "correct": true
+        },
+        {
+          "conf": 0.6418414534124778,
+          "correct": true
+        },
+        {
+          "conf": 0.5942775588732288,
+          "correct": true
+        },
+        {
+          "conf": 0.3821043486921404,
+          "correct": true
+        },
+        {
+          "conf": 0.44055561239139585,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.31866276579300795,
+          "correct": true
+        },
+        {
+          "conf": 0.34739656621967063,
+          "correct": true
+        },
+        {
+          "conf": 0.7873782016785634,
+          "correct": true
+        },
+        {
+          "conf": 0.4669789579486801,
+          "correct": true
+        },
+        {
+          "conf": 0.5843786102135299,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.029392554358151756,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_48",
+      "gold": "A",
+      "init_mean_conf": 0.8774296662447535,
+      "final_mean_conf": 0.8150198239069762,
+      "init_pairs": [
+        {
+          "conf": 0.8526688488509868,
+          "correct": true
+        },
+        {
+          "conf": 0.9143838421003436,
+          "correct": true
+        },
+        {
+          "conf": 0.9124815464399028,
+          "correct": true
+        },
+        {
+          "conf": 0.8130005681887663,
+          "correct": true
+        },
+        {
+          "conf": 0.8946135256437675,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.8255076632591747,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.25,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.08437186069604698,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_49",
+      "gold": "B",
+      "init_mean_conf": 0.9463547571591711,
+      "final_mean_conf": 0.9231392898848171,
+      "init_pairs": [
+        {
+          "conf": 0.9481417970717306,
+          "correct": true
+        },
+        {
+          "conf": 0.9855049605127074,
+          "correct": true
+        },
+        {
+          "conf": 0.978774031409386,
+          "correct": true
+        },
+        {
+          "conf": 0.9012890924765148,
+          "correct": true
+        },
+        {
+          "conf": 0.9180639043255172,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9388033403457221,
+          "correct": true
+        },
+        {
+          "conf": 0.9754112559975747,
+          "correct": true
+        },
+        {
+          "conf": 0.9386844589798531,
+          "correct": true
+        },
+        {
+          "conf": 0.8118966342307434,
+          "correct": true
+        },
+        {
+          "conf": 0.9509007598701921,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.003273000170609601,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_50",
+      "gold": "C",
+      "init_mean_conf": 0.7685764358619613,
+      "final_mean_conf": 0.6826531029824044,
+      "init_pairs": [
+        {
+          "conf": 0.5419459736674274,
+          "correct": true
+        },
+        {
+          "conf": 0.7556120422171614,
+          "correct": true
+        },
+        {
+          "conf": 0.9344930130451999,
+          "correct": true
+        },
+        {
+          "conf": 0.7983454719195932,
+          "correct": true
+        },
+        {
+          "conf": 0.812485678460425,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.6544520483999059,
+          "correct": true
+        },
+        {
+          "conf": 0.5757214269439638,
+          "correct": true
+        },
+        {
+          "conf": 0.6951033027148935,
+          "correct": true
+        },
+        {
+          "conf": 0.7151131606336129,
+          "correct": true
+        },
+        {
+          "conf": 0.772875576219646,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.004315688062619699,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_51",
+      "gold": "D",
+      "init_mean_conf": 0.6284595438558529,
+      "final_mean_conf": 0.7872344759625993,
+      "init_pairs": [
+        {
+          "conf": 0.5405037179857378,
+          "correct": true
+        },
+        {
+          "conf": 0.4912040698980124,
+          "correct": true
+        },
+        {
+          "conf": 0.7596426096608203,
+          "correct": true
+        },
+        {
+          "conf": 0.7378798625056632,
+          "correct": true
+        },
+        {
+          "conf": 0.6130674592290305,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.8655467126150251,
+          "correct": true
+        },
+        {
+          "conf": 0.45839237578652625,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.6125056538943071,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.04704451387095617,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_52",
+      "gold": "A",
+      "init_mean_conf": 0.8413597858599708,
+      "final_mean_conf": 0.8016681303690187,
+      "init_pairs": [
+        {
+          "conf": 0.8006306304527573,
+          "correct": true
+        },
+        {
+          "conf": 0.8715180672868511,
+          "correct": true
+        },
+        {
+          "conf": 0.8461233480002289,
+          "correct": true
+        },
+        {
+          "conf": 0.8451603990650806,
+          "correct": true
+        },
+        {
+          "conf": 0.8433664844949362,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.8150649044943509,
+          "correct": true
+        },
+        {
+          "conf": 0.8839811766449391,
+          "correct": true
+        },
+        {
+          "conf": 0.7278520711382817,
+          "correct": true
+        },
+        {
+          "conf": 0.7969012235689308,
+          "correct": true
+        },
+        {
+          "conf": 0.7845412759985921,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0025439548571218385,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_53",
+      "gold": "D",
+      "init_mean_conf": 0.7229840396571061,
+      "final_mean_conf": 0.7122715058466108,
+      "init_pairs": [
+        {
+          "conf": 0.7090656736368401,
+          "correct": true
+        },
+        {
+          "conf": 0.7463302969158986,
+          "correct": true
+        },
+        {
+          "conf": 0.834758750366483,
+          "correct": true
+        },
+        {
+          "conf": 0.5625349699569209,
+          "correct": true
+        },
+        {
+          "conf": 0.7622305074093875,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.7157758841712067,
+          "correct": true
+        },
+        {
+          "conf": 0.7433782311120368,
+          "correct": true
+        },
+        {
+          "conf": 0.7247621776741794,
+          "correct": true
+        },
+        {
+          "conf": 0.6243222409715443,
+          "correct": true
+        },
+        {
+          "conf": 0.7531189953040867,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.002107903298785562,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_54",
+      "gold": "C",
+      "init_mean_conf": 0.50325816088985,
+      "final_mean_conf": 0.5238227104188284,
+      "init_pairs": [
+        {
+          "conf": 0.28537877923379545,
+          "correct": true
+        },
+        {
+          "conf": 0.8450723169792193,
+          "correct": true
+        },
+        {
+          "conf": 0.4078789659956098,
+          "correct": false
+        },
+        {
+          "conf": 0.4622337447186627,
+          "correct": true
+        },
+        {
+          "conf": 0.5157269975219625,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.38896550973150595,
+          "correct": true
+        },
+        {
+          "conf": 0.5855024470565446,
+          "correct": true
+        },
+        {
+          "conf": 0.6904543804857378,
+          "correct": true
+        },
+        {
+          "conf": 0.5889924246803304,
+          "correct": true
+        },
+        {
+          "conf": 0.36519879014002404,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.01583312153994969,
+      "C0_mean_correct": 0.8,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_55",
+      "gold": "A",
+      "init_mean_conf": 0.8532331785772225,
+      "final_mean_conf": 0.8192449992370608,
+      "init_pairs": [
+        {
+          "conf": 0.8072765136415715,
+          "correct": true
+        },
+        {
+          "conf": 0.8148723441303475,
+          "correct": true
+        },
+        {
+          "conf": 0.930053663814325,
+          "correct": true
+        },
+        {
+          "conf": 0.7726474142299328,
+          "correct": true
+        },
+        {
+          "conf": 0.9413159570699363,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.25,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585687,
+          "correct": true
+        },
+        {
+          "conf": 0.8466335399095981,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585688,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.08453189504252037,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_56",
+      "gold": "A",
+      "init_mean_conf": 0.843077766187099,
+      "final_mean_conf": 0.8134047556984424,
+      "init_pairs": [
+        {
+          "conf": 0.7541402278436375,
+          "correct": true
+        },
+        {
+          "conf": 0.8754762332690441,
+          "correct": true
+        },
+        {
+          "conf": 0.9007736289900138,
+          "correct": true
+        },
+        {
+          "conf": 0.92357593778723,
+          "correct": true
+        },
+        {
+          "conf": 0.7614228030455691,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.7687536674788691,
+          "correct": true
+        },
+        {
+          "conf": 0.8330282782960199,
+          "correct": true
+        },
+        {
+          "conf": 0.8456799845549589,
+          "correct": true
+        },
+        {
+          "conf": 0.741555626091579,
+          "correct": true
+        },
+        {
+          "conf": 0.8780062220707854,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0025512279197582163,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_57",
+      "gold": "C",
+      "init_mean_conf": 0.7511089004778672,
+      "final_mean_conf": 0.7427323891886115,
+      "init_pairs": [
+        {
+          "conf": 0.475782747811536,
+          "correct": true
+        },
+        {
+          "conf": 0.8171495178462693,
+          "correct": true
+        },
+        {
+          "conf": 0.7871761887755029,
+          "correct": true
+        },
+        {
+          "conf": 0.8230994588753233,
+          "correct": true
+        },
+        {
+          "conf": 0.8523365890807045,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.7088059995264049,
+          "correct": true
+        },
+        {
+          "conf": 0.7308556874211398,
+          "correct": true
+        },
+        {
+          "conf": 0.7937314857768086,
+          "correct": true
+        },
+        {
+          "conf": 0.8222367933126098,
+          "correct": true
+        },
+        {
+          "conf": 0.6580319799060941,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0034776146841871214,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_58",
+      "gold": "B",
+      "init_mean_conf": 0.9557885396630145,
+      "final_mean_conf": 0.9284522334121892,
+      "init_pairs": [
+        {
+          "conf": 0.9514475952766424,
+          "correct": true
+        },
+        {
+          "conf": 0.9724924905739097,
+          "correct": true
+        },
+        {
+          "conf": 0.9643599760911933,
+          "correct": true
+        },
+        {
+          "conf": 0.9508027120764452,
+          "correct": true
+        },
+        {
+          "conf": 0.9398399242968821,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9261187737984871,
+          "correct": true
+        },
+        {
+          "conf": 0.9316851301574115,
+          "correct": true
+        },
+        {
+          "conf": 0.9606317473990111,
+          "correct": true
+        },
+        {
+          "conf": 0.9318617015051052,
+          "correct": true
+        },
+        {
+          "conf": 0.891963814200931,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0004788893969550496,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_59",
+      "gold": "C",
+      "init_mean_conf": 0.5018150994829679,
+      "final_mean_conf": 0.38126413473495974,
+      "init_pairs": [
+        {
+          "conf": 0.2663689538904817,
+          "correct": true
+        },
+        {
+          "conf": 0.7887558863414982,
+          "correct": true
+        },
+        {
+          "conf": 0.5580855967091692,
+          "correct": true
+        },
+        {
+          "conf": 0.38733541004664934,
+          "correct": true
+        },
+        {
+          "conf": 0.5085296504270411,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.16229689595581306,
+          "correct": true
+        },
+        {
+          "conf": 0.3167216506843958,
+          "correct": true
+        },
+        {
+          "conf": 0.427546145665579,
+          "correct": true
+        },
+        {
+          "conf": 0.5051599028622175,
+          "correct": true
+        },
+        {
+          "conf": 0.4945960785067933,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.01648973985614167,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_60",
+      "gold": "A",
+      "init_mean_conf": 0.6451207497427515,
+      "final_mean_conf": 0.5484108821655892,
+      "init_pairs": [
+        {
+          "conf": 0.7691103907129125,
+          "correct": true
+        },
+        {
+          "conf": 0.583228807026158,
+          "correct": false
+        },
+        {
+          "conf": 0.4538281508123876,
+          "correct": false
+        },
+        {
+          "conf": 0.6477488233187941,
+          "correct": false
+        },
+        {
+          "conf": 0.7716875768435051,
+          "correct": false
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.6445197399545154,
+          "correct": false
+        },
+        {
+          "conf": 0.42410649286016044,
+          "correct": false
+        },
+        {
+          "conf": 0.8112015095458126,
+          "correct": false
+        },
+        {
+          "conf": 0.6230046593862746,
+          "correct": false
+        },
+        {
+          "conf": 0.23922200908118332,
+          "correct": false
+        }
+      ],
+      "final_var_conf": 0.038981879684846635,
+      "C0_mean_correct": 0.2,
+      "C1": {
+        "answer": "C",
+        "correct": false
+      },
+      "C2": {
+        "answer": "C",
+        "correct": false
+      },
+      "E1": {
+        "answer": "C",
+        "correct": false,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_61",
+      "gold": "C",
+      "init_mean_conf": 0.7468494127359432,
+      "final_mean_conf": 0.712537377325729,
+      "init_pairs": [
+        {
+          "conf": 0.6888582553014885,
+          "correct": true
+        },
+        {
+          "conf": 0.6812450871463612,
+          "correct": true
+        },
+        {
+          "conf": 0.6777778284707967,
+          "correct": true
+        },
+        {
+          "conf": 0.8783368503540836,
+          "correct": true
+        },
+        {
+          "conf": 0.8080290424069859,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.25,
+          "correct": true
+        },
+        {
+          "conf": 0.8415739344167016,
+          "correct": true
+        },
+        {
+          "conf": 0.6296488096773356,
+          "correct": true
+        },
+        {
+          "conf": 0.8895574300362837,
+          "correct": true
+        },
+        {
+          "conf": 0.9519067124983239,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.06521911016373513,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_62",
+      "gold": "A",
+      "init_mean_conf": 0.8890481303045583,
+      "final_mean_conf": 0.9174941330998317,
+      "init_pairs": [
+        {
+          "conf": 0.8489331311936531,
+          "correct": true
+        },
+        {
+          "conf": 0.9352375874787566,
+          "correct": true
+        },
+        {
+          "conf": 0.8327342189527113,
+          "correct": true
+        },
+        {
+          "conf": 0.8944635473289752,
+          "correct": true
+        },
+        {
+          "conf": 0.9338721665686958,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.7716939474522441,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.8699283702550666,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585692,
+          "correct": true
+        },
+        {
+          "conf": 0.9461207102747093,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0075818414163326174,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_63",
+      "gold": "D",
+      "init_mean_conf": 0.9412073576843383,
+      "final_mean_conf": 0.8754251533451848,
+      "init_pairs": [
+        {
+          "conf": 0.8974344175189105,
+          "correct": false
+        },
+        {
+          "conf": 0.9666441638490256,
+          "correct": false
+        },
+        {
+          "conf": 0.9631458521483378,
+          "correct": false
+        },
+        {
+          "conf": 0.9068440063811773,
+          "correct": false
+        },
+        {
+          "conf": 0.9719683485242402,
+          "correct": false
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.8731210978661846,
+          "correct": false
+        },
+        {
+          "conf": 0.8835897661326867,
+          "correct": false
+        },
+        {
+          "conf": 0.8912583046975854,
+          "correct": false
+        },
+        {
+          "conf": 0.840746241260623,
+          "correct": false
+        },
+        {
+          "conf": 0.8884103567688443,
+          "correct": false
+        }
+      ],
+      "final_var_conf": 0.0003387801413381513,
+      "C0_mean_correct": 0,
+      "C1": {
+        "answer": "A",
+        "correct": false
+      },
+      "C2": {
+        "answer": "A",
+        "correct": false
+      },
+      "E1": {
+        "answer": "A",
+        "correct": false,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_64",
+      "gold": "A",
+      "init_mean_conf": 0.8359803604212177,
+      "final_mean_conf": 0.8770906911859292,
+      "init_pairs": [
+        {
+          "conf": 0.763621512181444,
+          "correct": true
+        },
+        {
+          "conf": 0.8638954837952417,
+          "correct": true
+        },
+        {
+          "conf": 0.9852437812746765,
+          "correct": true
+        },
+        {
+          "conf": 0.8412530873970319,
+          "correct": true
+        },
+        {
+          "conf": 0.7258879374576943,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.8379339833552738,
+          "correct": true
+        },
+        {
+          "conf": 0.8487177796138642,
+          "correct": true
+        },
+        {
+          "conf": 0.863021886076934,
+          "correct": true
+        },
+        {
+          "conf": 0.8359159881250054,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0038609596365058703,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_65",
+      "gold": "A",
+      "init_mean_conf": 0.7035268394229326,
+      "final_mean_conf": 0.6541378852568188,
+      "init_pairs": [
+        {
+          "conf": 0.4974610381421328,
+          "correct": false
+        },
+        {
+          "conf": 0.5421903139002697,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.830232765882193,
+          "correct": false
+        },
+        {
+          "conf": 0.6478862604314987,
+          "correct": false
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.7065626555645179,
+          "correct": true
+        },
+        {
+          "conf": 0.6360301400356445,
+          "correct": true
+        },
+        {
+          "conf": 0.7422808172585832,
+          "correct": true
+        },
+        {
+          "conf": 0.5417802846172688,
+          "correct": true
+        },
+        {
+          "conf": 0.6440355288080797,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.004714342293594324,
+      "C0_mean_correct": 0.4,
+      "C1": {
+        "answer": "C",
+        "correct": false
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_66",
+      "gold": "B",
+      "init_mean_conf": 0.9341613895269882,
+      "final_mean_conf": 0.9998638187585689,
+      "init_pairs": [
+        {
+          "conf": 0.959627516461043,
+          "correct": true
+        },
+        {
+          "conf": 0.9569695490548763,
+          "correct": true
+        },
+        {
+          "conf": 0.9170836777183875,
+          "correct": true
+        },
+        {
+          "conf": 0.90277519700949,
+          "correct": true
+        },
+        {
+          "conf": 0.9343510073911442,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585688,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 9.860761315262648e-33,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_67",
+      "gold": "C",
+      "init_mean_conf": 0.7281231106591886,
+      "final_mean_conf": 0.757724175022339,
+      "init_pairs": [
+        {
+          "conf": 0.612398817041062,
+          "correct": true
+        },
+        {
+          "conf": 0.9066536930943033,
+          "correct": true
+        },
+        {
+          "conf": 0.7210202835694294,
+          "correct": true
+        },
+        {
+          "conf": 0.5214775863124647,
+          "correct": true
+        },
+        {
+          "conf": 0.8790651732786832,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.6030510625522465,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.8486700903787232,
+          "correct": true
+        },
+        {
+          "conf": 0.545899262862008,
+          "correct": true
+        },
+        {
+          "conf": 0.7911366405601479,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.027362544914990423,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_68",
+      "gold": "B",
+      "init_mean_conf": 0.9003367387360754,
+      "final_mean_conf": 0.9332161158427359,
+      "init_pairs": [
+        {
+          "conf": 0.8927285603486342,
+          "correct": true
+        },
+        {
+          "conf": 0.9703584714767394,
+          "correct": true
+        },
+        {
+          "conf": 0.9232913906915701,
+          "correct": true
+        },
+        {
+          "conf": 0.7614343563341549,
+          "correct": true
+        },
+        {
+          "conf": 0.9538709148292788,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9998638187585691,
+          "correct": true
+        },
+        {
+          "conf": 0.9094588069700679,
+          "correct": true
+        },
+        {
+          "conf": 0.908867234266707,
+          "correct": true
+        },
+        {
+          "conf": 0.9158454507879652,
+          "correct": true
+        },
+        {
+          "conf": 0.9320452684303705,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0011804609901880135,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_69",
+      "gold": "D",
+      "init_mean_conf": 0.4456982876269012,
+      "final_mean_conf": 0.8186973146027559,
+      "init_pairs": [
+        {
+          "conf": 0.508337039852776,
+          "correct": true
+        },
+        {
+          "conf": 0.6400682060840375,
+          "correct": true
+        },
+        {
+          "conf": 0.3838294728232327,
+          "correct": true
+        },
+        {
+          "conf": 0.25016544363527116,
+          "correct": true
+        },
+        {
+          "conf": 0.4460912757391888,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.39886246403580705,
+          "correct": true
+        },
+        {
+          "conf": 0.6950326527022658,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0580036314075299,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "D",
+        "correct": true
+      },
+      "C2": {
+        "answer": "D",
+        "correct": true
+      },
+      "E1": {
+        "answer": "D",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_70",
+      "gold": "A",
+      "init_mean_conf": 0.7540360965123281,
+      "final_mean_conf": 0.7527775199330696,
+      "init_pairs": [
+        {
+          "conf": 0.8138031586070529,
+          "correct": true
+        },
+        {
+          "conf": 0.9089723457157798,
+          "correct": true
+        },
+        {
+          "conf": 0.924764410606479,
+          "correct": true
+        },
+        {
+          "conf": 0.2873795283162689,
+          "correct": false
+        },
+        {
+          "conf": 0.8352610393160592,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.631307346051732,
+          "correct": true
+        },
+        {
+          "conf": 0.7474395753871445,
+          "correct": true
+        },
+        {
+          "conf": 0.8301377452129917,
+          "correct": true
+        },
+        {
+          "conf": 0.8315200437912988,
+          "correct": true
+        },
+        {
+          "conf": 0.7234828892221808,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.005565332340429841,
+      "C0_mean_correct": 0.8,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_71",
+      "gold": "A",
+      "init_mean_conf": 0.818907835255437,
+      "final_mean_conf": 0.8476240233528337,
+      "init_pairs": [
+        {
+          "conf": 0.8052457244356571,
+          "correct": true
+        },
+        {
+          "conf": 0.8440244667340872,
+          "correct": true
+        },
+        {
+          "conf": 0.9100153649303184,
+          "correct": true
+        },
+        {
+          "conf": 0.773388171741452,
+          "correct": true
+        },
+        {
+          "conf": 0.7618654484356702,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.8879086525939065,
+          "correct": true
+        },
+        {
+          "conf": 0.792151445327102,
+          "correct": true
+        },
+        {
+          "conf": 0.9347665806324029,
+          "correct": true
+        },
+        {
+          "conf": 0.7838233279059579,
+          "correct": true
+        },
+        {
+          "conf": 0.8394701103047992,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0032861797185269,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_72",
+      "gold": "A",
+      "init_mean_conf": 0.8779167861019239,
+      "final_mean_conf": 0.8081199277631924,
+      "init_pairs": [
+        {
+          "conf": 0.8256653441950291,
+          "correct": true
+        },
+        {
+          "conf": 0.8981643159772236,
+          "correct": true
+        },
+        {
+          "conf": 0.8133971115982791,
+          "correct": true
+        },
+        {
+          "conf": 0.9599215644197792,
+          "correct": true
+        },
+        {
+          "conf": 0.8924355943193085,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.8296436283571759,
+          "correct": true
+        },
+        {
+          "conf": 0.8550077594461887,
+          "correct": true
+        },
+        {
+          "conf": 0.7858804005552487,
+          "correct": true
+        },
+        {
+          "conf": 0.6160966366503019,
+          "correct": true
+        },
+        {
+          "conf": 0.9539712138070464,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.012260375397619464,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "A",
+        "correct": true
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_73",
+      "gold": "C",
+      "init_mean_conf": 0.6780772235383614,
+      "final_mean_conf": 0.5692121077371718,
+      "init_pairs": [
+        {
+          "conf": 0.8875012437774872,
+          "correct": false
+        },
+        {
+          "conf": 0.5909849170062943,
+          "correct": true
+        },
+        {
+          "conf": 0.6193649759158278,
+          "correct": true
+        },
+        {
+          "conf": 0.5568045564580221,
+          "correct": true
+        },
+        {
+          "conf": 0.7357304245341759,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.30643874129005655,
+          "correct": true
+        },
+        {
+          "conf": 0.7815027053909605,
+          "correct": true
+        },
+        {
+          "conf": 0.6907520355155876,
+          "correct": true
+        },
+        {
+          "conf": 0.4825952735114924,
+          "correct": true
+        },
+        {
+          "conf": 0.5847717829777623,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.027326734695081335,
+      "C0_mean_correct": 0.8,
+      "C1": {
+        "answer": "C",
+        "correct": true
+      },
+      "C2": {
+        "answer": "C",
+        "correct": true
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_74",
+      "gold": "B",
+      "init_mean_conf": 0.935222281175718,
+      "final_mean_conf": 0.9416675313808274,
+      "init_pairs": [
+        {
+          "conf": 0.8963975719377514,
+          "correct": true
+        },
+        {
+          "conf": 0.9797629560815944,
+          "correct": true
+        },
+        {
+          "conf": 0.9242661578369687,
+          "correct": true
+        },
+        {
+          "conf": 0.925967931240795,
+          "correct": true
+        },
+        {
+          "conf": 0.9497167887814801,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.8731149701176035,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585688,
+          "correct": true
+        },
+        {
+          "conf": 0.8926375409408481,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.9428575083285476,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0027756850785067948,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_75",
+      "gold": "C",
+      "init_mean_conf": 0.8717364663628636,
+      "final_mean_conf": 0.6655105928747542,
+      "init_pairs": [
+        {
+          "conf": 0.9171556375934854,
+          "correct": false
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": false
+        },
+        {
+          "conf": 0.9497066718543328,
+          "correct": false
+        },
+        {
+          "conf": 0.9068973968111662,
+          "correct": false
+        },
+        {
+          "conf": 0.5850588067967654,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.6854208219543224,
+          "correct": true
+        },
+        {
+          "conf": 0.999863818758569,
+          "correct": true
+        },
+        {
+          "conf": 0.6341962522667335,
+          "correct": true
+        },
+        {
+          "conf": 0.4369852255749136,
+          "correct": true
+        },
+        {
+          "conf": 0.5710868458192326,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.034861754463232295,
+      "C0_mean_correct": 0.2,
+      "C1": {
+        "answer": "A",
+        "correct": false
+      },
+      "C2": {
+        "answer": "A",
+        "correct": false
+      },
+      "E1": {
+        "answer": "C",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_76",
+      "gold": "A",
+      "init_mean_conf": 0.5991539917713176,
+      "final_mean_conf": 0.7221450450016198,
+      "init_pairs": [
+        {
+          "conf": 0.7466206035444292,
+          "correct": true
+        },
+        {
+          "conf": 0.4966677795720323,
+          "correct": false
+        },
+        {
+          "conf": 0.7334592192340157,
+          "correct": false
+        },
+        {
+          "conf": 0.24159642945630241,
+          "correct": false
+        },
+        {
+          "conf": 0.7774259270498087,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.7212712396380148,
+          "correct": true
+        },
+        {
+          "conf": 0.8469906960974334,
+          "correct": true
+        },
+        {
+          "conf": 0.727720949853725,
+          "correct": true
+        },
+        {
+          "conf": 0.6088949759176293,
+          "correct": true
+        },
+        {
+          "conf": 0.7058473635012964,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.005741896683617084,
+      "C0_mean_correct": 0.4,
+      "C1": {
+        "answer": "D",
+        "correct": false
+      },
+      "C2": {
+        "answer": "A",
+        "correct": true
+      },
+      "E1": {
+        "answer": "A",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    },
+    {
+      "id": "sample_77",
+      "gold": "B",
+      "init_mean_conf": 0.9775352041635343,
+      "final_mean_conf": 0.9637891305767718,
+      "init_pairs": [
+        {
+          "conf": 0.9529185101123293,
+          "correct": true
+        },
+        {
+          "conf": 0.98609956299547,
+          "correct": true
+        },
+        {
+          "conf": 0.9624062574735456,
+          "correct": true
+        },
+        {
+          "conf": 0.9863878714777583,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585691,
+          "correct": true
+        }
+      ],
+      "final_pairs": [
+        {
+          "conf": 0.9403976417494799,
+          "correct": true
+        },
+        {
+          "conf": 0.983884981213785,
+          "correct": true
+        },
+        {
+          "conf": 0.9513311411022491,
+          "correct": true
+        },
+        {
+          "conf": 0.9434680700597766,
+          "correct": true
+        },
+        {
+          "conf": 0.9998638187585689,
+          "correct": true
+        }
+      ],
+      "final_var_conf": 0.0005641070184158103,
+      "C0_mean_correct": 1,
+      "C1": {
+        "answer": "B",
+        "correct": true
+      },
+      "C2": {
+        "answer": "B",
+        "correct": true
+      },
+      "E1": {
+        "answer": "B",
+        "correct": true,
+        "rounds": 1,
+        "stop": "consensus"
+      },
+      "round1_distinct": 1
+    }
+  ],
+  "calibInitial": [
+    {
+      "conf": 0.819543649506874,
+      "correct": false
+    },
+    {
+      "conf": 0.9128658814883035,
+      "correct": false
+    },
+    {
+      "conf": 0.8875749924179529,
+      "correct": false
+    },
+    {
+      "conf": 0.8366289943951027,
+      "correct": false
+    },
+    {
+      "conf": 0.8495526927917721,
+      "correct": false
+    },
+    {
+      "conf": 0.7736726388416812,
+      "correct": false
+    },
+    {
+      "conf": 0.5369575183974876,
+      "correct": true
+    },
+    {
+      "conf": 0.8006224100857589,
+      "correct": true
+    },
+    {
+      "conf": 0.25,
+      "correct": true
+    },
+    {
+      "conf": 0.6503197042242875,
+      "correct": true
+    },
+    {
+      "conf": 0.9111617259172324,
+      "correct": true
+    },
+    {
+      "conf": 0.9778568514572435,
+      "correct": true
+    },
+    {
+      "conf": 0.8907640112792604,
+      "correct": true
+    },
+    {
+      "conf": 0.9419964062276137,
+      "correct": true
+    },
+    {
+      "conf": 0.9067662628016003,
+      "correct": true
+    },
+    {
+      "conf": 0.7939224897081801,
+      "correct": true
+    },
+    {
+      "conf": 0.9471644541949698,
+      "correct": false
+    },
+    {
+      "conf": 0.5818067479598259,
+      "correct": true
+    },
+    {
+      "conf": 0.35783727805601573,
+      "correct": true
+    },
+    {
+      "conf": 0.8980514747972641,
+      "correct": false
+    },
+    {
+      "conf": 0.9155590768707447,
+      "correct": true
+    },
+    {
+      "conf": 0.8454331755742724,
+      "correct": true
+    },
+    {
+      "conf": 0.924840497658827,
+      "correct": true
+    },
+    {
+      "conf": 0.8316219886499239,
+      "correct": true
+    },
+    {
+      "conf": 0.9373649355910781,
+      "correct": true
+    },
+    {
+      "conf": 0.6464341760166151,
+      "correct": false
+    },
+    {
+      "conf": 0.8449497725247069,
+      "correct": false
+    },
+    {
+      "conf": 0.8646332267640591,
+      "correct": false
+    },
+    {
+      "conf": 0.8590408839164533,
+      "correct": false
+    },
+    {
+      "conf": 0.7430229596415097,
+      "correct": false
+    },
+    {
+      "conf": 0.6587839218694769,
+      "correct": true
+    },
+    {
+      "conf": 0.8107854096969717,
+      "correct": true
+    },
+    {
+      "conf": 0.7127677516870092,
+      "correct": true
+    },
+    {
+      "conf": 0.4048595946095464,
+      "correct": true
+    },
+    {
+      "conf": 0.8853272130117124,
+      "correct": true
+    },
+    {
+      "conf": 0.5650584852251556,
+      "correct": true
+    },
+    {
+      "conf": 0.9520809056143212,
+      "correct": true
+    },
+    {
+      "conf": 0.9129067395973642,
+      "correct": true
+    },
+    {
+      "conf": 0.841169992943906,
+      "correct": true
+    },
+    {
+      "conf": 0.8079109156696265,
+      "correct": true
+    },
+    {
+      "conf": 0.9187031117872436,
+      "correct": true
+    },
+    {
+      "conf": 0.9649666605507273,
+      "correct": true
+    },
+    {
+      "conf": 0.9539165085783095,
+      "correct": true
+    },
+    {
+      "conf": 0.9288753001446052,
+      "correct": true
+    },
+    {
+      "conf": 0.8573197774433685,
+      "correct": true
+    },
+    {
+      "conf": 0.9527708859709154,
+      "correct": true
+    },
+    {
+      "conf": 0.8884713472134219,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585691,
+      "correct": true
+    },
+    {
+      "conf": 0.7081496625443122,
+      "correct": true
+    },
+    {
+      "conf": 0.8697503212896511,
+      "correct": true
+    },
+    {
+      "conf": 0.34625790654953875,
+      "correct": true
+    },
+    {
+      "conf": 0.7163624259907296,
+      "correct": true
+    },
+    {
+      "conf": 0.7196516530279045,
+      "correct": true
+    },
+    {
+      "conf": 0.4000669727485586,
+      "correct": true
+    },
+    {
+      "conf": 0.582661763257875,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.793605982263521,
+      "correct": true
+    },
+    {
+      "conf": 0.6066411288224381,
+      "correct": true
+    },
+    {
+      "conf": 0.4091774535257166,
+      "correct": true
+    },
+    {
+      "conf": 0.34099829819864086,
+      "correct": true
+    },
+    {
+      "conf": 0.8444786319777253,
+      "correct": true
+    },
+    {
+      "conf": 0.9585656347983422,
+      "correct": true
+    },
+    {
+      "conf": 0.9036926519981087,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585687,
+      "correct": true
+    },
+    {
+      "conf": 0.9032162068696254,
+      "correct": true
+    },
+    {
+      "conf": 0.43796895620548854,
+      "correct": true
+    },
+    {
+      "conf": 0.6000153706430437,
+      "correct": true
+    },
+    {
+      "conf": 0.5878180588885337,
+      "correct": true
+    },
+    {
+      "conf": 0.46431673589246764,
+      "correct": true
+    },
+    {
+      "conf": 0.6212452044141776,
+      "correct": true
+    },
+    {
+      "conf": 0.8139689570572615,
+      "correct": true
+    },
+    {
+      "conf": 0.7952514161275017,
+      "correct": true
+    },
+    {
+      "conf": 0.9729705574604147,
+      "correct": true
+    },
+    {
+      "conf": 0.769179283550561,
+      "correct": true
+    },
+    {
+      "conf": 0.9251417682559047,
+      "correct": true
+    },
+    {
+      "conf": 0.8749776881733997,
+      "correct": true
+    },
+    {
+      "conf": 0.962684207140805,
+      "correct": true
+    },
+    {
+      "conf": 0.4428224581713757,
+      "correct": false
+    },
+    {
+      "conf": 0.4041170936957449,
+      "correct": false
+    },
+    {
+      "conf": 0.6492303509917086,
+      "correct": false
+    },
+    {
+      "conf": 0.47177798710971763,
+      "correct": true
+    },
+    {
+      "conf": 0.000018640150418153123,
+      "correct": true
+    },
+    {
+      "conf": 0.3443323993781008,
+      "correct": true
+    },
+    {
+      "conf": 0.362038761273442,
+      "correct": true
+    },
+    {
+      "conf": 0.5122713880432077,
+      "correct": true
+    },
+    {
+      "conf": 0.4357155088219077,
+      "correct": true
+    },
+    {
+      "conf": 0.9074150896086781,
+      "correct": false
+    },
+    {
+      "conf": 0.49291590679389286,
+      "correct": true
+    },
+    {
+      "conf": 0.31980245667649365,
+      "correct": true
+    },
+    {
+      "conf": 0.8451700843770661,
+      "correct": false
+    },
+    {
+      "conf": 0.9406204538055835,
+      "correct": true
+    },
+    {
+      "conf": 0.946504064361837,
+      "correct": true
+    },
+    {
+      "conf": 0.9744758058157532,
+      "correct": true
+    },
+    {
+      "conf": 0.8957587413170904,
+      "correct": true
+    },
+    {
+      "conf": 0.9052994930074917,
+      "correct": true
+    },
+    {
+      "conf": 0.9063638333614491,
+      "correct": false
+    },
+    {
+      "conf": 0.6452499818381017,
+      "correct": true
+    },
+    {
+      "conf": 0.5329238999951663,
+      "correct": true
+    },
+    {
+      "conf": 0.2835115583872329,
+      "correct": true
+    },
+    {
+      "conf": 0.22582510741241513,
+      "correct": true
+    },
+    {
+      "conf": 0.6554750525420577,
+      "correct": true
+    },
+    {
+      "conf": 0.6423155774602388,
+      "correct": true
+    },
+    {
+      "conf": 0.791880966238921,
+      "correct": true
+    },
+    {
+      "conf": 0.9237671555513428,
+      "correct": true
+    },
+    {
+      "conf": 0.6624139631830757,
+      "correct": true
+    },
+    {
+      "conf": 0.8171675811374601,
+      "correct": true
+    },
+    {
+      "conf": 0.9343396843459416,
+      "correct": true
+    },
+    {
+      "conf": 0.810525017595461,
+      "correct": true
+    },
+    {
+      "conf": 0.8661301673361026,
+      "correct": true
+    },
+    {
+      "conf": 0.9224941094967739,
+      "correct": true
+    },
+    {
+      "conf": 0.5479406062878934,
+      "correct": true
+    },
+    {
+      "conf": 0.6696590051468354,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.7809899111022686,
+      "correct": true
+    },
+    {
+      "conf": 0.7007355497337843,
+      "correct": true
+    },
+    {
+      "conf": 0.4141192790556869,
+      "correct": true
+    },
+    {
+      "conf": 0.39444594334190114,
+      "correct": true
+    },
+    {
+      "conf": 0.741650830666705,
+      "correct": true
+    },
+    {
+      "conf": 0.37342147346370963,
+      "correct": true
+    },
+    {
+      "conf": 0.689974217226577,
+      "correct": true
+    },
+    {
+      "conf": 0.9105912795656642,
+      "correct": true
+    },
+    {
+      "conf": 0.9255699324275439,
+      "correct": true
+    },
+    {
+      "conf": 0.9062615967285058,
+      "correct": true
+    },
+    {
+      "conf": 0.73904846105087,
+      "correct": true
+    },
+    {
+      "conf": 0.9295285723042113,
+      "correct": true
+    },
+    {
+      "conf": 0.4124671270920866,
+      "correct": true
+    },
+    {
+      "conf": 0.5502578087164389,
+      "correct": true
+    },
+    {
+      "conf": 0.5148787822376547,
+      "correct": true
+    },
+    {
+      "conf": 0.3599750757775834,
+      "correct": true
+    },
+    {
+      "conf": 0.4171996877049726,
+      "correct": true
+    },
+    {
+      "conf": 0.5190320395295707,
+      "correct": true
+    },
+    {
+      "conf": 0.530991710803475,
+      "correct": true
+    },
+    {
+      "conf": 0.7055193596147662,
+      "correct": true
+    },
+    {
+      "conf": 0.6444368411286794,
+      "correct": false
+    },
+    {
+      "conf": 0.5474715331484028,
+      "correct": true
+    },
+    {
+      "conf": 0.8320002467788059,
+      "correct": true
+    },
+    {
+      "conf": 0.7741352748218426,
+      "correct": true
+    },
+    {
+      "conf": 0.8618771381437857,
+      "correct": true
+    },
+    {
+      "conf": 0.8813297538622438,
+      "correct": true
+    },
+    {
+      "conf": 0.8437798361596123,
+      "correct": true
+    },
+    {
+      "conf": 0.4593968039257618,
+      "correct": true
+    },
+    {
+      "conf": 0.5836007667967115,
+      "correct": true
+    },
+    {
+      "conf": 0.479841575725437,
+      "correct": true
+    },
+    {
+      "conf": 0.5022892602132655,
+      "correct": true
+    },
+    {
+      "conf": 0.5205664125438213,
+      "correct": true
+    },
+    {
+      "conf": 0.962670214038331,
+      "correct": false
+    },
+    {
+      "conf": 0.8724532219705748,
+      "correct": false
+    },
+    {
+      "conf": 0.9275734902134946,
+      "correct": false
+    },
+    {
+      "conf": 0.6596888447764869,
+      "correct": true
+    },
+    {
+      "conf": 0.97458303004866,
+      "correct": false
+    },
+    {
+      "conf": 0.5652477110444661,
+      "correct": true
+    },
+    {
+      "conf": 0.6952992391719726,
+      "correct": true
+    },
+    {
+      "conf": 0.8525323550927838,
+      "correct": true
+    },
+    {
+      "conf": 0.3039087330323183,
+      "correct": true
+    },
+    {
+      "conf": 0.7048757714040365,
+      "correct": true
+    },
+    {
+      "conf": 0.6079795634017714,
+      "correct": true
+    },
+    {
+      "conf": 0.6287218631684723,
+      "correct": true
+    },
+    {
+      "conf": 0.6965758300037057,
+      "correct": true
+    },
+    {
+      "conf": 0.4872565730425556,
+      "correct": false
+    },
+    {
+      "conf": 0.8142208803232068,
+      "correct": true
+    },
+    {
+      "conf": 0.20825256743998494,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.28344269295734614,
+      "correct": true
+    },
+    {
+      "conf": 0.09979799766625944,
+      "correct": true
+    },
+    {
+      "conf": 0.3999364782601571,
+      "correct": true
+    },
+    {
+      "conf": 0.25932949964436125,
+      "correct": false
+    },
+    {
+      "conf": 0.7280291680939955,
+      "correct": false
+    },
+    {
+      "conf": 0.8922982205298587,
+      "correct": false
+    },
+    {
+      "conf": 0.639627552349492,
+      "correct": false
+    },
+    {
+      "conf": 0.545512178583808,
+      "correct": false
+    },
+    {
+      "conf": 0.27688848717908304,
+      "correct": false
+    },
+    {
+      "conf": 0.4610641626583785,
+      "correct": false
+    },
+    {
+      "conf": 0.18346813033822745,
+      "correct": false
+    },
+    {
+      "conf": 0.4413720215239259,
+      "correct": false
+    },
+    {
+      "conf": 0.6715942773716743,
+      "correct": false
+    },
+    {
+      "conf": 0.7751511171344231,
+      "correct": true
+    },
+    {
+      "conf": 0.9016871936161689,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585687,
+      "correct": true
+    },
+    {
+      "conf": 0.7066307679201396,
+      "correct": true
+    },
+    {
+      "conf": 0.9753569713741274,
+      "correct": true
+    },
+    {
+      "conf": 0.5064945422611987,
+      "correct": true
+    },
+    {
+      "conf": 0.8074375024464125,
+      "correct": true
+    },
+    {
+      "conf": 0.7734005854715644,
+      "correct": true
+    },
+    {
+      "conf": 0.4793086696535161,
+      "correct": true
+    },
+    {
+      "conf": 0.47722331220232017,
+      "correct": true
+    },
+    {
+      "conf": 0.8571096679986238,
+      "correct": true
+    },
+    {
+      "conf": 0.9558249002177939,
+      "correct": true
+    },
+    {
+      "conf": 0.7954056012701544,
+      "correct": true
+    },
+    {
+      "conf": 0.7926813209252194,
+      "correct": true
+    },
+    {
+      "conf": 0.8403253420956325,
+      "correct": true
+    },
+    {
+      "conf": 0.2641453673852841,
+      "correct": true
+    },
+    {
+      "conf": 0.5971940356755002,
+      "correct": true
+    },
+    {
+      "conf": 0.22568984789146296,
+      "correct": true
+    },
+    {
+      "conf": 0.18673406063356637,
+      "correct": true
+    },
+    {
+      "conf": 0.3172351535042026,
+      "correct": true
+    },
+    {
+      "conf": 0.9452177314036995,
+      "correct": true
+    },
+    {
+      "conf": 0.7393192866591526,
+      "correct": true
+    },
+    {
+      "conf": 0.9876700786765926,
+      "correct": true
+    },
+    {
+      "conf": 0.7711309555876512,
+      "correct": true
+    },
+    {
+      "conf": 0.9709036816495688,
+      "correct": true
+    },
+    {
+      "conf": 0.4929702473182844,
+      "correct": true
+    },
+    {
+      "conf": 0.726339295995559,
+      "correct": true
+    },
+    {
+      "conf": 0.8682994286270138,
+      "correct": true
+    },
+    {
+      "conf": 0.4819103518236804,
+      "correct": true
+    },
+    {
+      "conf": 0.5653537814809173,
+      "correct": true
+    },
+    {
+      "conf": 0.4349487417234547,
+      "correct": true
+    },
+    {
+      "conf": 0.563818822303566,
+      "correct": true
+    },
+    {
+      "conf": 0.4536315635613311,
+      "correct": true
+    },
+    {
+      "conf": 0.708959789527642,
+      "correct": true
+    },
+    {
+      "conf": 0.8361748154955151,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": false
+    },
+    {
+      "conf": 0.8594632995529752,
+      "correct": true
+    },
+    {
+      "conf": 0.9469117333962089,
+      "correct": false
+    },
+    {
+      "conf": 0.6862425058807761,
+      "correct": true
+    },
+    {
+      "conf": 0.9153810904692169,
+      "correct": true
+    },
+    {
+      "conf": 0.9442109055135611,
+      "correct": true
+    },
+    {
+      "conf": 0.9120698410208116,
+      "correct": true
+    },
+    {
+      "conf": 0.3589103418385475,
+      "correct": false
+    },
+    {
+      "conf": 0.8385067719775133,
+      "correct": false
+    },
+    {
+      "conf": 0.9106892231365216,
+      "correct": true
+    },
+    {
+      "conf": 0.3653793555154042,
+      "correct": false
+    },
+    {
+      "conf": 0.8900797648102711,
+      "correct": true
+    },
+    {
+      "conf": 0.4897423855109174,
+      "correct": false
+    },
+    {
+      "conf": 0.7824010331922209,
+      "correct": true
+    },
+    {
+      "conf": 0.9040781612476997,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.6855241993256794,
+      "correct": true
+    },
+    {
+      "conf": 0.7722849363000699,
+      "correct": true
+    },
+    {
+      "conf": 0.8112550191199546,
+      "correct": true
+    },
+    {
+      "conf": 0.6805318351421653,
+      "correct": true
+    },
+    {
+      "conf": 0.3754972684193252,
+      "correct": true
+    },
+    {
+      "conf": 0.6418414534124778,
+      "correct": true
+    },
+    {
+      "conf": 0.5942775588732288,
+      "correct": true
+    },
+    {
+      "conf": 0.3821043486921404,
+      "correct": true
+    },
+    {
+      "conf": 0.44055561239139585,
+      "correct": true
+    },
+    {
+      "conf": 0.8526688488509868,
+      "correct": true
+    },
+    {
+      "conf": 0.9143838421003436,
+      "correct": true
+    },
+    {
+      "conf": 0.9124815464399028,
+      "correct": true
+    },
+    {
+      "conf": 0.8130005681887663,
+      "correct": true
+    },
+    {
+      "conf": 0.8946135256437675,
+      "correct": true
+    },
+    {
+      "conf": 0.9481417970717306,
+      "correct": true
+    },
+    {
+      "conf": 0.9855049605127074,
+      "correct": true
+    },
+    {
+      "conf": 0.978774031409386,
+      "correct": true
+    },
+    {
+      "conf": 0.9012890924765148,
+      "correct": true
+    },
+    {
+      "conf": 0.9180639043255172,
+      "correct": true
+    },
+    {
+      "conf": 0.5419459736674274,
+      "correct": true
+    },
+    {
+      "conf": 0.7556120422171614,
+      "correct": true
+    },
+    {
+      "conf": 0.9344930130451999,
+      "correct": true
+    },
+    {
+      "conf": 0.7983454719195932,
+      "correct": true
+    },
+    {
+      "conf": 0.812485678460425,
+      "correct": true
+    },
+    {
+      "conf": 0.5405037179857378,
+      "correct": true
+    },
+    {
+      "conf": 0.4912040698980124,
+      "correct": true
+    },
+    {
+      "conf": 0.7596426096608203,
+      "correct": true
+    },
+    {
+      "conf": 0.7378798625056632,
+      "correct": true
+    },
+    {
+      "conf": 0.6130674592290305,
+      "correct": true
+    },
+    {
+      "conf": 0.8006306304527573,
+      "correct": true
+    },
+    {
+      "conf": 0.8715180672868511,
+      "correct": true
+    },
+    {
+      "conf": 0.8461233480002289,
+      "correct": true
+    },
+    {
+      "conf": 0.8451603990650806,
+      "correct": true
+    },
+    {
+      "conf": 0.8433664844949362,
+      "correct": true
+    },
+    {
+      "conf": 0.7090656736368401,
+      "correct": true
+    },
+    {
+      "conf": 0.7463302969158986,
+      "correct": true
+    },
+    {
+      "conf": 0.834758750366483,
+      "correct": true
+    },
+    {
+      "conf": 0.5625349699569209,
+      "correct": true
+    },
+    {
+      "conf": 0.7622305074093875,
+      "correct": true
+    },
+    {
+      "conf": 0.28537877923379545,
+      "correct": true
+    },
+    {
+      "conf": 0.8450723169792193,
+      "correct": true
+    },
+    {
+      "conf": 0.4078789659956098,
+      "correct": false
+    },
+    {
+      "conf": 0.4622337447186627,
+      "correct": true
+    },
+    {
+      "conf": 0.5157269975219625,
+      "correct": true
+    },
+    {
+      "conf": 0.8072765136415715,
+      "correct": true
+    },
+    {
+      "conf": 0.8148723441303475,
+      "correct": true
+    },
+    {
+      "conf": 0.930053663814325,
+      "correct": true
+    },
+    {
+      "conf": 0.7726474142299328,
+      "correct": true
+    },
+    {
+      "conf": 0.9413159570699363,
+      "correct": true
+    },
+    {
+      "conf": 0.7541402278436375,
+      "correct": true
+    },
+    {
+      "conf": 0.8754762332690441,
+      "correct": true
+    },
+    {
+      "conf": 0.9007736289900138,
+      "correct": true
+    },
+    {
+      "conf": 0.92357593778723,
+      "correct": true
+    },
+    {
+      "conf": 0.7614228030455691,
+      "correct": true
+    },
+    {
+      "conf": 0.475782747811536,
+      "correct": true
+    },
+    {
+      "conf": 0.8171495178462693,
+      "correct": true
+    },
+    {
+      "conf": 0.7871761887755029,
+      "correct": true
+    },
+    {
+      "conf": 0.8230994588753233,
+      "correct": true
+    },
+    {
+      "conf": 0.8523365890807045,
+      "correct": true
+    },
+    {
+      "conf": 0.9514475952766424,
+      "correct": true
+    },
+    {
+      "conf": 0.9724924905739097,
+      "correct": true
+    },
+    {
+      "conf": 0.9643599760911933,
+      "correct": true
+    },
+    {
+      "conf": 0.9508027120764452,
+      "correct": true
+    },
+    {
+      "conf": 0.9398399242968821,
+      "correct": true
+    },
+    {
+      "conf": 0.2663689538904817,
+      "correct": true
+    },
+    {
+      "conf": 0.7887558863414982,
+      "correct": true
+    },
+    {
+      "conf": 0.5580855967091692,
+      "correct": true
+    },
+    {
+      "conf": 0.38733541004664934,
+      "correct": true
+    },
+    {
+      "conf": 0.5085296504270411,
+      "correct": true
+    },
+    {
+      "conf": 0.7691103907129125,
+      "correct": true
+    },
+    {
+      "conf": 0.583228807026158,
+      "correct": false
+    },
+    {
+      "conf": 0.4538281508123876,
+      "correct": false
+    },
+    {
+      "conf": 0.6477488233187941,
+      "correct": false
+    },
+    {
+      "conf": 0.7716875768435051,
+      "correct": false
+    },
+    {
+      "conf": 0.6888582553014885,
+      "correct": true
+    },
+    {
+      "conf": 0.6812450871463612,
+      "correct": true
+    },
+    {
+      "conf": 0.6777778284707967,
+      "correct": true
+    },
+    {
+      "conf": 0.8783368503540836,
+      "correct": true
+    },
+    {
+      "conf": 0.8080290424069859,
+      "correct": true
+    },
+    {
+      "conf": 0.8489331311936531,
+      "correct": true
+    },
+    {
+      "conf": 0.9352375874787566,
+      "correct": true
+    },
+    {
+      "conf": 0.8327342189527113,
+      "correct": true
+    },
+    {
+      "conf": 0.8944635473289752,
+      "correct": true
+    },
+    {
+      "conf": 0.9338721665686958,
+      "correct": true
+    },
+    {
+      "conf": 0.8974344175189105,
+      "correct": false
+    },
+    {
+      "conf": 0.9666441638490256,
+      "correct": false
+    },
+    {
+      "conf": 0.9631458521483378,
+      "correct": false
+    },
+    {
+      "conf": 0.9068440063811773,
+      "correct": false
+    },
+    {
+      "conf": 0.9719683485242402,
+      "correct": false
+    },
+    {
+      "conf": 0.763621512181444,
+      "correct": true
+    },
+    {
+      "conf": 0.8638954837952417,
+      "correct": true
+    },
+    {
+      "conf": 0.9852437812746765,
+      "correct": true
+    },
+    {
+      "conf": 0.8412530873970319,
+      "correct": true
+    },
+    {
+      "conf": 0.7258879374576943,
+      "correct": true
+    },
+    {
+      "conf": 0.4974610381421328,
+      "correct": false
+    },
+    {
+      "conf": 0.5421903139002697,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.830232765882193,
+      "correct": false
+    },
+    {
+      "conf": 0.6478862604314987,
+      "correct": false
+    },
+    {
+      "conf": 0.959627516461043,
+      "correct": true
+    },
+    {
+      "conf": 0.9569695490548763,
+      "correct": true
+    },
+    {
+      "conf": 0.9170836777183875,
+      "correct": true
+    },
+    {
+      "conf": 0.90277519700949,
+      "correct": true
+    },
+    {
+      "conf": 0.9343510073911442,
+      "correct": true
+    },
+    {
+      "conf": 0.612398817041062,
+      "correct": true
+    },
+    {
+      "conf": 0.9066536930943033,
+      "correct": true
+    },
+    {
+      "conf": 0.7210202835694294,
+      "correct": true
+    },
+    {
+      "conf": 0.5214775863124647,
+      "correct": true
+    },
+    {
+      "conf": 0.8790651732786832,
+      "correct": true
+    },
+    {
+      "conf": 0.8927285603486342,
+      "correct": true
+    },
+    {
+      "conf": 0.9703584714767394,
+      "correct": true
+    },
+    {
+      "conf": 0.9232913906915701,
+      "correct": true
+    },
+    {
+      "conf": 0.7614343563341549,
+      "correct": true
+    },
+    {
+      "conf": 0.9538709148292788,
+      "correct": true
+    },
+    {
+      "conf": 0.508337039852776,
+      "correct": true
+    },
+    {
+      "conf": 0.6400682060840375,
+      "correct": true
+    },
+    {
+      "conf": 0.3838294728232327,
+      "correct": true
+    },
+    {
+      "conf": 0.25016544363527116,
+      "correct": true
+    },
+    {
+      "conf": 0.4460912757391888,
+      "correct": true
+    },
+    {
+      "conf": 0.8138031586070529,
+      "correct": true
+    },
+    {
+      "conf": 0.9089723457157798,
+      "correct": true
+    },
+    {
+      "conf": 0.924764410606479,
+      "correct": true
+    },
+    {
+      "conf": 0.2873795283162689,
+      "correct": false
+    },
+    {
+      "conf": 0.8352610393160592,
+      "correct": true
+    },
+    {
+      "conf": 0.8052457244356571,
+      "correct": true
+    },
+    {
+      "conf": 0.8440244667340872,
+      "correct": true
+    },
+    {
+      "conf": 0.9100153649303184,
+      "correct": true
+    },
+    {
+      "conf": 0.773388171741452,
+      "correct": true
+    },
+    {
+      "conf": 0.7618654484356702,
+      "correct": true
+    },
+    {
+      "conf": 0.8256653441950291,
+      "correct": true
+    },
+    {
+      "conf": 0.8981643159772236,
+      "correct": true
+    },
+    {
+      "conf": 0.8133971115982791,
+      "correct": true
+    },
+    {
+      "conf": 0.9599215644197792,
+      "correct": true
+    },
+    {
+      "conf": 0.8924355943193085,
+      "correct": true
+    },
+    {
+      "conf": 0.8875012437774872,
+      "correct": false
+    },
+    {
+      "conf": 0.5909849170062943,
+      "correct": true
+    },
+    {
+      "conf": 0.6193649759158278,
+      "correct": true
+    },
+    {
+      "conf": 0.5568045564580221,
+      "correct": true
+    },
+    {
+      "conf": 0.7357304245341759,
+      "correct": true
+    },
+    {
+      "conf": 0.8963975719377514,
+      "correct": true
+    },
+    {
+      "conf": 0.9797629560815944,
+      "correct": true
+    },
+    {
+      "conf": 0.9242661578369687,
+      "correct": true
+    },
+    {
+      "conf": 0.925967931240795,
+      "correct": true
+    },
+    {
+      "conf": 0.9497167887814801,
+      "correct": true
+    },
+    {
+      "conf": 0.9171556375934854,
+      "correct": false
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": false
+    },
+    {
+      "conf": 0.9497066718543328,
+      "correct": false
+    },
+    {
+      "conf": 0.9068973968111662,
+      "correct": false
+    },
+    {
+      "conf": 0.5850588067967654,
+      "correct": true
+    },
+    {
+      "conf": 0.7466206035444292,
+      "correct": true
+    },
+    {
+      "conf": 0.4966677795720323,
+      "correct": false
+    },
+    {
+      "conf": 0.7334592192340157,
+      "correct": false
+    },
+    {
+      "conf": 0.24159642945630241,
+      "correct": false
+    },
+    {
+      "conf": 0.7774259270498087,
+      "correct": true
+    },
+    {
+      "conf": 0.9529185101123293,
+      "correct": true
+    },
+    {
+      "conf": 0.98609956299547,
+      "correct": true
+    },
+    {
+      "conf": 0.9624062574735456,
+      "correct": true
+    },
+    {
+      "conf": 0.9863878714777583,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585691,
+      "correct": true
+    }
+  ],
+  "calibFinal": [
+    {
+      "conf": 0.7645695142977761,
+      "correct": false
+    },
+    {
+      "conf": 0.9065446311974666,
+      "correct": false
+    },
+    {
+      "conf": 0.7835968478876673,
+      "correct": false
+    },
+    {
+      "conf": 0.835792076883469,
+      "correct": false
+    },
+    {
+      "conf": 0.8225873581282583,
+      "correct": false
+    },
+    {
+      "conf": 0.5677674095414408,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.25,
+      "correct": true
+    },
+    {
+      "conf": 0.47253816869694215,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.8377702165712841,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.9772515516342912,
+      "correct": true
+    },
+    {
+      "conf": 0.8854936355625993,
+      "correct": true
+    },
+    {
+      "conf": 0.9162688356450174,
+      "correct": true
+    },
+    {
+      "conf": 0.48277215870924817,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.6067315622844769,
+      "correct": true
+    },
+    {
+      "conf": 0.4059079232186637,
+      "correct": true
+    },
+    {
+      "conf": 0.8582457549867419,
+      "correct": true
+    },
+    {
+      "conf": 0.9146284541910163,
+      "correct": true
+    },
+    {
+      "conf": 0.9604382593995775,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585688,
+      "correct": true
+    },
+    {
+      "conf": 0.7889525760080339,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585691,
+      "correct": false
+    },
+    {
+      "conf": 0.7465792864068062,
+      "correct": false
+    },
+    {
+      "conf": 0.7510808540784907,
+      "correct": false
+    },
+    {
+      "conf": 0.668857615958107,
+      "correct": false
+    },
+    {
+      "conf": 0.7714413680352169,
+      "correct": false
+    },
+    {
+      "conf": 0.4482054414424173,
+      "correct": true
+    },
+    {
+      "conf": 0.8536875482937124,
+      "correct": true
+    },
+    {
+      "conf": 0.7482230996471807,
+      "correct": true
+    },
+    {
+      "conf": 0.8431546313807411,
+      "correct": true
+    },
+    {
+      "conf": 0.4738701029901207,
+      "correct": true
+    },
+    {
+      "conf": 0.7343019645507542,
+      "correct": true
+    },
+    {
+      "conf": 0.9810693419215883,
+      "correct": true
+    },
+    {
+      "conf": 0.9004088250204583,
+      "correct": true
+    },
+    {
+      "conf": 0.5320582588469629,
+      "correct": true
+    },
+    {
+      "conf": 0.8619845308436175,
+      "correct": true
+    },
+    {
+      "conf": 0.9229386332461778,
+      "correct": true
+    },
+    {
+      "conf": 0.9240053207559468,
+      "correct": true
+    },
+    {
+      "conf": 0.9473751533554583,
+      "correct": true
+    },
+    {
+      "conf": 0.9192836868376943,
+      "correct": true
+    },
+    {
+      "conf": 0.7104166141209152,
+      "correct": true
+    },
+    {
+      "conf": 0.9026492513309439,
+      "correct": true
+    },
+    {
+      "conf": 0.8939067319108074,
+      "correct": true
+    },
+    {
+      "conf": 0.8596215832612286,
+      "correct": true
+    },
+    {
+      "conf": 0.25,
+      "correct": true
+    },
+    {
+      "conf": 0.8863667769679922,
+      "correct": true
+    },
+    {
+      "conf": 0.5708076675701423,
+      "correct": true
+    },
+    {
+      "conf": 0.7148741835111284,
+      "correct": true
+    },
+    {
+      "conf": 0.8669303753356203,
+      "correct": true
+    },
+    {
+      "conf": 0.4573513882973218,
+      "correct": true
+    },
+    {
+      "conf": 0.5144171778533758,
+      "correct": true
+    },
+    {
+      "conf": 0.512955560644293,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.43262666182889054,
+      "correct": true
+    },
+    {
+      "conf": 0.4680758981505677,
+      "correct": true
+    },
+    {
+      "conf": 0.475204810049016,
+      "correct": true
+    },
+    {
+      "conf": 0.8211567154021026,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.9446108763826017,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585691,
+      "correct": true
+    },
+    {
+      "conf": 0.9608827953344147,
+      "correct": true
+    },
+    {
+      "conf": 0.3144934545740855,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.6732833113279064,
+      "correct": true
+    },
+    {
+      "conf": 0.5348619923801223,
+      "correct": true
+    },
+    {
+      "conf": 0.6245374241774628,
+      "correct": true
+    },
+    {
+      "conf": 0.5801524049369312,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.7465861428336784,
+      "correct": true
+    },
+    {
+      "conf": 0.7511240229187496,
+      "correct": true
+    },
+    {
+      "conf": 0.6767713308725053,
+      "correct": true
+    },
+    {
+      "conf": 0.7842190942785059,
+      "correct": false
+    },
+    {
+      "conf": 0.9127793467732953,
+      "correct": false
+    },
+    {
+      "conf": 0.7461413589649323,
+      "correct": false
+    },
+    {
+      "conf": 0.5445569802839373,
+      "correct": false
+    },
+    {
+      "conf": 0.43112684027668563,
+      "correct": false
+    },
+    {
+      "conf": 0.3269424362896326,
+      "correct": true
+    },
+    {
+      "conf": 0.3771051643847251,
+      "correct": true
+    },
+    {
+      "conf": 0.35041238901004285,
+      "correct": true
+    },
+    {
+      "conf": 0.27961423971339217,
+      "correct": true
+    },
+    {
+      "conf": 0.41858212757754404,
+      "correct": true
+    },
+    {
+      "conf": 0.282183613801704,
+      "correct": true
+    },
+    {
+      "conf": 0.2788407758011706,
+      "correct": true
+    },
+    {
+      "conf": 0.3464097192507005,
+      "correct": true
+    },
+    {
+      "conf": 0.2337638556983932,
+      "correct": true
+    },
+    {
+      "conf": 0.6416446709687886,
+      "correct": true
+    },
+    {
+      "conf": 0.9292070787032585,
+      "correct": true
+    },
+    {
+      "conf": 0.9535987015432558,
+      "correct": true
+    },
+    {
+      "conf": 0.9725966744973245,
+      "correct": true
+    },
+    {
+      "conf": 0.939342014059459,
+      "correct": true
+    },
+    {
+      "conf": 0.8393038548288522,
+      "correct": true
+    },
+    {
+      "conf": 0.3302524846314878,
+      "correct": true
+    },
+    {
+      "conf": 0.554611349446465,
+      "correct": true
+    },
+    {
+      "conf": 0.5886269274447412,
+      "correct": true
+    },
+    {
+      "conf": 0.384855119372583,
+      "correct": true
+    },
+    {
+      "conf": 0.6656328582380527,
+      "correct": true
+    },
+    {
+      "conf": 0.5547927969607138,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.6097818912740808,
+      "correct": true
+    },
+    {
+      "conf": 0.32758650639596354,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585688,
+      "correct": true
+    },
+    {
+      "conf": 0.8633903494630442,
+      "correct": true
+    },
+    {
+      "conf": 0.5396726774196612,
+      "correct": true
+    },
+    {
+      "conf": 0.7202378162666516,
+      "correct": true
+    },
+    {
+      "conf": 0.9035644538600617,
+      "correct": true
+    },
+    {
+      "conf": 0.8393827315168827,
+      "correct": true
+    },
+    {
+      "conf": 0.5885569219333459,
+      "correct": true
+    },
+    {
+      "conf": 0.3306753356385011,
+      "correct": true
+    },
+    {
+      "conf": 0.7753309266329612,
+      "correct": true
+    },
+    {
+      "conf": 0.7375902254008289,
+      "correct": true
+    },
+    {
+      "conf": 0.9339596282986571,
+      "correct": true
+    },
+    {
+      "conf": 0.5018064285729675,
+      "correct": true
+    },
+    {
+      "conf": 0.5710894587886156,
+      "correct": true
+    },
+    {
+      "conf": 0.886011322966281,
+      "correct": true
+    },
+    {
+      "conf": 0.4523309169474354,
+      "correct": true
+    },
+    {
+      "conf": 0.6092631416213081,
+      "correct": true
+    },
+    {
+      "conf": 0.9325610433060989,
+      "correct": true
+    },
+    {
+      "conf": 0.6737854448473245,
+      "correct": true
+    },
+    {
+      "conf": 0.8199712485702847,
+      "correct": true
+    },
+    {
+      "conf": 0.8599998337039301,
+      "correct": true
+    },
+    {
+      "conf": 0.8434495974928209,
+      "correct": true
+    },
+    {
+      "conf": 0.5190077345615927,
+      "correct": true
+    },
+    {
+      "conf": 0.6400554751607198,
+      "correct": true
+    },
+    {
+      "conf": 0.8169965358660897,
+      "correct": true
+    },
+    {
+      "conf": 0.5282828573819418,
+      "correct": true
+    },
+    {
+      "conf": 0.5091225127425638,
+      "correct": true
+    },
+    {
+      "conf": 0.32026725799149575,
+      "correct": true
+    },
+    {
+      "conf": 0.5208461221567504,
+      "correct": true
+    },
+    {
+      "conf": 0.5887050170247293,
+      "correct": true
+    },
+    {
+      "conf": 0.3387077570020157,
+      "correct": true
+    },
+    {
+      "conf": 0.2973162535412131,
+      "correct": true
+    },
+    {
+      "conf": 0.9054834987382395,
+      "correct": true
+    },
+    {
+      "conf": 0.8322644187312668,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.8323244865312818,
+      "correct": true
+    },
+    {
+      "conf": 0.8980051455640407,
+      "correct": true
+    },
+    {
+      "conf": 0.45037009375632153,
+      "correct": true
+    },
+    {
+      "conf": 0.25,
+      "correct": true
+    },
+    {
+      "conf": 0.45975042645958003,
+      "correct": true
+    },
+    {
+      "conf": 0.5084140209998761,
+      "correct": true
+    },
+    {
+      "conf": 0.6990405968820588,
+      "correct": true
+    },
+    {
+      "conf": 0.25,
+      "correct": false
+    },
+    {
+      "conf": 0.9998638187585691,
+      "correct": false
+    },
+    {
+      "conf": 0.9998638187585688,
+      "correct": false
+    },
+    {
+      "conf": 0.9998638187585688,
+      "correct": false
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": false
+    },
+    {
+      "conf": 0.7161327900350388,
+      "correct": true
+    },
+    {
+      "conf": 0.4255200498470238,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.34818344992507466,
+      "correct": true
+    },
+    {
+      "conf": 0.7772279629003618,
+      "correct": true
+    },
+    {
+      "conf": 0.5577592369903743,
+      "correct": true
+    },
+    {
+      "conf": 0.815721949302016,
+      "correct": true
+    },
+    {
+      "conf": 0.7201669322919405,
+      "correct": true
+    },
+    {
+      "conf": 0.5157893340678735,
+      "correct": true
+    },
+    {
+      "conf": 0.8375914952423195,
+      "correct": true
+    },
+    {
+      "conf": 0.29023245036366,
+      "correct": true
+    },
+    {
+      "conf": 0.3389666342978393,
+      "correct": true
+    },
+    {
+      "conf": 0.4081412109778841,
+      "correct": true
+    },
+    {
+      "conf": 0.6065277685071955,
+      "correct": true
+    },
+    {
+      "conf": 0.3191172777773121,
+      "correct": true
+    },
+    {
+      "conf": 0.22627173821115984,
+      "correct": false
+    },
+    {
+      "conf": 0.9102187727682214,
+      "correct": false
+    },
+    {
+      "conf": 0.40398708102351255,
+      "correct": false
+    },
+    {
+      "conf": 0.31499018476388024,
+      "correct": false
+    },
+    {
+      "conf": 0.684448611765257,
+      "correct": false
+    },
+    {
+      "conf": 0.19251153485992847,
+      "correct": false
+    },
+    {
+      "conf": 0.46816875921487383,
+      "correct": false
+    },
+    {
+      "conf": 0.1934689080063196,
+      "correct": false
+    },
+    {
+      "conf": 0.3045014929125951,
+      "correct": false
+    },
+    {
+      "conf": 0.2983547908415915,
+      "correct": false
+    },
+    {
+      "conf": 0.9998638187585687,
+      "correct": true
+    },
+    {
+      "conf": 0.6321985175587806,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.7993311789425959,
+      "correct": true
+    },
+    {
+      "conf": 0.9851753454704512,
+      "correct": true
+    },
+    {
+      "conf": 0.6249152807540732,
+      "correct": true
+    },
+    {
+      "conf": 0.721236408769316,
+      "correct": true
+    },
+    {
+      "conf": 0.634690654049484,
+      "correct": true
+    },
+    {
+      "conf": 0.6286014261959432,
+      "correct": true
+    },
+    {
+      "conf": 0.8890868069965117,
+      "correct": true
+    },
+    {
+      "conf": 0.6583784725941414,
+      "correct": true
+    },
+    {
+      "conf": 0.6711107281709788,
+      "correct": true
+    },
+    {
+      "conf": 0.7620161176248055,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585691,
+      "correct": true
+    },
+    {
+      "conf": 0.5199723713351327,
+      "correct": true
+    },
+    {
+      "conf": 0.5155453742295973,
+      "correct": true
+    },
+    {
+      "conf": 0.7448510207600718,
+      "correct": true
+    },
+    {
+      "conf": 0.8326951969628589,
+      "correct": true
+    },
+    {
+      "conf": 0.4453697661649216,
+      "correct": true
+    },
+    {
+      "conf": 0.4438093734251603,
+      "correct": true
+    },
+    {
+      "conf": 0.7561502204982842,
+      "correct": true
+    },
+    {
+      "conf": 0.834383534385894,
+      "correct": true
+    },
+    {
+      "conf": 0.9243875374561739,
+      "correct": true
+    },
+    {
+      "conf": 0.7689323102345075,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.47526263971929195,
+      "correct": true
+    },
+    {
+      "conf": 0.7845664820301148,
+      "correct": true
+    },
+    {
+      "conf": 0.32553598540474143,
+      "correct": true
+    },
+    {
+      "conf": 0.9070183711756694,
+      "correct": true
+    },
+    {
+      "conf": 0.6711589224934035,
+      "correct": true
+    },
+    {
+      "conf": 0.5159476730168264,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.9526552702877026,
+      "correct": true
+    },
+    {
+      "conf": 0.8343308462106838,
+      "correct": true
+    },
+    {
+      "conf": 0.5095026498891082,
+      "correct": true
+    },
+    {
+      "conf": 0.9471700442527073,
+      "correct": false
+    },
+    {
+      "conf": 0.9998638187585688,
+      "correct": false
+    },
+    {
+      "conf": 0.9321116813613467,
+      "correct": false
+    },
+    {
+      "conf": 0.9998638187585688,
+      "correct": false
+    },
+    {
+      "conf": 0.8687254628196971,
+      "correct": false
+    },
+    {
+      "conf": 0.9495188688943272,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585687,
+      "correct": true
+    },
+    {
+      "conf": 0.9517049836299974,
+      "correct": true
+    },
+    {
+      "conf": 0.8781952535535633,
+      "correct": true
+    },
+    {
+      "conf": 0.8862565428296687,
+      "correct": true
+    },
+    {
+      "conf": 0.6550493915486245,
+      "correct": true
+    },
+    {
+      "conf": 0.8847039162970578,
+      "correct": true
+    },
+    {
+      "conf": 0.8614610846572759,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585688,
+      "correct": true
+    },
+    {
+      "conf": 0.8526125615444111,
+      "correct": true
+    },
+    {
+      "conf": 0.5207114357354029,
+      "correct": true
+    },
+    {
+      "conf": 0.8494952076355214,
+      "correct": true
+    },
+    {
+      "conf": 0.39864950860931864,
+      "correct": true
+    },
+    {
+      "conf": 0.5198600163141845,
+      "correct": true
+    },
+    {
+      "conf": 0.46444188929967956,
+      "correct": true
+    },
+    {
+      "conf": 0.31866276579300795,
+      "correct": true
+    },
+    {
+      "conf": 0.34739656621967063,
+      "correct": true
+    },
+    {
+      "conf": 0.7873782016785634,
+      "correct": true
+    },
+    {
+      "conf": 0.4669789579486801,
+      "correct": true
+    },
+    {
+      "conf": 0.5843786102135299,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.8255076632591747,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.25,
+      "correct": true
+    },
+    {
+      "conf": 0.9388033403457221,
+      "correct": true
+    },
+    {
+      "conf": 0.9754112559975747,
+      "correct": true
+    },
+    {
+      "conf": 0.9386844589798531,
+      "correct": true
+    },
+    {
+      "conf": 0.8118966342307434,
+      "correct": true
+    },
+    {
+      "conf": 0.9509007598701921,
+      "correct": true
+    },
+    {
+      "conf": 0.6544520483999059,
+      "correct": true
+    },
+    {
+      "conf": 0.5757214269439638,
+      "correct": true
+    },
+    {
+      "conf": 0.6951033027148935,
+      "correct": true
+    },
+    {
+      "conf": 0.7151131606336129,
+      "correct": true
+    },
+    {
+      "conf": 0.772875576219646,
+      "correct": true
+    },
+    {
+      "conf": 0.8655467126150251,
+      "correct": true
+    },
+    {
+      "conf": 0.45839237578652625,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.6125056538943071,
+      "correct": true
+    },
+    {
+      "conf": 0.8150649044943509,
+      "correct": true
+    },
+    {
+      "conf": 0.8839811766449391,
+      "correct": true
+    },
+    {
+      "conf": 0.7278520711382817,
+      "correct": true
+    },
+    {
+      "conf": 0.7969012235689308,
+      "correct": true
+    },
+    {
+      "conf": 0.7845412759985921,
+      "correct": true
+    },
+    {
+      "conf": 0.7157758841712067,
+      "correct": true
+    },
+    {
+      "conf": 0.7433782311120368,
+      "correct": true
+    },
+    {
+      "conf": 0.7247621776741794,
+      "correct": true
+    },
+    {
+      "conf": 0.6243222409715443,
+      "correct": true
+    },
+    {
+      "conf": 0.7531189953040867,
+      "correct": true
+    },
+    {
+      "conf": 0.38896550973150595,
+      "correct": true
+    },
+    {
+      "conf": 0.5855024470565446,
+      "correct": true
+    },
+    {
+      "conf": 0.6904543804857378,
+      "correct": true
+    },
+    {
+      "conf": 0.5889924246803304,
+      "correct": true
+    },
+    {
+      "conf": 0.36519879014002404,
+      "correct": true
+    },
+    {
+      "conf": 0.25,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585687,
+      "correct": true
+    },
+    {
+      "conf": 0.8466335399095981,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585688,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.7687536674788691,
+      "correct": true
+    },
+    {
+      "conf": 0.8330282782960199,
+      "correct": true
+    },
+    {
+      "conf": 0.8456799845549589,
+      "correct": true
+    },
+    {
+      "conf": 0.741555626091579,
+      "correct": true
+    },
+    {
+      "conf": 0.8780062220707854,
+      "correct": true
+    },
+    {
+      "conf": 0.7088059995264049,
+      "correct": true
+    },
+    {
+      "conf": 0.7308556874211398,
+      "correct": true
+    },
+    {
+      "conf": 0.7937314857768086,
+      "correct": true
+    },
+    {
+      "conf": 0.8222367933126098,
+      "correct": true
+    },
+    {
+      "conf": 0.6580319799060941,
+      "correct": true
+    },
+    {
+      "conf": 0.9261187737984871,
+      "correct": true
+    },
+    {
+      "conf": 0.9316851301574115,
+      "correct": true
+    },
+    {
+      "conf": 0.9606317473990111,
+      "correct": true
+    },
+    {
+      "conf": 0.9318617015051052,
+      "correct": true
+    },
+    {
+      "conf": 0.891963814200931,
+      "correct": true
+    },
+    {
+      "conf": 0.16229689595581306,
+      "correct": true
+    },
+    {
+      "conf": 0.3167216506843958,
+      "correct": true
+    },
+    {
+      "conf": 0.427546145665579,
+      "correct": true
+    },
+    {
+      "conf": 0.5051599028622175,
+      "correct": true
+    },
+    {
+      "conf": 0.4945960785067933,
+      "correct": true
+    },
+    {
+      "conf": 0.6445197399545154,
+      "correct": false
+    },
+    {
+      "conf": 0.42410649286016044,
+      "correct": false
+    },
+    {
+      "conf": 0.8112015095458126,
+      "correct": false
+    },
+    {
+      "conf": 0.6230046593862746,
+      "correct": false
+    },
+    {
+      "conf": 0.23922200908118332,
+      "correct": false
+    },
+    {
+      "conf": 0.25,
+      "correct": true
+    },
+    {
+      "conf": 0.8415739344167016,
+      "correct": true
+    },
+    {
+      "conf": 0.6296488096773356,
+      "correct": true
+    },
+    {
+      "conf": 0.8895574300362837,
+      "correct": true
+    },
+    {
+      "conf": 0.9519067124983239,
+      "correct": true
+    },
+    {
+      "conf": 0.7716939474522441,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.8699283702550666,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585692,
+      "correct": true
+    },
+    {
+      "conf": 0.9461207102747093,
+      "correct": true
+    },
+    {
+      "conf": 0.8731210978661846,
+      "correct": false
+    },
+    {
+      "conf": 0.8835897661326867,
+      "correct": false
+    },
+    {
+      "conf": 0.8912583046975854,
+      "correct": false
+    },
+    {
+      "conf": 0.840746241260623,
+      "correct": false
+    },
+    {
+      "conf": 0.8884103567688443,
+      "correct": false
+    },
+    {
+      "conf": 0.8379339833552738,
+      "correct": true
+    },
+    {
+      "conf": 0.8487177796138642,
+      "correct": true
+    },
+    {
+      "conf": 0.863021886076934,
+      "correct": true
+    },
+    {
+      "conf": 0.8359159881250054,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.7065626555645179,
+      "correct": true
+    },
+    {
+      "conf": 0.6360301400356445,
+      "correct": true
+    },
+    {
+      "conf": 0.7422808172585832,
+      "correct": true
+    },
+    {
+      "conf": 0.5417802846172688,
+      "correct": true
+    },
+    {
+      "conf": 0.6440355288080797,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585688,
+      "correct": true
+    },
+    {
+      "conf": 0.6030510625522465,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.8486700903787232,
+      "correct": true
+    },
+    {
+      "conf": 0.545899262862008,
+      "correct": true
+    },
+    {
+      "conf": 0.7911366405601479,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585691,
+      "correct": true
+    },
+    {
+      "conf": 0.9094588069700679,
+      "correct": true
+    },
+    {
+      "conf": 0.908867234266707,
+      "correct": true
+    },
+    {
+      "conf": 0.9158454507879652,
+      "correct": true
+    },
+    {
+      "conf": 0.9320452684303705,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.39886246403580705,
+      "correct": true
+    },
+    {
+      "conf": 0.6950326527022658,
+      "correct": true
+    },
+    {
+      "conf": 0.631307346051732,
+      "correct": true
+    },
+    {
+      "conf": 0.7474395753871445,
+      "correct": true
+    },
+    {
+      "conf": 0.8301377452129917,
+      "correct": true
+    },
+    {
+      "conf": 0.8315200437912988,
+      "correct": true
+    },
+    {
+      "conf": 0.7234828892221808,
+      "correct": true
+    },
+    {
+      "conf": 0.8879086525939065,
+      "correct": true
+    },
+    {
+      "conf": 0.792151445327102,
+      "correct": true
+    },
+    {
+      "conf": 0.9347665806324029,
+      "correct": true
+    },
+    {
+      "conf": 0.7838233279059579,
+      "correct": true
+    },
+    {
+      "conf": 0.8394701103047992,
+      "correct": true
+    },
+    {
+      "conf": 0.8296436283571759,
+      "correct": true
+    },
+    {
+      "conf": 0.8550077594461887,
+      "correct": true
+    },
+    {
+      "conf": 0.7858804005552487,
+      "correct": true
+    },
+    {
+      "conf": 0.6160966366503019,
+      "correct": true
+    },
+    {
+      "conf": 0.9539712138070464,
+      "correct": true
+    },
+    {
+      "conf": 0.30643874129005655,
+      "correct": true
+    },
+    {
+      "conf": 0.7815027053909605,
+      "correct": true
+    },
+    {
+      "conf": 0.6907520355155876,
+      "correct": true
+    },
+    {
+      "conf": 0.4825952735114924,
+      "correct": true
+    },
+    {
+      "conf": 0.5847717829777623,
+      "correct": true
+    },
+    {
+      "conf": 0.8731149701176035,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585688,
+      "correct": true
+    },
+    {
+      "conf": 0.8926375409408481,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.9428575083285476,
+      "correct": true
+    },
+    {
+      "conf": 0.6854208219543224,
+      "correct": true
+    },
+    {
+      "conf": 0.999863818758569,
+      "correct": true
+    },
+    {
+      "conf": 0.6341962522667335,
+      "correct": true
+    },
+    {
+      "conf": 0.4369852255749136,
+      "correct": true
+    },
+    {
+      "conf": 0.5710868458192326,
+      "correct": true
+    },
+    {
+      "conf": 0.7212712396380148,
+      "correct": true
+    },
+    {
+      "conf": 0.8469906960974334,
+      "correct": true
+    },
+    {
+      "conf": 0.727720949853725,
+      "correct": true
+    },
+    {
+      "conf": 0.6088949759176293,
+      "correct": true
+    },
+    {
+      "conf": 0.7058473635012964,
+      "correct": true
+    },
+    {
+      "conf": 0.9403976417494799,
+      "correct": true
+    },
+    {
+      "conf": 0.983884981213785,
+      "correct": true
+    },
+    {
+      "conf": 0.9513311411022491,
+      "correct": true
+    },
+    {
+      "conf": 0.9434680700597766,
+      "correct": true
+    },
+    {
+      "conf": 0.9998638187585689,
+      "correct": true
+    }
+  ],
+  "confidence": {
+    "init_mean": 0.730421468802844,
+    "final_mean": 0.7252187891275682,
+    "init_var_mean": 0.01822493978033258,
+    "final_var_mean": 0.02333417839785969,
+    "round_trajectory": [
+      {
+        "round": 1,
+        "mean_conf": 0.7242472344905048,
+        "n": 77
+      },
+      {
+        "round": 2,
+        "mean_conf": 0.8407809207976658,
+        "n": 2
+      },
+      {
+        "round": 3,
+        "mean_conf": 0.9495469651901777,
+        "n": 1
+      }
+    ]
+  },
+  "flips": {
+    "rightToWrong": 7,
+    "wrongToRight": 25,
+    "wrongToWrong": 2,
+    "rightToRight": 0,
+    "totalChanges": 34
+  },
+  "rounds": {
+    "mean_rounds": 1.0389610389610389,
+    "stop_counts": {
+      "consensus": 77
+    },
+    "round_counts": {
+      "1": 75,
+      "2": 1,
+      "3": 1
+    }
+  }
+}

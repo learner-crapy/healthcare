@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_77",
+  "roster": "study",
+  "question": "A 62-year old female comes to the physician because of vaginal spotting and urinary urgency for the past 4 days. She has had no fever, abdominal pain, or diarrhea. Menopause occurred at 52 years of age. Her last Pap smear 1 year ago was normal. She has hypertension, hypercholesterolemia, and diabetes. Medications include atorvastatin, hydrochlorothiazide, metformin, and aspirin. She is sexually active with her husband. Her temperature is 37°C (98.6°F), pulse is 95/min, respirations are 12/min, and blood pressure is 155/65 mm Hg. Pelvic exam demonstrates a 4 x 3 cm firm, immobile erythematous mass on the right inner vaginal wall. Which of the following is the most appropriate next step in management?",
+  "options": {
+    "A": "Pap smear",
+    "B": "Biopsy of the mass",
+    "C": "Incision and drainage",
+    "D": "Urine gonorrhea and chlamydia testing"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.9529185101123293,
+        "seq_confidence": 0.5229759870392936,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.98609956299547,
+        "seq_confidence": 0.5519344034169057,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.9624062574735456,
+        "seq_confidence": 0.5922000040420091,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.9863878714777583,
+        "seq_confidence": 0.5605048167737446,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.9998638187585691,
+        "seq_confidence": 0.6009789043114631,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.9775352041635343,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.9775352041635343
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.9717240090007475,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.9403976417494799,
+              "seq_confidence": 0.556420302851429,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **AGREE** with the panel’s recommendation of a biopsy (Option B). In a post‑menopausal woman with vaginal spotting, a firm, immobile, erythematous mass strongly suggests invasive squamous cell carcinoma; histologic confirmation is the definitive next step fo"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.983884981213785,
+              "seq_confidence": 0.5455864527425145,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I’m a cardiologist, so this case falls outside my specialty; a gynecologist or a specialist in women’s health should ultimately manage the patient. Given the clinical picture—post‑menopausal woman with vaginal spotting, a firm, immobile, erythematous mass on t"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9513311411022491,
+              "seq_confidence": 0.5834360926758795,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **AGREE** with the panel’s recommendation of a biopsy (Option B). In a post‑menopausal woman with vaginal spotting, a 4 × 3 cm firm, immobile, erythematous lesion on the inner vaginal wall is classic for invasive squamous cell carcinoma of the vagina. A Pap "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.9434680700597766,
+              "seq_confidence": 0.6282701182191315,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **AGREE** with the panel’s recommendation of a biopsy (Option B). In a post‑menopausal woman with vaginal spotting, a firm, immobile, erythematous mass on the inner vaginal wall is highly suspicious for invasive squamous cell carcinoma. A Pap smear, while us"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.566277814967366,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **AGREE** that the best next step is a biopsy of the mass (Option B). The lesion’s characteristics—firm, immobile, erythematous, >4 cm—are classic for invasive vaginal squamous cell carcinoma in a post‑menopausal woman, for whom routine cervical Pap smears a"
+            }
+          ],
+          "round_confidence": 4.818945652883859,
+          "mean_confidence": 0.9637891305767718,
+          "var_confidence": 0.0005641070184158103,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "**Synthesis:**  \nAll five specialists concur that the most appropriate next step is **biopsy of the mass (Option B)**. They agree that the patient’s post‑menopausal status, vaginal spotting, and a firm, immobile, erythematous lesion strongly suggest an invasive vaginal carcinoma rather than a benign or infectious process. A Pap smear, while useful for routine cervical screening, would not reliably sample the mass or provide histologic confirmation. Incision and drainage are reserved for abscesses, and STI testing is irrelevant to a solid, fixed lesion. The consensus is that histologic diagnosis is essential to confirm malignancy, stage the disease, and guide definitive therapy (surgery, radiation, or chemotherapy).\n\n**Agreement:**  \n- All specialists recognize the mass’s characteristics (firm, immobile, erythematous) as highly suspicious for malignancy.  \n- All agree that a tissue diagnosis is the priority before any definitive management.  \n- All reject incision/drainage and STI testing as inappropriate first steps.\n\n**Disagreement:**  \nNone; the panel is unanimous.\n\n**Strongest Supporting Argument:**  \nThe lesion’s appearance (firm, immobile, erythematous) in a post‑menopausal woman is the classic presentation of vaginal squamous cell carcinoma; therefore, obtaining a biopsy provides definitive histologic confirmation and is required for staging and treatment planning.\n\n**Strongest Opposing Argument:**  \nNone; no specialist presents a viable counterpoint to the biopsy recommendation.\n\n**Tentative Group Answer (non‑binding):**  \nBiopsy of the mass.\n\n**Final Answer: B**"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9637891305767718,
+        "correct": true
+      }
+    }
+  }
+}

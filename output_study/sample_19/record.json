@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_19",
+  "roster": "study",
+  "question": "A 29-year-old man presents to the emergency department due to central chest pain over the past 3 days which is constant and unrelated to exertion. The pain is sharp, severe, increases when lying down, and improves with leaning forward. The pain also radiates to his shoulders and neck. The patient has no past medical history. He has smoked 10 cigarettes per day for the past 7 years and occasionally drinks alcohol. He presents with vital signs: blood pressure 110/70 mm Hg, regular radial pulse of 95/min, and temperature 37.3°C (99.1°F). On physical exam, a scratching sound of to-and-from character is audible over the left sternal border at end-expiration with the patient leaning forward. His chest X-ray is normal and ECG is shown in the picture. Which of the following is the optimal therapy for this patient?",
+  "options": {
+    "A": "Indomethacin +/- omeprazole",
+    "B": "Ibuprofen + colchicine +/- omeprazole",
+    "C": "Pericardiocentesis",
+    "D": "Pericardiectomy"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.9406204538055835,
+        "seq_confidence": 0.6180539637003079,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.946504064361837,
+        "seq_confidence": 0.599684153682882,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.9744758058157532,
+        "seq_confidence": 0.6775631982987513,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.8957587413170904,
+        "seq_confidence": 0.5927833926506411,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.9052994930074917,
+        "seq_confidence": 0.6676344011307944,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.9325317116615512,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.9325317116615512
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.9179933434277844,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.9292070787032585,
+              "seq_confidence": 0.5736532211674092,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree that the patient has uncomplicated acute pericarditis. The classic sharp, pleuritic pain relieved by leaning forward, friction‑rub, normal vitals, normal CXR, and the ECG changes (diffuse ST‑segment elevations with PR depression) confirm the diagnosis "
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.9535987015432558,
+              "seq_confidence": 0.6094496557131498,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s consensus. The clinical picture—sharp, pleuritic pain relieved by leaning forward, friction‑rub, diffuse ST elevation with PR depression, normal vitals and CXR, no tamponade—confirms uncomplicated acute pericarditis. First‑line therapy"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9725966744973245,
+              "seq_confidence": 0.6134357287100702,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s consensus that this patient has uncomplicated acute pericarditis and that first‑line therapy is an NSAID plus colchicine. Ibuprofen, in combination with colchicine, has demonstrated superior efficacy in shortening symptom duration,"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.939342014059459,
+              "seq_confidence": 0.6584178218736754,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the presentation is classic uncomplicated acute pericarditis, and that invasive procedures are unnecessary in the absence of tamponade or constrictive physiology. The strongest opposing argument cites indomethacin’s efficacy. While indomethaci"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.8393038548288522,
+              "seq_confidence": 0.5933325632176937,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s consensus that this patient has uncomplicated acute pericarditis and that the optimal first‑line therapy is an NSAID plus colchicine. Randomized trials (e.g., the COLCHICINE‑PERICARDITIS study) demonstrate that ibuprofen combined w"
+            }
+          ],
+          "round_confidence": 4.63404832363215,
+          "mean_confidence": 0.9268096647264301,
+          "var_confidence": 0.0021268353793491256,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "**Synthesis:**  \nAll five specialists independently identified the patient’s presentation—sharp pleuritic chest pain worse supine, relieved by leaning forward, a friction‑rub, normal vitals and chest X‑ray, and the characteristic ECG pattern—as classic, uncomplicated acute pericarditis. They all agreed that invasive interventions (pericardiocentesis or pericardiectomy) are unnecessary in the absence of tamponade or constrictive physiology.  \n\nThe panel’s consensus was that first‑line therapy is a non‑steroidal anti‑inflammatory drug (NSAID) plus colchicine, with proton‑pump inhibitor (omeprazole) used selectively for gastric protection. The reasoning is supported by:\n\n- **Strongest supporting argument:** Randomized trials show that ibuprofen combined with colchicine shortens symptom duration, reduces recurrence rates, and has a favorable gastrointestinal safety profile compared with indomethacin alone (Option A).  \n- **Strongest opposing argument:** Indomethacin (Option A) is an effective NSAID for pericarditis, but evidence favors ibuprofen due to fewer GI adverse events and a larger body of supportive studies; thus, it is considered less optimal.  \n\n**Agreement:**  \n- Diagnosis of uncomplicated acute pericarditis.  \n- No indication for pericardiocentesis or pericardiectomy.  \n- NSAID plus colchicine as optimal medical therapy.  \n- Omeprazole use optional for gastric protection.  \n\n**Disagreement:** None.  \n\n**Tentative group answer:** **B. Ibuprofen + colchicine ± omeprazole**.  \n\nFinal Answer: B"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9268096647264301,
+        "correct": true
+      }
+    }
+  }
+}

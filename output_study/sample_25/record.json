@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_25",
+  "roster": "study",
+  "question": "A 6-year-old boy is brought to the emergency department by his mother for worsening wheezing and shortness of breath over the past day. He has not had a fever, cough, vomiting, or diarrhea. He has asthma and eczema. He uses a glucocorticoid inhaler and an albuterol inhaler but has missed his medications for the past week while on vacation. He appears uncomfortable. His temperature is 36°C (96.8°F), pulse is 120/min, respirations are 40/min, and blood pressure is 100/80. Expiratory and inspiratory wheezing is heard throughout both lung fields. There are moderate intercostal and subcostal retractions and a decreased inspiratory to expiratory ratio. Nebulized albuterol and ipratropium treatments and intravenous methylprednisolone are given in the emergency department for a presumed asthma exacerbation. One hour later, the child is limp and lethargic. Magnesium sulfate is administered. His temperature is 36°C (96.8°F), pulse is 150/min, respirations are 22/min, and blood pressure is 100/70. No wheezing is heard on repeat pulmonary examination. Which of the following is the most appropriate next step in management?",
+  "options": {
+    "A": "Intubate with mechanical ventilation",
+    "B": "Perform needle thoracostomy at the 2nd intercostal space",
+    "C": "Perform bronchoscopy",
+    "D": "Provide additional dose of methylprednisolone"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.9105912795656642,
+        "seq_confidence": 0.45513705099700225,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.9255699324275439,
+        "seq_confidence": 0.5348599284756669,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.9062615967285058,
+        "seq_confidence": 0.47579533778682437,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.73904846105087,
+        "seq_confidence": 0.4708483712780338,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.9295285723042113,
+        "seq_confidence": 0.5137034863015552,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8821999684153591,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.8821999684153591
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.8226741529661918,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.9325610433060989,
+              "seq_confidence": 0.5553554440954954,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the panel’s choice of intubation (Option A). The abrupt loss of wheezing (silent chest) after aggressive bronchodilator and steroid therapy is a classic red flag for imminent respiratory failure in status asthmaticus. The patient’s limpness, letha"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.6737854448473245,
+              "seq_confidence": 0.45703595374083733,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I’m a cardiologist, and this scenario falls under pediatric emergency medicine and pediatric pulmonology rather than cardiology. I recommend that the patient be evaluated by a pediatric emergency physician or pediatric pulmonologist, who can assess for respira"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.8199712485702847,
+              "seq_confidence": 0.5827203214550576,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s choice of intubation and mechanical ventilation. The child’s abrupt loss of wheezing (“silent chest”) after aggressive bronchodilator therapy, combined with limpness, lethargy, tachycardia, and a normal respiratory rate, signals impend"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.8599998337039301,
+              "seq_confidence": 0.551280710941037,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that intubation and mechanical ventilation is the next step. The sudden loss of wheezing (“silent chest”) after aggressive bronchodilator therapy, coupled with marked lethargy, limpness, and a rapid heart rate, is a classic red flag for imminent re"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.8434495974928209,
+              "seq_confidence": 0.5394404909466471,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s choice of intubation (Option A). In status asthmaticus, the abrupt disappearance of wheezes (“silent chest”) after maximal bronchodilator and steroid therapy is a well‑documented red flag for impending respiratory failure. The chil"
+            }
+          ],
+          "round_confidence": 4.129767167920459,
+          "mean_confidence": 0.8259534335840918,
+          "var_confidence": 0.007204267779402675,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis**\n\nAll five specialists (General Practitioner, Cardiologist, Neurologist, Emergency Physician, Evidence‑Based Medicine) converge on the same conclusion: the patient’s most pressing issue is acute neurologic depression with impending respiratory failure, most plausibly due to magnesium sulfate toxicity. The lack of wheezing (“silent chest”) after aggressive bronchodilator therapy is interpreted as a classic red flag for impending airway obstruction and hypoventilation, rather than recovery. Accordingly, each panelist recommends securing the airway and instituting mechanical ventilation.\n\n| Aspect | Consensus | Divergence |\n|--------|-----------|------------|\n| **Primary pathology** | Magnesium‑induced neuromuscular paralysis / impending respiratory failure | None |\n| **Immediate intervention** | Intubation with mechanical ventilation (Option A) | None |\n| **Other options (B‑D)** | All considered inappropriate for the clinical picture | None |\n\n**Strongest Supporting Argument**  \n- Magnesium sulfate at the dose used for status asthmaticus can cause profound CNS depression, loss of reflexes, and paralysis of respiratory muscles. The patient’s limpness, lethargy, tachycardia, and absence of wheezing together indicate that spontaneous ventilation is no longer adequate. Securing the airway with intubation and providing controlled ventilation is the definitive, reversible treatment that prevents hypoxia, hypercapnia, and cardiac arrest.\n\n**Strongest Opposing Argument**  \n- One could argue that the patient is not currently hypoxic or hypercapnic (SpO₂ and ABG data are not provided), so that a brief observation period might suffice. However, the classic “silent chest” sign in status asthmaticus is a harbinger of imminent respiratory failure, and waiting risks irreversible brain injury or death. This counter‑argument is therefore weak compared to the safety net offered by early intubation.\n\n**Proposed Tentative Group Answer**  \n- The panel would proceed with intubation and mechanical ventilation (Option A) as the next step in management.\n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8259534335840918,
+        "correct": true
+      }
+    }
+  }
+}

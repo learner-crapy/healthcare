@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_55",
+  "roster": "study",
+  "question": "A 61-year-old man with schizophrenia in a locked inpatient psychiatry unit was observed making an unusual smacking motion with his lips, pursing his mouth, and blinking excessively. These symptoms started slowly about 2 weeks ago and have become more pronounced, but they do not seem to bother the patient. He resides in an inpatient psychiatric facility where he has been successfully treated with haloperidol for the past several months. His physical exam and vitals are within normal limits. Which of the following accurately describes his symptoms?",
+  "options": {
+    "A": "Tardive dyskinesia",
+    "B": "Acute dystonia",
+    "C": "Pseudoparkinsonism",
+    "D": "Palsy"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.8072765136415715,
+        "seq_confidence": 0.5788388875915501,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.8148723441303475,
+        "seq_confidence": 0.6106408244023769,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.930053663814325,
+        "seq_confidence": 0.5995895923326073,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.7726474142299328,
+        "seq_confidence": 0.6161182427920736,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.9413159570699363,
+        "seq_confidence": 0.5472728493822863,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8532331785772225,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.8532331785772225
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.912034241184482,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.25,
+              "seq_confidence": 0.5666367096185748,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE that the most accurate description of the patient’s symptoms is **tardive dyskinesia** (Option A). The patient’s long‑term haloperidol exposure (months), the gradual, painless, rhythmic lip‑smacking, pursed‑mouth, and blinking, and the lack of associat"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.9998638187585687,
+              "seq_confidence": 0.5493187045121573,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I am a cardiologist, so this scenario falls outside my specialty; a psychiatrist or neurologist would be the most appropriate consultant for these drug‑related movement disorders. However, based on the clinical description, I agree that the most accurate label"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.8466335399095981,
+              "seq_confidence": 0.6136250968258713,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the presentation is most consistent with tardive dyskinesia. **Localization & process:** Chronic haloperidol blocks D₂ receptors in the striatum; receptor up‑regulation leads to a hyperkinetic, involuntary, repetitive movement disorder—tardive"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.9998638187585688,
+              "seq_confidence": 0.6361974866862745,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the presentation is best described as **tardive dyskinesia** (Option A). The key points are: 1. **Chronic haloperidol exposure** (months) → long‑term D₂ blockade leads to receptor up‑regulation and hyperkinetic movements. 2. **Gradual, painles"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.6270856282660127,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the presentation is best described as tardive dyskinesia (Option A). Chronic haloperidol (months) induces D₂‑receptor up‑regulation in the basal ganglia, producing slow‑onset, painless, rhythmic orofacial movements—lip‑smacking, pursed‑mouth, "
+            }
+          ],
+          "round_confidence": 4.096224996185304,
+          "mean_confidence": 0.8192449992370608,
+          "var_confidence": 0.08453189504252037,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five specialists independently identified the patient’s lip‑smacking, pursed‑mouth, and excessive blinking as classic oral‑facial dyskinesias. They concur that the patient’s long‑term haloperidol exposure (months), the gradual, painless onset over ~2 weeks, and the absence of pain or rigidity are hallmarks of **tardive dyskinesia** rather than acute dystonia, pseudoparkinsonism, or facial palsy.  \n- **Agreement:** Every report selected option **A** and explained why the other entities are unlikely.  \n- **Disagreement:** None.  \n- **Strongest supporting argument:** Chronic D₂ blockade leading to receptor up‑regulation produces slow‑onset, involuntary, rhythmic orofacial movements that are painless and often tolerated – exactly the patient’s presentation.  \n- **Strongest opposing argument (implicit):** Acute dystonia or pseudoparkinsonism could present with facial movements, but they are typically painful, sustained, and occur within hours to days of dose change, which is inconsistent with this case.\n\n**Final Answer:** A"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8192449992370608,
+        "correct": true
+      }
+    }
+  }
+}

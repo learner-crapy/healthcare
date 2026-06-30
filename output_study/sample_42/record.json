@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_42",
+  "roster": "study",
+  "question": "А 43-уеаr-old mаn рrеѕеntѕ wіth tіnglіng аnd numbnеѕѕ of the lowеr lіmbѕ for 2 wееkѕ. Не also сomрlаіnѕ of реrѕіѕtеnt раіn in his legs whісh is not relieved by over-the-counter analgesics. Past medical history is significant for type 2 dіаbеtes mellitus for 2 уеаrѕ, inconsistently managed with mеtformіn аnd glіmеріrіdе. Оn physical ехаmіnаtіon, thеrе іѕ dесrеаѕеd ѕеnѕаtіon to pain in both lower lіmbs, but deep tеndon rеflехеѕ аrе іntасt. Ніѕ vіtаl ѕіgnѕ include: blood рrеѕѕurе 122/84 mm Нg, tеmреrаturе 36.7°C (98.1°F), and rеѕріrаtorу rаtе 10/mіn. His ankle-brachial pressure index (ABPI) on the right side is 1.1. His blood sugar analyses are as follows:\nFasting 141 mg/ dL\n2 hours Post-Prandial 235 mg/ dL\nHbA1c 8.1%\nWhich of the following is the best measure to prevent the progression of the symptoms present in this patient?",
+  "options": {
+    "A": "Use of atorvastatin",
+    "B": "Femoro-Ileal artery bypass",
+    "C": "Strict blood glucose control",
+    "D": "Lower limb amputation"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.4349487417234547,
+        "seq_confidence": 0.672342335980536,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.563818822303566,
+        "seq_confidence": 0.6647193903007547,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.4536315635613311,
+        "seq_confidence": 0.64804790547177,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.708959789527642,
+        "seq_confidence": 0.6651424228505987,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.8361748154955151,
+        "seq_confidence": 0.6036049837844945,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.5995067465223018,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "C",
+      "correct": true,
+      "mean_confidence": 0.5995067465223018
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": true,
+      "answer_confidence": 0.80493156474846,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.5159476730168264,
+              "seq_confidence": 0.6064471775352818,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s consensus that strict blood‑glucose control is the most effective strategy to halt progression of this patient’s diabetic peripheral neuropathy. The presentation—bilateral sensory loss with absent deep‑tendon reflexes, normal ABPI,"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.6849822562539714,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that strict blood‑glucose control (option C) is the most effective way to halt progression of this patient’s diabetic peripheral neuropathy. The presentation—bilateral sensory loss, absent deep‑tendon reflexes, normal ankle‑brach"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.9526552702877026,
+              "seq_confidence": 0.7093155364688746,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that option C is the best measure. The patient’s findings—bilateral sensory loss, absent deep‑tendon reflexes, normal ABPI, and markedly elevated HbA1c—are classic for diabetic peripheral neuropathy. Randomized trials (e.g., ACCO"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.8343308462106838,
+              "seq_confidence": 0.6182273449462243,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that option C is the best intervention. The patient’s exam (bilateral sensory loss, absent deep‑tendon reflexes) and a normal ankle‑brachial index (1.1) confirm diabetic peripheral neuropathy rather than ischemic limb disease. Tight glycemic contro"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.5095026498891082,
+              "seq_confidence": 0.6499059148561288,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that strict blood‑glucose control (C) is the best measure to prevent progression of this patient’s diabetic peripheral neuropathy. The clinical picture—bilateral sensory loss, absent deep‑tendon reflexes, normal ABPI—and the mark"
+            }
+          ],
+          "round_confidence": 3.8123002581628898,
+          "mean_confidence": 0.7624600516325779,
+          "var_confidence": 0.0444911961731547,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis**\n\nAll five specialists—General Practitioner, Cardiologist, Neurologist, Emergency Physician, and Evidence‑Based‑Medicine Expert—concur that the patient’s presentation is classic for diabetic peripheral neuropathy: bilateral sensory loss, absent deep‑tendon reflexes, normal ABPI, and poor glycemic control (HbA1c 8.1 %, fasting 141 mg/dL, 2‑h post‑prandial 235 mg/dL). They unanimously reject the need for vascular surgery or amputation at this stage and argue that the primary modifiable driver of neuropathy progression is chronic hyperglycemia. Tight glycemic control is therefore deemed the most direct, evidence‑based intervention to halt or reverse nerve damage.\n\n**Areas of Agreement**\n\n- Symptom etiology: diabetic peripheral neuropathy.  \n- ABPI normal → peripheral arterial disease unlikely.  \n- Vascular interventions (femoro‑iliac bypass) and amputation are inappropriate for early neuropathy.  \n- Statin therapy addresses cardiovascular risk but does not alter the metabolic cause of neuropathy.  \n- The best preventive measure is strict blood‑glucose control.\n\n**Areas of Disagreement**\n\nNone. All reports endorse the same answer (C) and provide consistent reasoning.\n\n**Strongest Supporting Argument**\n\nEvidence from large trials (e.g., ACCORD, ADVANCE, VADT) demonstrates that intensive glycemic control reduces the incidence and progression of diabetic neuropathy. In this patient, the markedly elevated HbA1c and post‑prandial glucose levels represent an actionable target that, if lowered, will directly mitigate the metabolic derangements (polyol pathway activation, oxidative stress, microvascular ischemia) responsible for nerve injury.\n\n**Strongest Opposing Argument**\n\nThe only counter‑point is the potential benefit of statin therapy for cardiovascular protection. However, statins do not influence neuropathic processes; they merely reduce atherosclerotic risk. The patient's ABPI is normal, and there is no evidence of ischemic limb disease, so statin therapy would not prevent neuropathy progression.\n\n**Tentative Group Answer**\n\nGiven the concordant evidence and the absence of any valid alternative intervention, the logical, evidence‑based recommendation is to pursue strict blood‑glucose control to prevent further neuropathic deterioration.\n\n**Final Answer: C**"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.7624600516325779,
+        "correct": true
+      }
+    }
+  }
+}

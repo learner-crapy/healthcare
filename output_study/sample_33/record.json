@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_33",
+  "roster": "study",
+  "question": "A 22-year-old woman is brought to the emergency department because of a 2-day history of fever, intermittent rigors, and night sweats. She also has a 1-month history of progressive fatigue. Five weeks ago, she was hospitalized and received intravenous antibiotics for treatment of bacterial meningitis while visiting relatives in Guatemala. Her temperature is 39.4°C (102.9°F), pulse is 130/min, and blood pressure is 105/70 mm Hg. Examination shows pallor and scattered petechiae and ecchymoses. Laboratory studies show a hemoglobin concentration of 9.0 g/dL, a leukocyte count of 1,100/mm3 with 30% segmented neutrophils, and a platelet count of 20,000/mm3 . Blood cultures grow coagulase-negative staphylococci. The patient was most likely treated with which of the following antibiotics?",
+  "options": {
+    "A": "Doxycycline",
+    "B": "Trimethoprim/sulfamethoxazole",
+    "C": "Linezolid",
+    "D": "Chloramphenicol"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "D",
+        "answer_confidence": 0.20825256743998494,
+        "seq_confidence": 0.5929166201927337,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.9998638187585689,
+        "seq_confidence": 0.5825848241913486,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.28344269295734614,
+        "seq_confidence": 0.5357672957629491,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.09979799766625944,
+        "seq_confidence": 0.6154300621181582,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.3999364782601571,
+        "seq_confidence": 0.5511275753055725,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.3982587110164633,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.3982587110164633
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.33142979347612367,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.29023245036366,
+              "seq_confidence": 0.5404135700303845,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s choice of chloramphenicol. The key clues are: 1) a classic, dose‑independent aplastic‑anemia picture (pancytopenia with petechiae/ecchymoses) that fits chloramphenicol’s well‑documented marrow toxicity; 2) the setting of a low‑reso"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.3389666342978393,
+              "seq_confidence": 0.5477969336510525,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely culprit is chloramphenicol. The patient’s setting (Guatemala, limited resources) and the classic dose‑independent aplastic‑anemia picture—pancytopenia with petechiae/ecchymoses—are textbook for chloramphenicol. **Response to th"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.4081412109778841,
+              "seq_confidence": 0.5905814408727551,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s answer of chloramphenicol. **Reasoning** 1. **Lesion** – the bone marrow is the site of pathology, showing aplastic anemia (pancytopenia). 2. **Process** – dose‑independent marrow suppression, a classic adverse effect of chloramphe"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.6065277685071955,
+              "seq_confidence": 0.4970097852525827,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s answer of chloramphenicol. The constellation of profound pancytopenia with petechiae, ecchymoses, and a recent course of empiric therapy for meningitis in a resource‑limited setting strongly points to a dose‑independent aplastic an"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.3191172777773121,
+              "seq_confidence": 0.5779088242718514,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree that chloramphenicol (D) is the most plausible culprit. Chloramphenicol is a historic, cost‑effective agent routinely employed for empirical treatment of bacterial meningitis in resource‑limited settings such as Guatemala, and it has a well‑documented "
+            }
+          ],
+          "round_confidence": 1.962985341923891,
+          "mean_confidence": 0.3925970683847782,
+          "var_confidence": 0.012952396586900486,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis:**  \nAll five specialists conclude that the antibiotic most likely responsible for the patient’s profound pancytopenia and septicemia with coagulase‑negative staphylococci is **chloramphenicol**. They base this on two key facts: 1) chloramphenicol is a historic, broad‑spectrum agent that penetrates the CNS and was commonly used for bacterial meningitis in resource‑limited settings such as Guatemala; 2) dose‑independent bone‑marrow suppression (aplastic anemia, pancytopenia) is a classic, well‑documented adverse effect of chloramphenicol, which precisely matches the laboratory findings and clinical picture of this patient.  \n\n**Agreement/Disagreement:**  \n- **All experts agree** on answer **D**.  \n- No disagreement exists among the reports; each independently ruled out doxycycline, TMP‑SMX, and linezolid for the same reasons.\n\n**Strongest Supporting Argument:**  \nThe classic, dose‑independent marrow suppression of chloramphenicol, producing pancytopenia with petechiae and ecchymoses, directly explains the patient’s laboratory abnormalities and clinical presentation. The drug’s historical use for meningitis in the patient’s setting further strengthens this link.\n\n**Strongest Opposing Argument:**  \nLinezolid is known to cause myelosuppression after prolonged therapy; however, it is not a standard empiric agent for bacterial meningitis and would typically require >2 weeks of exposure to produce significant cytopenias, making it less plausible in this acute scenario.\n\n**Tentative Group Answer (non‑binding):**  \nGiven the convergence of evidence and the lack of viable alternatives, the panel recommends **chloramphenicol** as the most likely antibiotic administered.\n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.3925970683847782,
+        "correct": true
+      }
+    }
+  }
+}

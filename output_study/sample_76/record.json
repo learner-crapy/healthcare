@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_76",
+  "roster": "study",
+  "question": "A 5-year-old female is brought to a speech therapist for continuing work on improving her communication skills. She is only able to verbalize two word sentences and has generalized developmental delay. When she was born it was noticed that she had a high pitched mewing cry and subsequent physical exam revealed microcephaly, prominent epicanthal folds, and a holosystolic murmur best heard in the left 5th intercostal space near the sternum. An abnormality of which of the following chromosomes is most likely responsible for this patient's disorder?",
+  "options": {
+    "A": "5",
+    "B": "7",
+    "C": "18",
+    "D": "21"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.7466206035444292,
+        "seq_confidence": 0.6262340261844809,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.4966677795720323,
+        "seq_confidence": 0.5576373083963402,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.7334592192340157,
+        "seq_confidence": 0.645275265856311,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.24159642945630241,
+        "seq_confidence": 0.6659593145273026,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.7774259270498087,
+        "seq_confidence": 0.5794520578079803,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.5991539917713176,
+    "C0_mean_correct": 0.4,
+    "C1_majority": {
+      "answer": "D",
+      "correct": false,
+      "mean_confidence": 0.5991539917713176
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.8330762985846879,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.7212712396380148,
+              "seq_confidence": 0.5660289029637451,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **AGREE** with the panel’s leading answer of chromosome 5. The high‑pitched “mewing” cry is pathognomonic for Cri du chat syndrome, caused by a terminal deletion on 5p. The presence of microcephaly, prominent epicanthal folds, and developmental delay also fi"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.8469906960974334,
+              "seq_confidence": 0.5995994515997167,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "D",
+              "correct": true,
+              "reason": "As a cardiologist, I **agree** that chromosome 5 is the most likely abnormality. The classic “mew‑ing” high‑pitched cry, microcephaly, epicanthal folds, and developmental delay are hallmark features of Cri du chat syndrome, caused by a terminal deletion on 5p."
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.727720949853725,
+              "seq_confidence": 0.6108919507660466,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "D",
+              "correct": true,
+              "reason": "I **AGREE** with the panel’s leading answer (A). The classic high‑pitched “mewing” cry is pathognomonic for Cri du chat syndrome, caused by a terminal deletion of the short arm of chromosome 5 (5p). This deletion accounts for the microcephaly, prominent epican"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.6088949759176293,
+              "seq_confidence": 0.5852501565012844,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "D",
+              "correct": true,
+              "reason": "I **AGREE** with the panel’s leading answer (A). The high‑pitched, “mewing” cry is a classic, almost pathognomonic sign of Cri du chat syndrome, which results from a terminal deletion of the short arm of chromosome 5 (5p). The accompanying microcephaly, promin"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.7058473635012964,
+              "seq_confidence": 0.5877998917404474,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the panel’s leading answer (A). The classic high‑pitched “mewing” cry is a pathognomonic feature of Cri du chat syndrome, caused by a terminal deletion on chromosome 5p. This deletion also explains the microcephaly, prominent epicanthal folds,"
+            }
+          ],
+          "round_confidence": 3.610725225008099,
+          "mean_confidence": 0.7221450450016198,
+          "var_confidence": 0.005741896683617084,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis**\n\nThe panel’s reasoning converges on the same set of core phenotypic clues: high‑pitched “mewing” cry, microcephaly, prominent epicanthal folds, developmental delay, and a holosystolic murmur consistent with a ventricular septal defect.  \n- **Agreement**: All specialists recognize the craniofacial dysmorphism, developmental delay, and congenital heart disease as key features.  \n- **Disagreement**: Three specialists (Cardiologist, Neurologist, Emergency Physician) argue for trisomy 21 (Down syndrome), while two (GP, Evidence‑Based‑Medicine) argue for a 5p deletion (Cri du chat syndrome). The disagreement hinges on the interpretation of the high‑pitched cry and the relative frequency of VSD in each syndrome.\n\n**Strength of Arguments**\n\n- **Strongest supporting argument for chromosome 5**: The high‑pitched, mewing cry is pathognomonic for Cri du chat syndrome; no other listed chromosomal abnormality (including trisomy 21) classically produces this cry.  \n- **Strongest opposing argument for chromosome 21**: The presence of a ventricular septal defect is a hallmark of Down syndrome and may lead clinicians to attribute the murmur to this common anomaly. However, it is not specific enough to override the unique cry.\n\n**Tentative Group Answer**\n\nGiven the unequivocal presence of the classic mewing cry, the most parsimonious explanation is a deletion on chromosome 5p. The heart defect, while supportive, is not exclusive to Down syndrome and is compatible with Cri du chat.\n\n**Final Answer:** A"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.7221450450016198,
+        "correct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_66",
+  "roster": "study",
+  "question": "A 56-year-old man presents to the clinic complaining of subacute back pain for the past month. The pain is described as a dull, constant ache that is worse at night. He could not recall any precipitating event except for an amateur weight-lifting competition that he participated in 2 months ago. Past medical history is significant for non-small cell lung cancer that was diagnosed and successfully treated. A PET scan 1 year ago demonstrated no recurrence. Physical exam was unremarkable except for some point tenderness along the lumbosacral area. What is the most likely imaging finding in this patient?",
+  "options": {
+    "A": "Bulging disc impinging on lumbar spinal nerve",
+    "B": "Lytic lesions of the lumbar spine",
+    "C": "Narrowing of the lumbar disc space",
+    "D": "Sacroilitis and fusion of the lumbar spine"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.959627516461043,
+        "seq_confidence": 0.5531690737859566,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.9569695490548763,
+        "seq_confidence": 0.5908673565923898,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.9170836777183875,
+        "seq_confidence": 0.5669927949040701,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.90277519700949,
+        "seq_confidence": 0.605230904507219,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.9343510073911442,
+        "seq_confidence": 0.5516083036791991,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.9341613895269882,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.9341613895269882
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.9325132796571347,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.5763500370075784,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the panel’s conclusion that the imaging most consistent with this presentation is **lytic lesions of the lumbar spine (option B)**. The key red‑flag is nocturnal worsening of dull, constant back pain in a patient with a prior non‑small cell lu"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.5431279580187871,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I agree with the panel’s conclusion that the most likely imaging finding is **lytic lesions of the lumbar spine (option B)**. In a patient with a history of non‑small cell lung cancer—an aggressive malignancy that frequently seeds the axial skeleton—night‑wors"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.599199581502774,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the panel’s conclusion that the most likely imaging finding is lytic lesions of the lumbar spine (option B). The patient’s history of non‑small‑cell lung cancer and the classic red‑flag symptom of nocturnal worsening of dull, constant back pai"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.6197881638240951,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** that the most likely imaging finding is **lytic lesions of the lumbar spine (option B)**. The key red‑flag is nocturnal worsening of dull, constant back pain in a patient with a history of non‑small‑cell lung cancer—a malignancy that preferentially"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585688,
+              "seq_confidence": 0.6225449197112601,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** that the most likely imaging finding is option B, lytic lesions of the lumbar spine. **Rationale** 1. **Red‑flag symptom**: Night‑worsening, dull, constant back pain is a classic indicator of serious pathology, especially in a cancer survivor. 2. *"
+            }
+          ],
+          "round_confidence": 4.9993190937928444,
+          "mean_confidence": 0.9998638187585689,
+          "var_confidence": 9.860761315262648e-33,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "**Synthesis**\n\nAll five specialists converge on the same conclusion: the imaging finding most consistent with this patient’s presentation is **lytic lesions of the lumbar spine (option B)**.  \n\n- **Agreement**  \n  - Every panelist cites the patient’s history of non‑small cell lung cancer (NSCLC) and the characteristic night‑worsening, dull, constant back pain with focal tenderness as classic red‑flag signs for metastatic bone disease.  \n  - All agree that NSCLC most frequently metastasizes to the axial skeleton and that vertebral metastases are typically lytic on imaging.  \n  - They dismiss mechanical or inflammatory alternatives (bulging disc, disc‑space narrowing, sacroiliitis/fusion) because those conditions usually present with activity‑related pain, radicular symptoms, or systemic inflammatory features, none of which are seen here.\n\n- **Key Supporting Argument (strongest)**  \n  - **Red‑flag feature of nocturnal pain + history of NSCLC**: Night‑time worsening of back pain is a powerful predictor of serious pathology. In the setting of a malignancy known to seed bone, the most plausible pathology is a vertebral lytic lesion.\n\n- **Key Opposing Argument (weakest)**  \n  - The possibility of an incidental degenerative change or a strain related to the weight‑lifting event. However, degenerative disc disease and disc bulge would typically produce mechanical pain that improves with rest and does not preferentially worsen at night; moreover, point tenderness alone without neurologic deficits makes a disc‑related etiology less likely. Therefore, this alternative is outweighed by the metastatic hypothesis.\n\n**Final Answer: B**"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9998638187585689,
+        "correct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_21",
+  "roster": "study",
+  "question": "A 77-year-old woman presents to the emergency room with the complaints of fever, malaise, and night sweats. She recently observed an enlargement of her axillary lymph nodes, which she examines on a weekly basis. She has a remote history of breast cancer in her 60s that was treated with radiation and chemotherapy. She also reports a history of extensive travel to Africa and a 30-pack-year history of smoking. On physical exam, several axillary lymph nodes are palpable with a large non-tender palpable mass in her right axilla measuring 10 x 8 cm. Fine-needle aspiration demonstrates what the pathologist describes as \"a centroblastic and immunoblastic cell presence, suspicious for non-Hodgkin’s lymphoma (NHL)–diffuse large B cell variant\". Which of the following risk factors is responsible for this patient’s condition?",
+  "options": {
+    "A": "Travel to Africa",
+    "B": "Axillary lymph node involvement",
+    "C": "Previous radiation therapy",
+    "D": "Previous breast cancer"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.6554750525420577,
+        "seq_confidence": 0.5840322697361795,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.6423155774602388,
+        "seq_confidence": 0.575582573436375,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.791880966238921,
+        "seq_confidence": 0.5714286109923071,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.9237671555513428,
+        "seq_confidence": 0.5975142781105856,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.6624139631830757,
+        "seq_confidence": 0.5882371461939342,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.7351705429951272,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "C",
+      "correct": true,
+      "mean_confidence": 0.7351705429951272
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": true,
+      "answer_confidence": 0.7233922993422939,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.5547927969607138,
+              "seq_confidence": 0.521679893277578,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the proposed answer C. Prior radiation therapy is a well‑documented etiologic factor for secondary non‑Hodgkin lymphoma, particularly diffuse large B‑cell lymphoma, with incidence rising 5–15 years after exposure. The radiation field in breast"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.5270947643753712,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I am a cardiologist, so this lymphoma question falls outside my specialty; a hematologist or oncologist is the appropriate consultant. **Agreement:** The most credible risk factor in this case is the patient’s prior radiation therapy for breast cancer (option "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.6097818912740808,
+              "seq_confidence": 0.6440558369800353,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the proposed answer C. Prior radiation therapy is the only exposure among the options that has a documented causal relationship with secondary non‑Hodgkin lymphoma, particularly diffuse large B‑cell lymphoma. Epidemiologic studies show a 5‑ to"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.32758650639596354,
+              "seq_confidence": 0.5982131574522002,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer. Prior radiation therapy is the only exposure listed that has a well‑documented causal link to secondary non‑Hodgkin lymphoma, especially diffuse large B‑cell lymphoma. Epidemiologic studies show a marked increase in NHL ris"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.9998638187585688,
+              "seq_confidence": 0.5972675479822152,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the leading answer (C). Prior radiation therapy is the only listed exposure that has a well‑documented causal link to secondary non‑Hodgkin lymphoma, particularly diffuse large B‑cell lymphoma. Large epidemiologic cohorts (e.g., the Radiation "
+            }
+          ],
+          "round_confidence": 3.491888832147896,
+          "mean_confidence": 0.6983777664295792,
+          "var_confidence": 0.06954794211341933,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis:**  \nAll five specialists independently concluded that the most plausible risk factor for this patient’s diffuse large B‑cell lymphoma is **prior radiation therapy** (option C). Their reasoning converges on the well‑documented oncogenic potential of ionizing radiation, especially when the radiation field includes lymphoid tissue such as axillary nodes. Each report explicitly rules out the other options—travel to Africa (an infection exposure, not a direct carcinogen), axillary lymph node enlargement (a manifestation of disease, not a predisposing factor), and a history of breast cancer itself (a disease, not a causative exposure). No specialist offered a contrary view; thus there is unanimous agreement.\n\n- **Agreements:** All recognize radiation exposure as the strongest established risk factor for secondary NHL and dismiss the other choices as non‑causal.  \n- **Disagreements:** None.  \n\n**Strongest supporting argument:** The causal link between thoracic/axillary radiation and secondary lymphoma, supported by epidemiologic data showing increased NHL incidence 5–15 years post‑radiation.  \n**Strongest opposing argument (if any):** None present; the only potential counter‑point would be the theoretical infectious risk associated with travel to Africa, but current evidence does not classify this as a direct risk factor for DLBCL.\n\n**Tentative group answer:** C  \n\nFinal Answer: C"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6983777664295792,
+        "correct": true
+      }
+    }
+  }
+}

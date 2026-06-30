@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_44",
+  "roster": "study",
+  "question": "A healthy 23-year-old male is undergoing an exercise stress test as part of his physiology class. If blood were to be sampled at different locations before and after the stress test, which area of the body would contain the lowest oxygen content at both time points?",
+  "options": {
+    "A": "Inferior vena cava",
+    "B": "Coronary sinus",
+    "C": "Pulmonary artery",
+    "D": "Pulmonary vein"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.9442109055135611,
+        "seq_confidence": 0.5672899023945479,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.9120698410208116,
+        "seq_confidence": 0.5603291202059146,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.3589103418385475,
+        "seq_confidence": 0.6234204132168433,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.8385067719775133,
+        "seq_confidence": 0.5933210219795699,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.9106892231365216,
+        "seq_confidence": 0.6306768917661165,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.7928774166973909,
+    "C0_mean_correct": 0.6,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.7928774166973909
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.8767209423983728,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.9495188688943272,
+              "seq_confidence": 0.5739109912212121,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s choice of B. The coronary sinus drains myocardium, the organ with the highest oxygen extraction; its saturation stays ~60‑65 % at rest and drops further with exercise. In contrast, the pulmonary artery receives mixed‑venous blood f"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585687,
+              "seq_confidence": 0.6013497141424065,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the coronary sinus (B) has the lowest oxygen content at both rest and after exercise. The myocardium extracts the largest fraction of oxygen from the blood it receives—typically 30–40 % at rest—so the coronary sinus SaO₂ rem"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9517049836299974,
+              "seq_confidence": 0.5756725148255073,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "D",
+              "reason": "I **DISAGREE** with the prior answer of D. **Reasoning**: 1. **Lesion location** – The question asks for the vessel with the *lowest* oxygen content, not a pathological lesion. 2. **Oxygen extraction** – The myocardium extracts the greatest fraction of oxygen "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.8781952535535633,
+              "seq_confidence": 0.619653144973377,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "C",
+              "reason": "I **agree** with the consensus that the coronary sinus (B) has the lowest oxygen content at both rest and after exercise. The myocardium extracts the largest fraction of oxygen from the blood it receives, so the coronary sinus SaO₂ typically falls to ~60‑65 % "
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.8862565428296687,
+              "seq_confidence": 0.5954689504781698,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the coronary sinus (B) has the lowest oxygen content both at rest and after exercise. The myocardium extracts the largest fraction of oxygen from the blood it receives (≈30–40 % at rest, increasing with workload). Consequent"
+            }
+          ],
+          "round_confidence": 4.665539467666125,
+          "mean_confidence": 0.9331078935332251,
+          "var_confidence": 0.0020563945034690833,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "**Synthesis:**  \nAll five specialists examined the four vessels in terms of their oxygen saturation and the amount of oxygen extracted by the tissues they drain.  \n- **Agreement**: The General Practitioner, Cardiologist, and Evidence‑Based‑Medicine Specialist all concluded that the **coronary sinus** has the lowest oxygen content both at rest and after exercise. Their reasoning rests on the fact that the myocardium extracts a large fraction of the oxygen it receives; even at rest the coronary sinus SaO₂ is ≈ 60‑65 %, falling further during exertion.  \n- **Disagreement**: The Neurologist and the Emergency Physician incorrectly positioned the pulmonary artery as the vessel with the lowest oxygen content. They assumed that the pulmonary artery contains “deoxygenated” blood with a saturation as low as 25‑30 %, but in reality the right‑ventricular outflow (and thus the pulmonary artery) carries mixed‑venous blood with SaO₂ ≈ 75 %, comparable to the inferior vena cava. Their arguments are therefore physiologically inaccurate.  \n\n**Strongest supporting argument (for B):** The coronary sinus drains blood that has already passed through the myocardium, a tissue with the highest resting oxygen extraction of all organs. Consequently, its SaO₂ is consistently lower than that of systemic venous or pulmonary arterial blood, and it drops even more during exercise.  \n\n**Strongest opposing argument (against B):** The pulmonary artery carries “deoxygenated” blood, so it might seem the most hypoxic. However, the right‑ventricular outflow receives mixed venous blood from the entire body, and its SaO₂ remains high (≈ 75 %) and actually exceeds that of the coronary sinus. Thus, this argument is weaker than the evidence for B.  \n\n**Tentative group answer:** **B. Coronary sinus**.  \n**Final Answer: B**"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9331078935332251,
+        "correct": true
+      }
+    }
+  }
+}

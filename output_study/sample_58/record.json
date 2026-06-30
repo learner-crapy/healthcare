@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_58",
+  "roster": "study",
+  "question": "A 15-year-old woman presents with fever, altered mental status and a petechial rash on her lower extremities and back since yesterday evening. She also says she has been nauseous for the past 3 hours and has vomited twice. The patient mentions she has had heavy menstrual bleeding for the past few days. Her blood pressure is 95/80 mm Hg and her temperature is 40.0°C (104.0°F). On physical examination, the patient appears diaphoretic. A pelvic examination reveals a tampon in her vagina. Binding and activation of which of the following T cell receptors is responsible for this patient’s most likely condition?",
+  "options": {
+    "A": "B7 receptor",
+    "B": "Variable β-sequence of the T cell receptor",
+    "C": "CD3",
+    "D": "IgCAM"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.9514475952766424,
+        "seq_confidence": 0.6978623047646095,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.9724924905739097,
+        "seq_confidence": 0.6716647447204431,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.9643599760911933,
+        "seq_confidence": 0.6872226582182286,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.9508027120764452,
+        "seq_confidence": 0.6773813241068376,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.9398399242968821,
+        "seq_confidence": 0.7042977010018339,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.9557885396630145,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.9557885396630145
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.9998638187585689,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.9261187737984871,
+              "seq_confidence": 0.6288965695838217,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s conclusion that the patient has tampon‑associated toxic‑shock syndrome caused by the TSST‑1 superantigen. The hallmark mechanism is the superantigen’s binding to the variable β (Vβ) region of the T‑cell receptor while simultaneously en"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.9316851301574115,
+              "seq_confidence": 0.5881548277471678,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the panel’s conclusion that the correct answer is **B**. The clinical picture—fever, hypotension, rash, nausea, vomiting, and a tampon in situ—represents tampon‑associated toxic‑shock syndrome caused by the TSST‑1 superantigen. TSST‑1 bypasses nor"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9606317473990111,
+              "seq_confidence": 0.6784019296731734,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s conclusion that this is tampon‑associated toxic‑shock syndrome (TSS) caused by the TSST‑1 superantigen. The hallmark pathogenic step is the superantigen’s cross‑linking of the variable β (Vβ) domain of the T‑cell receptor to MHC class "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.9318617015051052,
+              "seq_confidence": 0.6063304591891987,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s answer. The clinical scenario is classic tampon‑associated toxic‑shock syndrome caused by TSST‑1, a bacterial superantigen that binds directly to the variable β (Vβ) region of the T‑cell receptor while simultaneously interacting wi"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.891963814200931,
+              "seq_confidence": 0.6874193738856206,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I agree with the panel’s conclusion. The clinical picture is classic tampon‑associated toxic‑shock syndrome caused by the TSST‑1 superantigen. TSST‑1 bypasses conventional antigen processing by cross‑linking the T‑cell receptor’s variable β (Vβ) domain to MHC "
+            }
+          ],
+          "round_confidence": 4.642261167060946,
+          "mean_confidence": 0.9284522334121892,
+          "var_confidence": 0.0004788893969550496,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "**Synthesis**\n\nAll five specialists independently identified the patient’s presentation as classic *Staphylococcus aureus* toxic‑shock syndrome (TSS) due to tampon‑associated TSST‑1 superantigen. Their reasoning converges on the same mechanistic step: the superantigen binds to the variable β (Vβ) region of the T‑cell receptor (TCR) while simultaneously engaging MHC class II on antigen‑presenting cells, resulting in massive, nonspecific T‑cell activation and cytokine storm.\n\n**Agreement**\n- All agree that the disease is TSS and that TSST‑1 is a superantigen.\n- All agree the key binding occurs on the Vβ portion of the TCR.\n- All correctly rule out alternative options (B7, CD3, IgCAM) as non‑specific or unrelated.\n\n**Disagreement**  \nNone – the panel’s conclusions are identical.\n\n**Strongest Supporting Argument**  \nThe canonical pathophysiology of TSST‑1 is well documented: it cross‑links the Vβ region of the TCR with MHC II, bypassing antigen processing and triggering a cytokine cascade that explains the fever, rash, hypotension, and altered mental status. This mechanistic evidence directly links the Vβ binding to the clinical syndrome.\n\n**Strongest Opposing Argument**  \nThe only plausible counterpoint would be that CD3, part of the TCR complex, might be implicated; however, evidence consistently shows superantigen binding specifically to the Vβ domain, not CD3. Thus, the opposing argument is weak.\n\n**Tentative Group Answer**  \nGiven the unanimity and the robust mechanistic evidence, the consensus recommendation is **Option B**.\n\n**Final Answer: B**"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9284522334121892,
+        "correct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "dentist-agent",
+  "version": "1.0.0",
+  "description": "Specialist agents (dentist, neurosurgeon, cardiologist, ophthalmologist, orthopedic surgeon) that answer healthcare questions using llama-server (gpt-oss-20b-mxfp4).",
+  "type": "module",
+  "main": "src/specialistAgent.js",
+  "bin": {
+    "dentist": "src/index.js",
+    "neurosurgeon": "src/neurosurgeon.js",
+    "cardiologist": "src/cardiologist.js",
+    "ophthalmologist": "src/ophthalmologist.js",
+    "orthopedic-surgeon": "src/orthopedicSurgeon.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "ask": "node src/index.js",
+    "ask:dentist": "node src/index.js",
+    "ask:neuro": "node src/neurosurgeon.js",
+    "ask:cardio": "node src/cardiologist.js",
+    "ask:eye": "node src/ophthalmologist.js",
+    "ask:ortho": "node src/orthopedicSurgeon.js",
+    "medqa": "node src/runMedqa.js",
+    "analyze": "node src/analyze.js output_study && python3 src/stats.py output_study",
+    "plots": "python3 src/plots.py output_study",
+    "report": "python3 src/report.py output_study && latexmk -pdf -outdir=report report/report.tex",
+    "test": "node --test tests/confidence.test.mjs"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}

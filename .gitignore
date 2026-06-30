@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Secrets / local config
+.env
+.env.local
+
+# Old pilot runs (superseded by output_study/)
+output/
+output_llamacpp/
+output_llamacpp_diverse/
+
+# Editor / OS cruft
+*.swp
+*~
+.DS_Store
+.~lock.*
+*.tmp
+
+# LaTeX build artifacts (keep .tex, figs/, and final .pdf)
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+
+# Python
+__pycache__/
+*.pyc

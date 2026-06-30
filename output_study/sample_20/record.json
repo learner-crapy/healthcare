@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_20",
+  "roster": "study",
+  "question": "A 46-year-old man is brought to the emergency department for evaluation of altered mental status. He was found on the floor in front of his apartment. He is somnolent but responsive when aroused. His pulse is 64/min, respiratory rate is 15/min, and blood pressure is 120/75 mm Hg. On physical examination, an alcoholic smell and slurred speech are noted. Neurological exam shows diminished deep tendon reflexes bilaterally and an ataxic gait. His pupils are normal. Blood alcohol concentration is 0.04%. An ECG shows no abnormalities. Which of the following is the most likely cause of this patient's symptoms?",
+  "options": {
+    "A": "Hypoglycemia",
+    "B": "Ethanol intoxication",
+    "C": "Cannabis intoxication",
+    "D": "Benzodiazepine intoxication\n\""
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.9063638333614491,
+        "seq_confidence": 0.5161532974394595,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "D",
+        "answer_confidence": 0.6452499818381017,
+        "seq_confidence": 0.5463827145213438,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.5329238999951663,
+        "seq_confidence": 0.590010985231025,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "D",
+        "answer_confidence": 0.2835115583872329,
+        "seq_confidence": 0.5680601672650599,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "D",
+        "answer_confidence": 0.22582510741241513,
+        "seq_confidence": 0.6176157434060884,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.5187748761988729,
+    "C0_mean_correct": 0.8,
+    "C1_majority": {
+      "answer": "D",
+      "correct": true,
+      "mean_confidence": 0.5187748761988729
+    },
+    "C2_synthesis": {
+      "answer": "D",
+      "correct": true,
+      "answer_confidence": 0.10313021228989487,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "D",
+              "answer_confidence": 0.3302524846314878,
+              "seq_confidence": 0.4871029464549314,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "B",
+              "reason": "I **agree** that the most likely cause is benzodiazepine intoxication (D). Although the patient has an alcoholic odor, a BAC of 0.04 % (≈ 40 mg/dL) is below the threshold that usually produces marked CNS depression in even chronic drinkers. Chronic alcoholics "
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "D",
+              "answer_confidence": 0.554611349446465,
+              "seq_confidence": 0.547750961275813,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that benzodiazepine intoxication (D) is the most likely culprit. The patient’s blood alcohol concentration of 0.04 % (≈ 40 mg/dL) is well below the 0.08 % threshold that typically produces marked CNS depression, even in chronic d"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "D",
+              "answer_confidence": 0.5886269274447412,
+              "seq_confidence": 0.6081663170998396,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that benzodiazepine intoxication (D) is the most likely cause. The patient’s blood alcohol concentration is 0.04 % (≈ 40 mg/dL), which is below the level that normally produces marked CNS depression even in chronic drinkers. His "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "D",
+              "answer_confidence": 0.384855119372583,
+              "seq_confidence": 0.5565976377730228,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that the patient’s presentation is most consistent with benzodiazepine intoxication. A BAC of 0.04 % (≈40 mg/dL) is far below the level that produces marked CNS depression, even in chronic drinkers; at this level one would expect"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "D",
+              "answer_confidence": 0.6656328582380527,
+              "seq_confidence": 0.5342963260386985,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that benzodiazepine intoxication (D) is the most likely cause. A BAC of 0.04 % (≈40 mg/dL) is below the level at which even chronic alcoholics develop marked CNS depression; such a patient would typically show only mild slowing of reaction time, no"
+            }
+          ],
+          "round_confidence": 2.5239787391333297,
+          "mean_confidence": 0.5047957478266659,
+          "var_confidence": 0.016045788401433347,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 5
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "D",
+        "text": "**Synthesis**\n\n| Specialist | Position | Key Reasoning |\n|------------|----------|---------------|\n| General Practitioner | **B – Ethanol intoxication** | Classic alcohol‑related exam (slurred speech, ataxic gait, diminished reflexes, alcoholic odor). Argues that chronic drinkers can exhibit CNS depression at BAC = 0.04 % (≈ 40 mg/dL). |\n| Cardiologist | **D – Benzodiazepine intoxication** | Low BAC unlikely to produce the degree of CNS depression; exam findings (normal pupils, stable vitals, ataxia, decreased reflexes) match benzodiazepine toxicity. |\n| Neurologist | **D** | Similar to cardiologist; emphasizes that 0.04 % is far below intoxication threshold and that benzodiazepines produce the observed constellation. |\n| Emergency Physician | **D** | Reiterates low BAC, stable vitals, classic CNS depressant signs; favors benzodiazepines over alcohol. |\n| Evidence‑Based Medicine Specialist | **D** | Highlights that ethanol intoxication usually causes dilated pupils, tachycardia, or respiratory depression, none present. Matches benzodiazepine profile. |\n\n**Agreement / Disagreement**\n\n- **Agreement**: All specialists dismiss hypoglycemia and cannabis as unlikely causes. They concur that the patient’s presentation is due to a central nervous system depressant and that the vital‑sign profile (normal pulse, RR, BP, pupils) aligns with this.  \n- **Disagreement**: The sole disagreement is between the General Practitioner (B) and the other four specialists (D). The GP focuses on the alcoholic odor and the possibility of chronic‑drinker sensitivity, while the others emphasize the quantitative BAC and the classic benzodiazepine exam picture.\n\n**Strongest Supporting Argument for the Leading Answer (D)**  \n- The blood alcohol concentration (0.04 %) is well below the typical intoxication threshold for producing marked CNS depression, yet the patient exhibits classic benzodiazepine‑like features (stable vitals, normal pupils, ataxia, decreased reflexes). This quantitative mismatch strongly supports benzodiazepine intoxication over ethanol.\n\n**Strongest Opposing Argument Against the Leading Answer (D)**  \n- The presence of an alcoholic odor and the classic alcohol‑intoxication exam (slurred speech, ataxic gait) could indicate that the patient is a chronic drinker whose CNS may depress at lower BACs, potentially explaining the presentation without benzodiazepine use.\n\n**Tentative Group Answer**  \nGiven the predominance of evidence (five specialists) and the quantitative mismatch between BAC and clinical findings, the most consistent explanation is **benzodiazepine intoxication**.\n\n**Final Answer: D**"
+      },
+      "final": {
+        "answer": "D",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.5047957478266659,
+        "correct": true
+      }
+    }
+  }
+}

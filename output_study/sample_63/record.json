@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_63",
+  "roster": "study",
+  "question": "A 23-year-old primigravida presents for a regular prenatal care visit at 16 weeks gestation. She complains of increased fatigability, but is otherwise well. She takes folic acid, iron, and vitamin D supplementation. Her vital signs are as follows: blood pressure, 110/70 mm Hg; heart rate, 86/min; respiratory rate, 13/min; and temperature, 36.6℃ (97.9℉). The physical examination is unremarkable. The complete blood count results are as below:\nErythrocyte count 3.9 million/mm3\nHb 11.1 g/dL\nHCT 32%\nReticulocyte count 0.2%\nMCV 90 fL\nPlatelet count 210,000/mm3\nLeukocyte count 8,100/mm3\nWhich of the following tests is required to investigate the cause of the patient’s laboratory findings?",
+  "options": {
+    "A": "Serum iron level",
+    "B": "Serum B12 level",
+    "C": "Transferrin",
+    "D": "No tests required"
+  },
+  "ground_truth": "D",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.8974344175189105,
+        "seq_confidence": 0.6303551797330583,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.9666441638490256,
+        "seq_confidence": 0.5990794269302971,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.9631458521483378,
+        "seq_confidence": 0.5593977783849322,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.9068440063811773,
+        "seq_confidence": 0.5760429613640812,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.9719683485242402,
+        "seq_confidence": 0.5560221437657579,
+        "verbalized_confidence": null,
+        "correct": false
+      }
+    ],
+    "C0_mean_confidence": 0.9412073576843383,
+    "C0_mean_correct": 0,
+    "C1_majority": {
+      "answer": "A",
+      "correct": false,
+      "mean_confidence": 0.9412073576843383
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": false,
+      "answer_confidence": 0.9181122173020247,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.8731210978661846,
+              "seq_confidence": 0.5693832830662718,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": false,
+              "reason": "I agree with the proposed answer. The mild normocytic anemia with a low reticulocyte count in a pregnant patient most commonly reflects iron‑deficiency anemia. The first diagnostic step is to assess iron status, and serum iron (usually with ferritin or transfe"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.8835897661326867,
+              "seq_confidence": 0.6054630773677171,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": false,
+              "reason": "I **agree** with the proposed answer (A). The patient has mild, normocytic anemia with a low reticulocyte count, which most commonly indicates decreased erythropoiesis rather than hemolysis or macrocytosis. In pregnancy, iron‑deficiency anemia is the leading c"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.8912583046975854,
+              "seq_confidence": 0.6116812123272634,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": false,
+              "reason": "I AGREE with the leading answer. The patient has a mild normocytic anemia (Hb 11.1 g/dL, HCT 32 %) with a low reticulocyte count, which in pregnancy most commonly reflects iron‑deficiency anemia rather than hemolysis or a macrocytic process. A serum iron level"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.840746241260623,
+              "seq_confidence": 0.5694833555136495,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": false,
+              "reason": "I AGREE with the proposed answer (A). The patient has a mild normocytic anemia (Hb 11.1 g/dL, HCT 32 %) with a low reticulocyte count, which in pregnancy most commonly reflects decreased erythropoiesis due to iron deficiency rather than a dilutional effect or "
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.8884103567688443,
+              "seq_confidence": 0.6201214565103316,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": false,
+              "reason": "I **agree** with the current leading answer. The patient has a mild, normocytic anemia (Hb 11.1 g/dL, HCT 32 %) with a low reticulocyte count, most consistent with decreased erythropoiesis from iron deficiency, which is the most common cause of anemia in pregn"
+            }
+          ],
+          "round_confidence": 4.377125766725924,
+          "mean_confidence": 0.8754251533451848,
+          "var_confidence": 0.0003387801413381513,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis**\n\nAll five specialists concur that the patient’s laboratory profile—mild normocytic anemia (Hb 11.1 g/dL, HCT 32 %, MCV 90 fL) with a low reticulocyte count—most likely reflects decreased erythropoiesis rather than hemolysis or macrocytosis.  \n- **Agreement:**  \n  - Iron‑deficiency anemia is the most common cause of normocytic anemia in pregnancy.  \n  - The first diagnostic step should assess iron status, with serum iron (often paired with ferritin or transferrin saturation) being the most direct and inexpensive test.  \n  - Vitamin B12 deficiency would produce macrocytosis and is therefore irrelevant here.  \n  - Transferrin alone is insufficient; it is part of a broader iron panel.  \n  - No further testing is warranted at this point given the mild anemia and the clinical context.  \n\n- **Disagreement:** None. All reports support the same answer.\n\n- **Strongest Supporting Argument:**  \n  The combination of low reticulocyte count and normocytic morphology in a pregnant patient strongly points to iron‑deficiency anemia as the most common etiology; a serum iron level is the standard initial test to confirm this.\n\n- **Strongest Opposing Argument:**  \n  Pregnancy induces a physiological dilutional anemia that might explain the mild findings without underlying iron deficiency. However, this does not obviate the need for a confirmatory iron study, and the standard of care still recommends testing.\n\n**Tentative Group Answer:** A – Serum iron level.  \n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8754251533451848,
+        "correct": false
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_03",
+  "roster": "study",
+  "question": "Two weeks after undergoing an emergency cardiac catherization with stenting for unstable angina pectoris, a 61-year-old man has decreased urinary output and malaise. He has type 2 diabetes mellitus and osteoarthritis of the hips. Prior to admission, his medications were insulin and naproxen. He was also started on aspirin, clopidogrel, and metoprolol after the coronary intervention. His temperature is 38°C (100.4°F), pulse is 93/min, and blood pressure is 125/85 mm Hg. Examination shows mottled, reticulated purplish discoloration of the feet. Laboratory studies show:\nHemoglobin count 14 g/dL\nLeukocyte count 16,400/mm3\nSegmented neutrophils 56%\nEosinophils 11%\nLymphocytes 31%\nMonocytes 2%\nPlatelet count 260,000/mm3\nErythrocyte sedimentation rate 68 mm/h\nSerum\nUrea nitrogen 25 mg/dL\nCreatinine 4.2 mg/dL\nRenal biopsy shows intravascular spindle-shaped vacuoles. Which of the following is the most likely cause of this patient's symptoms?",
+  "options": {
+    "A": "Renal papillary necrosis",
+    "B": "Cholesterol embolization",
+    "C": "Eosinophilic granulomatosis with polyangiitis",
+    "D": "Polyarteritis nodosa"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.9111617259172324,
+        "seq_confidence": 0.6316110965522306,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.9778568514572435,
+        "seq_confidence": 0.6474157480692985,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.8907640112792604,
+        "seq_confidence": 0.652795389875404,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.9419964062276137,
+        "seq_confidence": 0.6496953152204393,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.9067662628016003,
+        "seq_confidence": 0.6413593485381437,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.9257090515365901,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.9257090515365901
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.9662661479224283,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.8377702165712841,
+              "seq_confidence": 0.6223951352788246,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the presentation is classic for cholesterol embolization syndrome. The temporal link to the invasive catheterization, the livedo reticularis, marked eosinophilia, fever, and the biopsy finding of spindle‑shaped intravascular vacuoles (choleste"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.6579414757132659,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the panel’s conclusion that cholesterol embolization syndrome (CES) is the most likely cause. The temporal relationship to an invasive coronary procedure, the livedo reticularis (“blue‑toe” skin pattern), fever, marked leukocytosis with eosinophil"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9772515516342912,
+              "seq_confidence": 0.6422745459296869,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely cause is cholesterol embolization syndrome (CES). **Reasoning**: 1. **Temporal relationship** – CES typically follows an invasive vascular procedure; the patient had coronary angiography/stenting two weeks ago. 2. **Clinical pi"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.8854936355625993,
+              "seq_confidence": 0.6667754931393237,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel’s conclusion that cholesterol embolization syndrome is the most likely cause. The temporal association with a recent coronary catheterization, the livedo reticularis (“blue‑toe” pattern), marked eosinophilia, fever, and the hallmark "
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.9162688356450174,
+              "seq_confidence": 0.6568901961614079,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the presentation is classic for cholesterol embolization syndrome (CES). The key points are: (1) a recent invasive vascular procedure (coronary catheterization and stenting) is a well‑known trigger; (2) livedo reticularis (“blue‑toe” pattern) "
+            }
+          ],
+          "round_confidence": 4.616648058171761,
+          "mean_confidence": 0.9233296116343522,
+          "var_confidence": 0.0035133772399843005,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "**Synthesis**\n\nAll five specialists reviewed the same clinical picture—a 61‑year‑old man with acute renal failure, fever, eosinophilia, livedo reticularis of the feet, and intravascular spindle‑shaped vacuoles on renal biopsy, occurring two weeks after an invasive coronary catheterization and stenting. Each panel member concluded that these findings are classic for *cholesterol (athero) embolization syndrome* (CES).  \n\n**Agreements**\n- **Temporal relationship**: Recent catheterization is a well‑known trigger for cholesterol emboli.  \n- **Cutaneous sign**: Livedo reticularis (“blue‑toe” syndrome) is a hallmark of CES.  \n- **Laboratory profile**: Fever, leukocytosis with eosinophilia, and markedly elevated ESR are typical inflammatory markers in CES.  \n- **Renal biopsy**: Intravascular spindle‑shaped vacuoles correspond to cholesterol clefts; this is the pathognomonic histologic feature of CES.  \n- **Exclusion of other options**: Renal papillary necrosis would present with hematuria and papillary necrosis on biopsy; EGPA requires asthma, sinusitis, and granulomatous inflammation; polyarteritis nodosa involves medium‑vessel aneurysms and hypertension, not small‑vessel cholesterol emboli.\n\n**Disagreements**\n- None. All reports reached the same diagnosis.\n\n**Strongest Supporting Argument**\nThe combination of a recent vascular procedure, livedo reticularis, eosinophilia, and cholesterol clefts on biopsy constitutes a diagnostic triad for cholesterol embolization, making CES the most plausible etiology.\n\n**Strongest Opposing Argument**\nA competing vasculitic process (e.g., EGPA or polyarteritis nodosa) could theoretically explain systemic inflammation and renal involvement, but the absence of asthma, sinus disease, granulomatous inflammation, or medium‑vessel aneurysms, plus the specific biopsy finding of cholesterol clefts, makes these alternatives unlikely.\n\n**Tentative Group Answer**\nB – Cholesterol embolization\n\n**Final Answer: B**"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9233296116343522,
+        "correct": true
+      }
+    }
+  }
+}

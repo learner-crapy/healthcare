@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_40",
+  "roster": "study",
+  "question": "A 67-year-old male is seen by neurology after he was noticed to be speaking strangely by his family. After acute treatment with tissue plasminogen activator (tPA), the patient is able to recover most of his speech. Subsequent neurologic exam finds that the patient is fluent while speaking and is able to comprehend both one and two step instructions. Noticeably the patient remains unable to complete tasks involving verbal repetition. Residual damage to which of the following structures is most likely responsible for this patient's syndrome?",
+  "options": {
+    "A": "Arcuate fasciculus",
+    "B": "Superior temporal gyrus",
+    "C": "Inferior frontal gyrus + superior temporal gyrus",
+    "D": "Arcuate fasciculus + inferior frontal gyrus + superior temporal gyrus"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.9452177314036995,
+        "seq_confidence": 0.6439446831579603,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.7393192866591526,
+        "seq_confidence": 0.6385458128935948,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.9876700786765926,
+        "seq_confidence": 0.5979590696790488,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.7711309555876512,
+        "seq_confidence": 0.6399384077773547,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.9709036816495688,
+        "seq_confidence": 0.6245530811732125,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.882848346795333,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.882848346795333
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.8920177815869793,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.7561502204982842,
+              "seq_confidence": 0.6096259943045985,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **AGREE** with the consensus that the most likely residual lesion is the arcuate fasciculus. The triad of fluent speech, preserved comprehension, and selective repetition deficit is the classic constellation of conduction aphasia, which anatomically correspo"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.834383534385894,
+              "seq_confidence": 0.4809153196086725,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I’m a cardiologist, so this question falls outside my specialty. It concerns neuro‑anatomy and aphasia, not cardiac disease. I recommend discussing it with a neurologist or a specialist in speech‑language pathology who can evaluate the patient’s language defic"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.9243875374561739,
+              "seq_confidence": 0.5974259383754745,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **AGREE** with the consensus that the residual lesion is isolated damage to the **arcuate fasciculus**. **Localization and process**: The patient exhibits classic conduction aphasia—fluent speech, intact comprehension, but impaired repetition. Conduction aph"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.7689323102345075,
+              "seq_confidence": 0.5685519802897281,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **AGREE** with the consensus that the residual lesion is isolated damage to the **arcuate fasciculus**. The classic triad of fluent speech, intact comprehension, and selective impairment of verbal repetition is pathognomonic for conduction aphasia, which is "
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.9998638187585689,
+              "seq_confidence": 0.6036120487774898,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **AGREE** with the consensus that the residual lesion is isolated damage to the arcuate fasciculus. The patient’s fluent speech, intact comprehension, and selective impairment of verbal repetition is the classic triad of conduction aphasia, which is pathogno"
+            }
+          ],
+          "round_confidence": 4.283717421333428,
+          "mean_confidence": 0.8567434842666856,
+          "var_confidence": 0.008677784487226208,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five specialists independently concluded that the patient’s presentation—fluent speech, intact comprehension, and selective deficit in verbal repetition—represents **conduction aphasia**. The classic neuroanatomical correlate of this syndrome is a lesion to the **arcuate fasciculus**, the white‑matter tract that connects Broca’s area (inferior frontal gyrus) with Wernicke’s area (posterior superior temporal gyrus).  \n\n**Agreement:**  \n- Every specialist agreed that the key deficit is impaired repetition with preserved fluency and comprehension.  \n- All identified the arcuate fasciculus as the structure most likely damaged.  \n- They all ruled out cortical lesions in the inferior frontal or superior temporal gyri because such lesions would produce non‑fluent or comprehension‑deficient aphasia, respectively.\n\n**Disagreement:**  \n- None. The panel shows complete consensus.\n\n**Strongest Supporting Argument:**  \n- The pattern of fluent speech + intact comprehension + impaired repetition is pathognomonic for conduction aphasia, which is known to arise from damage to the arcuate fasciculus. This triad aligns perfectly with the clinical findings.\n\n**Strongest Opposing Argument:**  \n- There is no credible opposing evidence presented by any specialist; alternative options (B, C, D) would produce different aphasic profiles.\n\n**Tentative Group Answer:**  \nGiven the unanimous reasoning and the classic neuroanatomical correlation, the most likely residual lesion is isolated damage to the **arcuate fasciculus**.\n\n**Final Answer: A**"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8567434842666856,
+        "correct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_13",
+  "roster": "study",
+  "question": "A 20-year-old man comes to the physician because of worsening gait unsteadiness and bilateral hearing loss for 1 month. He has had intermittent tingling sensations on both cheeks over this time period. He has no history of serious medical illness and takes no medications. Audiometry shows bilateral sensorineural hearing loss. Genetic evaluation shows a mutation of a tumor suppressor gene on chromosome 22 that encodes merlin. This patient is at increased risk for which of the following conditions?",
+  "options": {
+    "A": "Renal cell carcinoma",
+    "B": "Meningioma",
+    "C": "Astrocytoma",
+    "D": "Vascular malformations"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.8444786319777253,
+        "seq_confidence": 0.6821865649563864,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.9585656347983422,
+        "seq_confidence": 0.6680711725033455,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.9036926519981087,
+        "seq_confidence": 0.6967625133225505,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.9998638187585687,
+        "seq_confidence": 0.7060551735995362,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.9032162068696254,
+        "seq_confidence": 0.6977561682757086,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.921963388880474,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.921963388880474
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.946739986358162,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.8211567154021026,
+              "seq_confidence": 0.6424009706246666,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s choice of **B. Meningioma**. - The mutation described is in the *NF2* tumor‑suppressor gene on chromosome 22, defining neurofibromatosis type 2. - NF2 is characterized by bilateral vestibular schwannomas and a high prevalence (≈60‑"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.5403758629248508,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I am not a neurologist or geneticist, but the clinical picture (bilateral vestibular schwannomas, hearing loss, facial tingling) and the mutation in the *NF2* tumor‑suppressor gene on chromosome 22 squarely identify neurofibromatosis type 2 (NF2). NF2 is well "
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.9446108763826017,
+              "seq_confidence": 0.6800478786633843,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s choice of **B. Meningioma**. The patient’s bilateral sensorineural hearing loss with facial tingling and the identified mutation in the *NF2* tumor‑suppressor gene on chromosome 22 define neurofibromatosis type 2 (NF2). NF2 is clas"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585691,
+              "seq_confidence": 0.6351054012238746,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s answer B. The mutation in the *merlin* (NF2) tumor‑suppressor gene on chromosome 22 defines neurofibromatosis type 2. NF2 is classically characterized by bilateral vestibular schwannomas and a high incidence (≈60‑70 %) of intracran"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.9608827953344147,
+              "seq_confidence": 0.6391014620329805,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the group’s answer (B). In neurofibromatosis type 2 (NF2), a loss‑of‑function mutation in the *merlin* (*NF2*) gene on chromosome 22 leads to dysregulation of Schwann cell and meningeal cell proliferation. Clinical guidelines and epidemiologic"
+            }
+          ],
+          "round_confidence": 4.726378024636257,
+          "mean_confidence": 0.9452756049272514,
+          "var_confidence": 0.004321854234397389,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "**Synthesis**\n\nAll five specialists independently identified the patient’s presentation and genetic finding as classic for **neurofibromatosis type 2 (NF2)**—a loss‑of‑function mutation in the *merlin* (NF2) tumor‑suppressor gene on chromosome 22.  \n- **Consensus:** NF2 is associated with bilateral vestibular schwannomas, and the most frequent secondary tumor type in this disorder is **intracranial meningioma**.  \n- **Agreement:** Every report selected option **B** (meningioma) and cited the same pathophysiologic link (NF2 → meningioma).  \n- **No disagreement** was observed among the reports; all excluded the other options (renal cell carcinoma, astrocytoma, vascular malformations) as features of different syndromes (VHL, NF1, Sturge‑Weber, etc.).\n\n**Strongest Supporting Argument**  \nNF2 is well documented to have a high incidence of meningiomas (≈60–70 % of affected adults), often occurring in the cerebellopontine angle or parasagittal regions. The *merlin* protein’s loss of function directly promotes meningioma development, making this the most compelling link.\n\n**Strongest Opposing Argument**  \nNone of the reports provided a credible counter‑evidence; the only potential contention could arise from overlapping tumor types in other neurocutaneous syndromes, but those are clearly excluded by the genetic data.\n\n**Tentative Group Answer**  \nGiven the unanimous reasoning, the group’s non‑binding tentative answer is **B.**\n\nFinal Answer: B"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9452756049272514,
+        "correct": true
+      }
+    }
+  }
+}

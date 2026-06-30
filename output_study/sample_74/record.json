@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_74",
+  "roster": "study",
+  "question": "A 29-year-old woman presents to the clinic after several months of weight loss. She noticed a 6.8 kg (15 lb) unintentional weight loss over the preceding several months. She has not changed her diet or exercise habits. She also reports feuding with her boyfriend over the temperature of their shared apartment, as she always feels warmer than he does. The vital signs include: heart rate 110/min and blood pressure 146/78 mm Hg. The physical exam is notable for warm and slightly moist skin. She also exhibits a fine tremor in her hands when her arms are outstretched. The urine pregnancy test is negative. Which of the following is the best single treatment option for this patient?",
+  "options": {
+    "A": "Glucocorticoids",
+    "B": "Methimazole",
+    "C": "Propranolol",
+    "D": "Radioiodine therapy"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.8963975719377514,
+        "seq_confidence": 0.6747364863967905,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.9797629560815944,
+        "seq_confidence": 0.6904598856790019,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.9242661578369687,
+        "seq_confidence": 0.664449419173635,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.925967931240795,
+        "seq_confidence": 0.6539708023333292,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.9497167887814801,
+        "seq_confidence": 0.6474336350915577,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.935222281175718,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.935222281175718
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.974469997757562,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.8731149701176035,
+              "seq_confidence": 0.6738880721019909,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I AGREE with the proposed answer of **B. Methimazole**. The clinical picture—unintentional weight loss, tachycardia, mild hypertension, warm moist skin, fine tremor—highly suggests hyperthyroidism, most likely Graves disease. In a non‑pregnant adult with uncom"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585688,
+              "seq_confidence": 0.5602288564451858,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I AGREE with the proposed answer of **B. Methimazole**. The patient’s weight loss, tachycardia, mild hypertension, warm moist skin, and fine tremor are classic signs of hyperthyroidism, most likely Graves disease. In a non‑pregnant adult with uncomplicated dis"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.8926375409408481,
+              "seq_confidence": 0.6282717404685623,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the proposed answer of **B. Methimazole**. The presentation—unintentional weight loss, tachycardia, mild hypertension, warm moist skin, and fine tremor—points to hyperthyroidism (most likely Graves disease). In a non‑pregnant adult with uncomp"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.6121871259041941,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I AGREE with the proposed answer of **B. Methimazole**. The patient’s constellation of unintentional weight loss, tachycardia, mild hypertension, warm moist skin, and fine tremor is classic for hyperthyroidism—most likely Graves disease—in a non‑pregnant adult"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.9428575083285476,
+              "seq_confidence": 0.6535362473318302,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I agree with the proposed answer. The constellation of unintentional weight loss, tachycardia, mild hypertension, warm moist skin, and fine tremor strongly points to hyperthyroidism—most likely Graves disease—in a non‑pregnant adult. Current American Thyroid A"
+            }
+          ],
+          "round_confidence": 4.708337656904137,
+          "mean_confidence": 0.9416675313808274,
+          "var_confidence": 0.0027756850785067948,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "Synthesis: All five specialists independently identified the patient’s constellation of weight loss, tachycardia, mild hypertension, warm moist skin, and fine tremor as classic hyperthyroidism (most likely Graves disease). Each report concurred that the first‑line definitive therapy in an uncomplicated, non‑pregnant adult is an antithyroid drug, specifically methimazole, which blocks thyroid hormone synthesis, has a favorable safety profile, and is reversible. They uniformly rejected glucocorticoids (reserved for thyroid storm), propranolol (symptomatic only), and radioiodine therapy (definitive but usually reserved for patients intolerant of antithyroid drugs or with refractory disease). No specialist disagreed on the best single treatment.\n\n- **AGREE**: All specialists agree that the diagnosis is hyperthyroidism and that methimazole is the optimal initial therapy.\n- **DISAGREE**: None.\n- **Strongest supporting argument**: Alignment with current American Thyroid Association guidelines that recommend methimazole as first‑line therapy for uncomplicated hyperthyroidism in adults.\n- **Strongest opposing argument**: None; the only alternative, propranolol, was explicitly noted as symptomatic control only, not curative.\n\n**Tentative group answer**: B – Methimazole.\n\nFinal Answer: B"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9416675313808274,
+        "correct": true
+      }
+    }
+  }
+}

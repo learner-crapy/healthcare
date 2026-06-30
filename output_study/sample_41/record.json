@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_41",
+  "roster": "study",
+  "question": "A 27-year-old woman presents to the office with concerns about her long struggle with her physical appearance since adolescence. She says she has always been \"large\" and was constantly targeted by her classmates and coworkers for being so. Her main concern at the moment is her acne and unwanted facial hair on her upper lip, for which she often visits a local spa. She has tried numerous diet plans, exercise regimens, and cosmetic products with little to no effect. Recently, she underwent a glucose tolerance test that showed a plasma glucose level of 160 mg/dL (8.9 mmol/L) after 2 hours of a 75 g dose of oral glucose. She has a family history of type 2 diabetes mellitus and a menstrual cycle that occurs every 45 days. Her pulse is 72/min and the blood pressure is 138/80 mm Hg. On physical examination, her height is 160 cm (5 ft 3 in) and her weight is 85 kg (187 lb), and she has severe inflammatory acne over the cheeks and forehead and dark coarse hairs on the back. What is the most likely diagnosis of this patient?",
+  "options": {
+    "A": "Hypothyroidism",
+    "B": "Idiopathic hirsutism",
+    "C": "Polycystic ovarian syndrome (PCOS)",
+    "D": "Ovarian hyperthecosis"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.4929702473182844,
+        "seq_confidence": 0.6454766989675491,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.726339295995559,
+        "seq_confidence": 0.6395163235321473,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.8682994286270138,
+        "seq_confidence": 0.6788836611832472,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.4819103518236804,
+        "seq_confidence": 0.6585560297762334,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.5653537814809173,
+        "seq_confidence": 0.6743606695505441,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.626974621049091,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "C",
+      "correct": true,
+      "mean_confidence": 0.626974621049091
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": true,
+      "answer_confidence": 0.3480180737323614,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.47526263971929195,
+              "seq_confidence": 0.6415545644735099,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE that the most likely diagnosis is **Polycystic Ovarian Syndrome (PCOS)**. The patient demonstrates the classic triad—hyperandrogenism (severe acne, facial and back hirsutism), oligo‑amenorrhea (45‑day cycles), and metabolic dysfunction (obesity, impair"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.7845664820301148,
+              "seq_confidence": 0.5815703624142682,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the panel that Polycystic Ovarian Syndrome (PCOS) best explains this patient’s constellation of findings. The hallmark triad—hyperandrogenic skin changes (severe acne, facial and back hirsutism), oligomenorrhea (45‑day cycle), and metabolic dy"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.32553598540474143,
+              "seq_confidence": 0.607321620551924,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most likely diagnosis is **Polycystic Ovarian Syndrome (PCOS)**. The patient’s constellation of obesity (BMI ≈ 32 kg/m²), oligomenorrhea (45‑day cycles), insulin resistance (2‑hour glucose 160 mg/dL), and hyperandrogenic features (severe a"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.9070183711756694,
+              "seq_confidence": 0.598481598990943,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE that the most likely diagnosis is C. Polycystic ovarian syndrome uniquely explains the triad of hyperandrogenic signs (severe acne, facial and back hirsutism), menstrual irregularity (45‑day cycles), and metabolic dysfunction (obesity, impaired glucose"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.6711589224934035,
+              "seq_confidence": 0.6250777947381682,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that Polycystic Ovarian Syndrome (PCOS) is the most likely diagnosis. The patient meets the Rotterdam criteria: (1) hyperandrogenic signs (severe acne, facial and back hirsutism), (2) ovulatory dysfunction (oligo‑menorrhea, 45‑day cycle), and (3) a"
+            }
+          ],
+          "round_confidence": 3.1635424008232214,
+          "mean_confidence": 0.6327084801646443,
+          "var_confidence": 0.04378586795257937,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis:**  \nAll five specialists independently concluded that the patient’s constellation of findings—obesity (BMI ≈32 kg/m²), oligomenorrhea (45‑day cycles), severe acne, facial and back hirsutism, impaired glucose tolerance (2‑hour glucose 160 mg/dL), and a family history of type 2 diabetes—most consistently fits the diagnostic criteria for Polycystic Ovarian Syndrome (PCOS).  \n\n- **Agreement**: Every panelist agreed that PCOS best explains the overlap of hyperandrogenic, reproductive, and metabolic features, while excluding hypothyroidism, idiopathic hirsutism, and ovarian hyperthecosis.  \n- **Disagreement**: None; all reports were concordant.  \n\n- **Strongest supporting argument**: The simultaneous presence of insulin resistance (impaired glucose tolerance), obesity, irregular menses, and hyperandrogenic manifestations (acne, hirsutism) constitutes the hallmark triad of PCOS, leaving no other diagnosis that encompasses all these elements.  \n\n- **Strongest opposing argument**: None of the alternative diagnoses could account for the full spectrum of findings; the only conceivable counterpoint—idiopathic hirsutism—does not involve the observed metabolic or menstrual abnormalities.  \n\n**Final Answer: C**"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.6327084801646443,
+        "correct": true
+      }
+    }
+  }
+}

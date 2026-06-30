@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_22",
+  "roster": "study",
+  "question": "A 3-month-old infant is brought to her pediatrician because she coughs and seems to have difficulty breathing while feeding. In addition, she seems to have less energy compared to other babies and appears listless throughout the day. She was born by cesarean section to a G1P1 woman with no prior medical history and had a normal APGAR score at birth. Her parents say that she has never been observed to turn blue. Physical exam reveals a high-pitched holosystolic murmur that is best heard at the lower left sternal border. The most likely cause of this patient's symptoms is associated with which of the following abnormalities?",
+  "options": {
+    "A": "22q11 deletion",
+    "B": "Deletion of genes on chromosome 7",
+    "C": "Lithium exposure in utero",
+    "D": "Maternal alcohol consumption"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.8171675811374601,
+        "seq_confidence": 0.6433144605837087,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.9343396843459416,
+        "seq_confidence": 0.6469339331503534,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.810525017595461,
+        "seq_confidence": 0.6265671717649661,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.8661301673361026,
+        "seq_confidence": 0.611157295291021,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.9224941094967739,
+        "seq_confidence": 0.6209544211166004,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8701313119823478,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.8701313119823478
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.9431225890433413,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.8633903494630442,
+              "seq_confidence": 0.6003912307086704,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the leading answer. A large ventricular septal defect (VSD) in a 3‑month‑old presenting with tachypnea, poor feeding, and lethargy is most commonly associated with 22q11.2 microdeletion syndrome (DiGeorge/Velocardiofacial). The high‑pitched holosy"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.5396726774196612,
+              "seq_confidence": 0.6235615272032137,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **AGREE** with the proposed answer A. A large ventricular septal defect (VSD) presenting with tachypnea, feeding difficulty, and poor weight gain in a 3‑month‑old is most commonly associated with 22q11.2 deletion syndrome (DiGeorge/velocardiofacial). The hig"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.7202378162666516,
+              "seq_confidence": 0.6186253103806331,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the proposed answer A. The infant’s holosystolic murmur at the left lower sternal border is classic for a ventricular septal defect (VSD). A large, hemodynamically significant VSD in a 3‑month‑old explains tachypnea, poor feeding, and lethargy. Th"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.9035644538600617,
+              "seq_confidence": 0.5859062793045037,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I AGREE with the current leading answer A. A high‑pitched holosystolic murmur at the left lower sternal border in a 3‑month‑old strongly indicates a sizable ventricular septal defect (VSD), which most commonly presents with tachypnea, poor feeding, and letharg"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.8393827315168827,
+              "seq_confidence": 0.633906227920641,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **AGREE** with the proposed answer A. The murmur is classic for a ventricular septal defect (VSD), and a large, hemodynamically significant VSD in a 3‑month‑old explains the tachypnea, feeding difficulty, and lethargy. VSD is the most common cardiac malforma"
+            }
+          ],
+          "round_confidence": 3.8662480285263015,
+          "mean_confidence": 0.7732496057052602,
+          "var_confidence": 0.017369866982250112,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five specialists independently identified the holosystolic murmur at the lower left sternal border as classic for a ventricular septal defect (VSD). Each noted that a large VSD in a 3‑month‑old can cause tachypnea, feeding difficulty, poor weight gain, and lethargy—exactly the infant’s presentation. They then compared the etiologic options:\n\n| Option | Association with VSD | Specialist stance |\n|--------|----------------------|-------------------|\n| 22q11 deletion (DiGeorge/Velocardiofacial) | Well‑documented cause of VSD and other conotruncal defects | **AGREE** – all five selected this as the most likely underlying abnormality |\n| Chromosome 7 deletion (Williams syndrome) | Predominantly supravalvular aortic stenosis, not isolated VSD | **DISAGREE** – all rejected it |\n| Lithium exposure in utero | Linked to Ebstein anomaly, not VSD | **DISAGREE** – all rejected it |\n| Maternal alcohol consumption | Can cause fetal alcohol spectrum disorders; VSD is a possible but not classic feature | **DISAGREE** – all rejected it |\n\n**Strongest supporting argument:** The high prevalence of VSD in 22q11 deletion syndrome (DiGeorge) is a well‑established genotype‑phenotype correlation, directly explaining the infant’s cardiac murmur and systemic symptoms.  \n\n**Strongest opposing argument:** Maternal alcohol exposure can occasionally produce VSD, but it is a less specific and less frequent association compared with 22q11 deletion.  \n\n**Tentative group answer (non‑binding):** 22q11 deletion (DiGeorge syndrome).  \n\n**Final Answer:** A"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.7732496057052602,
+        "correct": true
+      }
+    }
+  }
+}

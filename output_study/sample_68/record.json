@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_68",
+  "roster": "study",
+  "question": "A 3-week-old male newborn is brought to the hospital because of poor weight gain since birth. He was born at 38 weeks' gestation via normal vaginal delivery. He weighed 3005 g (6 lb, 10 oz) at birth and currently weighs 2835 g (6 lb, 4 oz). He has been latching on and breastfeeding well since birth. His mother has a history of Graves' disease and underwent near-total thyroidectomy in the second trimester of her pregnancy after her symptoms could not be controlled with antithyroid drugs. She is currently receiving L-thyroxine therapy. The patient's temperature is 38.9°C (102°F), pulse is 176/min, and respirations are 42/min. He appears irritable. Examination shows a diaphoretic infant with a paucity of subcutaneous fat. There is swelling of the neck at the midline. Which of the following is the most likely cause?",
+  "options": {
+    "A": "Transplacental passage of thyroid peroxidase antibodies",
+    "B": "Transplacental passage of TSH receptor antibodies",
+    "C": "Transplacental viral infection",
+    "D": "Opiate use in the mother"
+  },
+  "ground_truth": "B",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "B",
+        "answer_confidence": 0.8927285603486342,
+        "seq_confidence": 0.5788556175606461,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "B",
+        "answer_confidence": 0.9703584714767394,
+        "seq_confidence": 0.659972778549063,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "B",
+        "answer_confidence": 0.9232913906915701,
+        "seq_confidence": 0.5900744609325024,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "B",
+        "answer_confidence": 0.7614343563341549,
+        "seq_confidence": 0.6192311150086046,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "B",
+        "answer_confidence": 0.9538709148292788,
+        "seq_confidence": 0.576998869763587,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.9003367387360754,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "B",
+      "correct": true,
+      "mean_confidence": 0.9003367387360754
+    },
+    "C2_synthesis": {
+      "answer": "B",
+      "correct": true,
+      "answer_confidence": 0.8862669618927076,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "B",
+              "answer_confidence": 0.9998638187585691,
+              "seq_confidence": 0.6431001645100957,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the current leading answer. Neonatal hyperthyroidism in a child of a mother with Graves’ disease is classically due to transplacental passage of thyroid‑stimulating TSH‑receptor antibodies (TSHR‑Ab). These IgG antibodies bind and activate the "
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "B",
+              "answer_confidence": 0.9094588069700679,
+              "seq_confidence": 0.563309329611167,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I am a cardiologist, so this endocrine question is outside my specialty; an endocrinologist would be the best resource. However, the pathophysiology is clear: a mother with Graves disease can transmit thyroid‑stimulating TSH‑receptor antibodies across the plac"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "B",
+              "answer_confidence": 0.908867234266707,
+              "seq_confidence": 0.6045747807727937,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the current leading answer (B). The infant’s tachycardia, tachypnea, diaphoresis, weight loss, and midline goiter are classic for neonatal thyrotoxicosis. In the setting of maternal Graves disease, the pathognomonic mechanism is the transplace"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "B",
+              "answer_confidence": 0.9158454507879652,
+              "seq_confidence": 0.6556828384400081,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I AGREE with the current leading answer. The infant’s classic hypermetabolic picture—tachycardia, tachypnea, diaphoresis, poor weight gain, and a midline goiter—occurs almost exclusively in newborns of mothers with Graves disease due to transplacental transfer"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "B",
+              "answer_confidence": 0.9320452684303705,
+              "seq_confidence": 0.6078635887320332,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I AGREE with the current leading answer (B). The infant’s presentation—tachycardia, tachypnea, diaphoresis, poor weight gain, and a midline goiter—is classic for neonatal thyrotoxicosis, which is almost exclusively seen in infants born to mothers with Graves d"
+            }
+          ],
+          "round_confidence": 4.66608057921368,
+          "mean_confidence": 0.9332161158427359,
+          "var_confidence": 0.0011804609901880135,
+          "answer_distribution": {
+            "A": 0,
+            "B": 5,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "B",
+        "text": "**Synthesis:**  \nAll five specialists independently diagnose neonatal hyperthyroidism and attribute it to maternal Graves disease. They agree that the infant’s tachycardia, tachypnea, irritability, diaphoresis, poor weight gain, and midline goiter are classic for infantile thyrotoxicosis. The key etiologic mechanism is the **transplacental passage of thyroid‑stimulating TSH‑receptor antibodies** (TSHR‑Ab) from the mother, which can activate the fetal thyroid gland and cause excess hormone production.  \n\nThey disagree with the other options:  \n- **A (thyroid‑peroxidase antibodies)** would more likely cause transient hypothyroidism, not hyperthyroidism.  \n- **C (viral infection)** and **D (maternal opiate use)** do not explain the goiter and hypermetabolic signs.  \n\n**Strongest supporting argument:** The presence of a goiter with classic hypermetabolic findings in a newborn whose mother has Graves disease strongly implicates transplacental TSH‑receptor antibodies, the known mechanism of neonatal thyrotoxicosis.  \n\n**Strongest opposing argument:** None of the alternative options provide a plausible mechanism for the simultaneous occurrence of a goiter and hyperthyroid symptoms; thus, the competing hypotheses lack clinical support.  \n\n**Tentative group answer (non‑binding):** B.  \n\n**Final Answer: B**"
+      },
+      "final": {
+        "answer": "B",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.9332161158427359,
+        "correct": true
+      }
+    }
+  }
+}

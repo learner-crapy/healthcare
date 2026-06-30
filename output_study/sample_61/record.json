@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_61",
+  "roster": "study",
+  "question": "A 14-year-old girl is brought to the physician by her father because of fever, chills, abdominal pain, and profuse non-bloody diarrhea. Her symptoms began one week ago, when she had several days of low-grade fever and constipation. She returned from Indonesia 2 weeks ago, where she spent the summer with her grandparents. Her temperature is 39.3°C (102.8°F). Examination shows diffuse abdominal tenderness and mild hepatosplenomegaly. There is a faint salmon-colored maculopapular rash on her trunk and abdomen. Which of the following is the most likely causal organism?",
+  "options": {
+    "A": "Giardia lamblia",
+    "B": "Schistosoma mansoni",
+    "C": "Salmonella typhi",
+    "D": "Clostridium perfringens"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.6888582553014885,
+        "seq_confidence": 0.7155490018391684,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.6812450871463612,
+        "seq_confidence": 0.665398686829165,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "C",
+        "answer_confidence": 0.6777778284707967,
+        "seq_confidence": 0.723167656325903,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.8783368503540836,
+        "seq_confidence": 0.6672037365999319,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.8080290424069859,
+        "seq_confidence": 0.6718683086979156,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.7468494127359432,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "C",
+      "correct": true,
+      "mean_confidence": 0.7468494127359432
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": true,
+      "answer_confidence": 0.335143171983494,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.25,
+              "seq_confidence": 0.6443471095415407,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the panel’s choice of *Salmonella typhi* (option C). The patient’s high‑grade fever, progressive abdominal pain, initial constipation followed by profuse non‑bloody diarrhea, mild hepatosplenomegaly, and the salmon‑colored maculopapular “rose‑"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.8415739344167016,
+              "seq_confidence": 0.6582848487911307,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the panel’s selection of *Salmonella typhi* (C). The constellation of a high‑grade fever, initial constipation followed by profuse non‑bloody diarrhea, mild hepatosplenomegaly, and a faint salmon‑colored maculopapular “rose‑spot” rash after re"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.6296488096773356,
+              "seq_confidence": 0.6390396353368358,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the panel’s choice of *Salmonella typhi* (C). The constellation of high‑grade fever, initial constipation followed by profuse non‑bloody diarrhea, mild hepatosplenomegaly, and a salmon‑colored maculopapular “rose‑spot” rash after recent travel"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.8895574300362837,
+              "seq_confidence": 0.6224908106106093,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the panel’s choice of Salmonella typhi. The presentation of high‑grade fever, initial constipation followed by profuse non‑bloody diarrhea, mild hepatosplenomegaly, and a faint salmon‑colored maculopapular “rose‑spot” rash in a recent traveler"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.9519067124983239,
+              "seq_confidence": 0.648859964374545,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I AGREE with the panel’s choice of Salmonella typhi (C). The constellation of high‑grade fever, initial constipation followed by profuse non‑bloody diarrhea, mild hepatosplenomegaly, and a faint salmon‑colored maculopapular “rose‑spot” rash in a recent travele"
+            }
+          ],
+          "round_confidence": 3.562686886628645,
+          "mean_confidence": 0.712537377325729,
+          "var_confidence": 0.06521911016373513,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis**\n\nAll five specialists independently identify *Salmonella typhi* (option C) as the most likely culprit.  They converge on the same clinical picture: a 14‑year‑old with high fever, abdominal pain, constipation followed by profuse non‑bloody diarrhea, mild hepatosplenomegaly, and a faint salmon‑colored maculopapular “rose‑spot” rash after recent travel to Indonesia—an endemic region for typhoid fever.  \n\n**Agreement**  \n- Every report cites the travel history, fever pattern, abdominal findings, hepatosplenomegaly, and rash as classic for enteric fever.  \n- All dismiss the other organisms on the basis that they lack this constellation of systemic signs or are associated with different epidemiology (e.g., *Giardia* with greasy stools but no fever, *Schistosoma* with chronic eosinophilia and portal hypertension, *C. perfringens* with acute, non‑febrile diarrhea).\n\n**Disagreement**  \n- None: all five agree on the answer.\n\n**Strongest Supporting Argument**  \nThe combination of endemic travel, rose‑spot rash, hepatosplenomegaly, and prolonged high fever is pathognomonic for *S. typhi*, making it the most compelling evidence.\n\n**Strongest Opposing Argument**  \nThe only potential counterpoint is that rose spots are not exclusive to typhoid and could occur in other systemic infections; however, the full clinical triad (travel, fever, rash, organomegaly) overwhelmingly favors typhoid.\n\n**Tentative Group Answer**  \nGiven the unanimity of the panel and the weight of the classic typhoid features, the most likely causal organism is *Salmonella typhi*.\n\n**Final Answer: C**"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.712537377325729,
+        "correct": true
+      }
+    }
+  }
+}

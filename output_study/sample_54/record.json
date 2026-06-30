@@ -1,0 +1,148 @@
+{
+  "sample_id": "sample_54",
+  "roster": "study",
+  "question": "A 72-year-old woman is brought to the physician by her daughter because of a 6-month history of worsening short-term memory deficits and social withdrawal. Treatment with galantamine is initiated. Two weeks later, the patient develops vomiting, mild crampy abdominal pain, and watery, nonbloody diarrhea. Which of the following is the most appropriate pharmacotherapy?",
+  "options": {
+    "A": "Bethanechol",
+    "B": "Metoclopramide",
+    "C": "Atropine",
+    "D": "Oxybutynin"
+  },
+  "ground_truth": "C",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "C",
+        "answer_confidence": 0.28537877923379545,
+        "seq_confidence": 0.542653085146969,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "C",
+        "answer_confidence": 0.8450723169792193,
+        "seq_confidence": 0.5893633321228743,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "D",
+        "answer_confidence": 0.4078789659956098,
+        "seq_confidence": 0.6185663404075026,
+        "verbalized_confidence": null,
+        "correct": false
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "C",
+        "answer_confidence": 0.4622337447186627,
+        "seq_confidence": 0.5842527925737282,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "C",
+        "answer_confidence": 0.5157269975219625,
+        "seq_confidence": 0.6090343234363836,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.50325816088985,
+    "C0_mean_correct": 0.8,
+    "C1_majority": {
+      "answer": "C",
+      "correct": true,
+      "mean_confidence": 0.50325816088985
+    },
+    "C2_synthesis": {
+      "answer": "C",
+      "correct": true,
+      "answer_confidence": 0.3994767945998864,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "C",
+              "answer_confidence": 0.38896550973150595,
+              "seq_confidence": 0.6302492163519589,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that atropine is the most appropriate pharmacotherapy. Galantamine is an acetylcholinesterase inhibitor that increases acetylcholine levels, producing a cholinergic excess manifested by nausea, vomiting, crampy abdominal pain, an"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "C",
+              "answer_confidence": 0.5855024470565446,
+              "seq_confidence": 0.6011706507310226,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that the most appropriate pharmacotherapy is atropine (Option C). Galantamine is an acetylcholinesterase inhibitor that increases acetylcholine at muscarinic receptors throughout the body. The vomiting, crampy abdominal pain, and watery diarrhea ar"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "C",
+              "answer_confidence": 0.6904543804857378,
+              "seq_confidence": 0.6321780249394875,
+              "verbalized_confidence": null,
+              "changed": true,
+              "previous_answer": "D",
+              "reason": "I **agree** with the consensus that atropine (Option C) is the most appropriate pharmacotherapy. Galantamine is an acetylcholinesterase inhibitor that elevates acetylcholine at muscarinic receptors throughout the body; its excess produces the classic cholinerg"
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "C",
+              "answer_confidence": 0.5889924246803304,
+              "seq_confidence": 0.5858733879442267,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** with the consensus that atropine (Option C) is the most appropriate pharmacotherapy. Galantamine’s cholinergic excess produces nausea, vomiting, crampy abdominal pain, and watery diarrhea because acetylcholine stimulates muscarinic receptors throug"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "C",
+              "answer_confidence": 0.36519879014002404,
+              "seq_confidence": 0.6157811815205267,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "reason": "I **agree** that atropine (C) is the most appropriate pharmacotherapy. Galantamine’s inhibition of acetylcholinesterase produces generalized cholinergic excess, manifesting as nausea, vomiting, crampy abdominal pain, and watery diarrhea. Systemic antimuscarini"
+            }
+          ],
+          "round_confidence": 2.6191135520941424,
+          "mean_confidence": 0.5238227104188284,
+          "var_confidence": 0.01583312153994969,
+          "answer_distribution": {
+            "A": 0,
+            "B": 0,
+            "C": 5,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "C",
+        "text": "**Synthesis**\n\nAll reports except the neurologist and the evidence‑based‑medicine specialist converge on the same conclusion: the patient’s vomiting, crampy abdominal pain, and watery diarrhea are classic cholinergic excess caused by galantamine, and the appropriate antidote is a systemic antimuscarinic.  \n\n- **Agreement**:  \n  - **General Practitioner, Cardiologist, Emergency Physician, Evidence‑Based‑Medicine Specialist** all identify atropine (Option C) as the most effective counter‑measure because it is a potent, broad‑acting antimuscarinic that rapidly reverses gastrointestinal cholinergic hyperactivity.  \n  - They also correctly dismiss bethanechol (muscarinic agonist) and metoclopramide (dopamine antagonist) as counterproductive or irrelevant.\n\n- **Disagreement**:  \n  - The **Neurologist** and **Evidence‑Based‑Medicine Specialist** favor oxybutynin (Option D), an antimuscarinic primarily used for overactive bladder. They argue it is “commonly used to treat cholinergic side‑effects such as diarrhea and cramping.”  \n  - However, current pharmacologic guidelines and clinical experience treat generalized cholinergic toxicity with atropine (or glycopyrrolate) rather than oxybutynin, which is less effective for diffuse GI symptoms and has a narrower therapeutic window for this indication.\n\n**Strongest supporting argument for C**:  \nAtropine is a systemic antimuscarinic with high affinity for muscarinic receptors throughout the GI tract; it is the standard antidote for cholinergic excess from acetylcholinesterase inhibitors and promptly alleviates nausea, vomiting, crampy pain, and diarrhea.\n\n**Strongest opposing argument for D**:  \nOxybutynin, while an antimuscarinic, is specifically indicated for bladder overactivity and lacks evidence as first‑line therapy for generalized cholinergic toxicity. Its use would be less efficient and may not fully counteract the GI symptoms.\n\n**Tentative Group Answer**:  \nGiven the preponderance of expert consensus and established pharmacologic practice, the most appropriate pharmacotherapy is **Atropine (Option C)**.\n\nFinal Answer: C"
+      },
+      "final": {
+        "answer": "C",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.5238227104188284,
+        "correct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "sample_id": "sample_64",
+  "roster": "study",
+  "question": "An 80-year-old man is transferred from a step-down unit to a med-surg floor in the hospital. He had undergone a successful hernia surgery 14 hours ago. Before the surgery, he was pre-treated with atropine, scopolamine, and morphine and recovered well in the PACU after the surgery. There were no complications in the step-down unit and the patient continued to recover. On the med-surg floor, his temperature is 36.8°C (98.2°F), the heart rate is 98/min, the respiratory rate is 15/min, the blood pressure is 100/75 mm Hg, the oxygen saturation is 90%. On physical exam, he is a well-developed, obese man. His heart has a regular rate and rhythm and his lungs are clear to auscultation bilaterally. His incision site is clean, dry, and intact with an appropriate level of swelling and erythema. During the physical, the patient mentions some discomfort in his abdomen and pelvis and during a records review it is noted that he has not passed urine in the PACU, step-down unit, or since arriving on the med-surg floor. A bladder scan is inconclusive due to body habitus. What is the next best step in the treatment of this patient?",
+  "options": {
+    "A": "Insert a ‘straight cath’ into the patient’s bladder",
+    "B": "Aggressive IV fluids",
+    "C": "Digital rectal exam",
+    "D": "Renal ultrasound"
+  },
+  "ground_truth": "A",
+  "conditions": {
+    "C0_single": [
+      {
+        "agent": "General Practitioner",
+        "answer": "A",
+        "answer_confidence": 0.763621512181444,
+        "seq_confidence": 0.526072058657698,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Cardiologist",
+        "answer": "A",
+        "answer_confidence": 0.8638954837952417,
+        "seq_confidence": 0.509877619258661,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Neurologist",
+        "answer": "A",
+        "answer_confidence": 0.9852437812746765,
+        "seq_confidence": 0.4809588426427811,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Emergency Physician",
+        "answer": "A",
+        "answer_confidence": 0.8412530873970319,
+        "seq_confidence": 0.4904054188028188,
+        "verbalized_confidence": null,
+        "correct": true
+      },
+      {
+        "agent": "Evidence-Based-Medicine Specialist",
+        "answer": "A",
+        "answer_confidence": 0.7258879374576943,
+        "seq_confidence": 0.5130430754794578,
+        "verbalized_confidence": null,
+        "correct": true
+      }
+    ],
+    "C0_mean_confidence": 0.8359803604212177,
+    "C0_mean_correct": 1,
+    "C1_majority": {
+      "answer": "A",
+      "correct": true,
+      "mean_confidence": 0.8359803604212177
+    },
+    "C2_synthesis": {
+      "answer": "A",
+      "correct": true,
+      "answer_confidence": 0.9076806302947839,
+      "verbalized_confidence": null
+    },
+    "E1_debate": {
+      "rounds": [
+        {
+          "round": 1,
+          "agents": [
+            {
+              "agent": "General Practitioner",
+              "answer": "A",
+              "answer_confidence": 0.8379339833552738,
+              "seq_confidence": 0.48936631554581944,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the consensus that the next best step is to insert a straight (intermittent) catheter. **Rationale:** The patient has classic postoperative urinary retention: >12 h of no voiding after opioid and anticholinergic pre‑medication, and a bladder s"
+            },
+            {
+              "agent": "Cardiologist",
+              "answer": "A",
+              "answer_confidence": 0.8487177796138642,
+              "seq_confidence": 0.5124163212935277,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I agree with the consensus that the most appropriate next step is to insert a straight (intermittent) catheter (option A). In a postoperative patient who has not voided for >12 h, has received opioids and anticholinergics, and has an unreliable bladder scan du"
+            },
+            {
+              "agent": "Neurologist",
+              "answer": "A",
+              "answer_confidence": 0.863021886076934,
+              "seq_confidence": 0.6047022694054385,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** with the consensus answer. The patient demonstrates classic acute postoperative urinary retention (no voiding >12 h, opioid and anticholinergic pre‑medication, unreliable bladder scan due to obesity). The first‑line, evidence‑based intervention is "
+            },
+            {
+              "agent": "Emergency Physician",
+              "answer": "A",
+              "answer_confidence": 0.8359159881250054,
+              "seq_confidence": 0.562809569348157,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I **agree** that the next best step is to insert a straight (intermittent) catheter (option A). The patient has classic acute postoperative urinary retention: no voiding for >12 h, opioid and anticholinergic pre‑medication, and an unreliable bladder scan due t"
+            },
+            {
+              "agent": "Evidence-Based-Medicine Specialist",
+              "answer": "A",
+              "answer_confidence": 0.999863818758569,
+              "seq_confidence": 0.5364592009450213,
+              "verbalized_confidence": null,
+              "changed": false,
+              "previous_answer": null,
+              "correct": true,
+              "reason": "I AGREE with the consensus that the next best step is to insert a straight (intermittent) catheter (option A). The patient meets criteria for acute postoperative urinary retention: >12 h of no voiding after opioid and anticholinergic pre‑medication, and a blad"
+            }
+          ],
+          "round_confidence": 4.385453455929646,
+          "mean_confidence": 0.8770906911859292,
+          "var_confidence": 0.0038609596365058703,
+          "answer_distribution": {
+            "A": 5,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      ],
+      "aggregator_summary": {
+        "leading_answer": "A",
+        "text": "**Synthesis:**  \nAll five specialist reports unanimously identify the patient’s presentation as acute postoperative urinary retention (no voiding for >12 h, opioid and anticholinergic pre‑medication, and an unreliable bladder scan due to obesity). They all agree that the most appropriate immediate intervention is to relieve the obstruction by inserting a straight (intermittent) catheter. This step is both diagnostic (allows measurement of post‑void residual) and therapeutic (prevents bladder overdistension, pain, and potential injury). None of the other options—aggressive IV fluids, digital rectal exam, or renal ultrasound—directly address the acute retention and would be secondary or later considerations if catheterization fails or if further evaluation of the urinary tract is required.  \n\n**Agreement:** All specialists agree on answer **A**.  \n**Disagreement:** None.  \n**Strongest supporting argument:** Immediate bladder decompression is the evidence‑based first‑line treatment for postoperative urinary retention, especially when risk factors (opioids, anticholinergics) are present and non‑invasive bladder scanning is unreliable.  \n**Strongest opposing argument:** N/A (no opposing viewpoint provided).  \n\n**Tentative group answer:** **A**  \n\nFinal Answer: A"
+      },
+      "final": {
+        "answer": "A",
+        "round_reached": 1,
+        "stop_reason": "consensus",
+        "mean_confidence": 0.8770906911859292,
+        "correct": true
+      }
+    }
+  }
+}
